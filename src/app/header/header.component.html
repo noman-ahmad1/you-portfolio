@@ -1,0 +1,66 @@
+<header class="glass sticky top-0 z-50 border-b border-gray-100 transition-all duration-300">
+  <div class="container mx-auto px-6 py-4 flex justify-between items-center relative">
+    <!-- Logo -->
+    <a routerLink="/"
+      class="flex items-center gap-3 text-primary-700 font-heading font-bold text-2xl tracking-tight group">
+      <div class="relative overflow-hidden rounded-full shadow-sm group-hover:shadow-md transition-shadow duration-300">
+        <img src="assets/logo_round.png" alt="App Logo"
+          class="w-10 h-10 object-cover transform group-hover:scale-105 transition-transform duration-300" />
+      </div>
+      <span class="bg-clip-text text-transparent bg-gradient-to-r from-primary-700 to-primary-500">You Pakistan</span>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="hidden md:flex items-center gap-8 font-sans font-medium text-gray-600">
+      <a routerLink="/" routerLinkActive="text-primary-600 font-semibold" [routerLinkActiveOptions]="{exact: true}"
+        class="hover:text-primary-600 transition-colors">Home</a>
+      <a routerLink="/journey" routerLinkActive="text-primary-600 font-semibold"
+        class="hover:text-primary-600 transition-colors">Our Journey</a>
+      <a routerLink="/partner" routerLinkActive="text-primary-600 font-semibold"
+        class="hover:text-primary-600 transition-colors">Partner With Us</a>
+      <a routerLink="/volunteers" routerLinkActive="text-primary-600 font-semibold"
+        class="hover:text-primary-600 transition-colors">Volunteer Hub</a>
+    </nav>
+
+    <div class="flex items-center gap-4">
+      <!-- Join Beta CTA -->
+      <a href="https://groups.google.com/g/you-pakistan-beta-early-testers" target="_blank" rel="noopener noreferrer"
+        class="hidden sm:inline-block relative overflow-hidden bg-primary-600 text-white font-medium py-2.5 px-7 rounded-full shadow-md hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5 group">
+        <span class="relative z-10 font-sans">Join Beta</span>
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-primary-500 to-primary-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        </div>
+      </a>
+
+      <!-- Hamburger Menu Button (Mobile) -->
+      <button class="md:hidden text-gray-700 hover:text-primary-600 focus:outline-none transition-colors"
+        (click)="toggleMobileMenu()" aria-label="Toggle mobile menu">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          @if (isMobileMenuOpen) {
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+          } @else {
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          }
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Dropdown Menu -->
+  @if (isMobileMenuOpen) {
+    <div class="md:hidden absolute top-full left-0 w-full bg-white border-b border-gray-100 shadow-xl py-4 px-6 flex flex-col gap-4 font-sans font-medium text-gray-600 animate-fade-in-up z-40">
+      <a routerLink="/" routerLinkActive="text-primary-600 font-semibold" [routerLinkActiveOptions]="{exact: true}"
+        (click)="toggleMobileMenu()" class="hover:text-primary-600 transition-colors py-2 border-b border-gray-50">Home</a>
+      <a routerLink="/journey" routerLinkActive="text-primary-600 font-semibold"
+        (click)="toggleMobileMenu()" class="hover:text-primary-600 transition-colors py-2 border-b border-gray-50">Our Journey</a>
+      <a routerLink="/partner" routerLinkActive="text-primary-600 font-semibold"
+        (click)="toggleMobileMenu()" class="hover:text-primary-600 transition-colors py-2 border-b border-gray-50">Partner With Us</a>
+      <a routerLink="/volunteers" routerLinkActive="text-primary-600 font-semibold"
+        (click)="toggleMobileMenu()" class="hover:text-primary-600 transition-colors py-2 border-b border-gray-50">Volunteer Hub</a>
+      <a href="https://groups.google.com/g/you-pakistan-beta-early-testers" target="_blank" rel="noopener noreferrer"
+        class="inline-block text-center mt-2 bg-primary-600 text-white font-medium py-3 px-7 rounded-full shadow-md hover:bg-primary-700 transition-colors w-full">
+        Join Beta
+      </a>
+    </div>
+  }
+</header>

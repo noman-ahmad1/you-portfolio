@@ -1,0 +1,81 @@
+@theme {
+  /* Primary Brand Color: #7C3C4C (Dusty Rose / Burgundy) */
+  --color-primary-50: #f8f3f4;
+  --color-primary-100: #efe2e5;
+  --color-primary-200: #dcc0c6;
+  --color-primary-300: #c498a3;
+  --color-primary-400: #aa6b7a;
+  --color-primary-500: #7c3c4c;
+  --color-primary-600: #65313d;
+  --color-primary-700: #4b242d;
+  --color-primary-800: #33181e;
+  --color-primary-900: #1b0c10;
+
+  /* Secondary Brand Color: #A7BABE (Misty Blue-Grey) */
+  --color-secondary-50: #f3f6f7;
+  --color-secondary-100: #e6ebed;
+  --color-secondary-200: #cad6d9;
+  --color-secondary-300: #a7babe;
+  --color-secondary-400: #849ca2;
+  --color-secondary-500: #617f86;
+  --color-secondary-600: #4e656b;
+  --color-secondary-700: #3a4c50;
+  --color-secondary-800: #273335;
+  --color-secondary-900: #13191a;
+
+  /* Dodo AI Color: #D35E96 */
+  --color-dodo-100: #fcecf4;
+  --color-dodo-500: #d35e96;
+  --color-dodo-600: #b94b7f;
+  --color-dodo-900: #5c1b3a;
+
+  /* Accent Color (used for additional gradients and decorative blobs) */
+  --color-accent-50: #faf5ff;
+  --color-accent-100: #f3e8ff;
+  --color-accent-200: #e9d5ff;
+  --color-accent-300: #d8b4fe;
+  --color-accent-400: #c084fc;
+  --color-accent-500: #a855f7;
+  --color-accent-600: #9333ea;
+  --color-accent-700: #7e22ce;
+  --color-accent-800: #6b21a8;
+  --color-accent-900: #581c87;
+
+  /* Typography */
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Outfit", ui-sans-serif, system-ui, sans-serif;
+
+  /* Animations */
+  --animate-fade-in-up: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes fade-in-up {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  
+  @keyframes grow {
+    from { width: 0%; opacity: 0; }
+    to { opacity: 1; }
+  }
+}
+
+/* Custom utilities that aren't natively in Tailwind v4 by default */
+@utility glass {
+  background-color: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+@utility glass-dark {
+  background-color: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}

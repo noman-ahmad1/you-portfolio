@@ -1,0 +1,19 @@
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+details {
+  border: 1px solid transparent;
+}
+
+details[open] {
+  border-color: var(--color-primary-200);
+  background-color: var(--color-primary-50);
+}
+
+@media (prefers-color-scheme: dark) {
+  details[open] {
+    border-color: var(--color-primary-800);
+    background-color: rgba(0, 0, 0, 0.4);
+  }
+}

@@ -1,0 +1,141 @@
+<section
+  class="relative overflow-hidden bg-gradient-to-br from-white via-primary-50 to-white pt-16 pb-20 md:pt-20 md:pb-28 lg:pt-32 lg:pb-40">
+  <!-- Dynamic Gradient Mesh Background -->
+  <div class="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+    <div class="absolute -top-[10%] -right-[10%] w-[50%] h-[50%] rounded-full bg-primary-200/40 blur-3xl animate-pulse"
+      style="animation-duration: 8s;"></div>
+    <div class="absolute top-[30%] -left-[10%] w-[40%] h-[40%] rounded-full bg-secondary-200/30 blur-3xl animate-pulse"
+      style="animation-duration: 10s;"></div>
+  </div>
+
+  <div class="container relative z-10 mx-auto px-6 flex flex-col lg:flex-row items-center">
+
+    <!-- Text Content -->
+    <div class="lg:w-1/2 lg:pr-16 text-center lg:text-left animate-fade-in-up">
+      <div
+        class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-dark bg-primary-100/50 text-primary-800 text-sm font-semibold mb-6 shadow-sm">
+        <span class="relative flex h-2.5 w-2.5">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-500 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary-600"></span>
+        </span>
+        Beta Access Now Open
+      </div>
+
+      <h1
+        class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-extrabold text-gray-900 leading-[1.1] mb-6 tracking-tight">
+        Your Safe Space for <br class="hidden lg:block" />
+        <span class="bg-clip-text text-transparent bg-gradient-to-r from-primary-700 to-secondary-600">Emotional
+          Support</span>
+      </h1>
+
+      <p class="text-lg md:text-xl text-gray-600 mb-10 leading-relaxed max-w-2xl mx-auto lg:mx-0 font-sans"
+        style="animation-delay: 100ms;">
+        Track your mood, journal privately, and instantly connect with empathetic peer listeners. A premium mental
+        health journey, designed entirely around your well-being.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start relative" style="animation-delay: 200ms;">
+        <button (click)="onGooglePlayClick()"
+          class="group flex items-center justify-center gap-3 bg-gray-900 text-white font-semibold py-3.5 px-8 rounded-full shadow-xl hover:shadow-2xl hover:bg-black transition-all duration-300 hover:-translate-y-1 relative">
+          <svg class="w-6 h-6 transform group-hover:scale-110 transition-transform duration-300" viewBox="0 0 24 24"
+            fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M3 20.5V3.5C3 2.91 3.34 2.39 3.84 2.15L13.69 12L3.84 21.85C3.34 21.6 3 21.09 3 20.5ZM14.81 10.88L17.75 9.2C18.66 8.68 18.66 7.32 17.75 6.8L14.81 5.12L10.31 9.62L14.81 10.88ZM4.67 2.9L13.62 11.85L5.75 19.72L4.67 2.9ZM14.81 13.12L10.31 14.38L14.81 18.88L17.75 17.2C18.66 16.68 18.66 15.32 17.75 14.8L14.81 13.12Z" />
+          </svg>
+          Get it on Google Play
+        </button>
+
+        @if (showBetaMessage) {
+          <div class="absolute -top-16 left-0 sm:left-4 z-50 glass bg-white/90 border border-primary-200 px-4 py-3 rounded-2xl shadow-xl animate-fade-in-up flex items-center gap-3">
+            <div class="w-8 h-8 rounded-full bg-primary-100 flex items-center justify-center text-primary-600 shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+            <div class="text-left">
+              <p class="text-sm font-bold text-gray-900 leading-tight">Currently in Beta</p>
+              <p class="text-xs text-gray-600">Will be live in a few days!</p>
+            </div>
+          </div>
+        }
+
+        <button (click)="scrollToFeatures()"
+          class="bg-white/80 backdrop-blur border border-gray-200 text-gray-800 font-semibold py-3.5 px-8 rounded-full transition-all duration-300 shadow-sm hover:shadow-md hover:bg-white hover:-translate-y-1">
+          Explore Features
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Mockup & Floating Elements -->
+    <div class="lg:w-1/2 mt-20 lg:mt-0 relative flex justify-center lg:justify-end perspective-1000">
+
+      <!-- Floating Floating Card 1 -->
+      <div
+        class="absolute z-30 top-10 -left-6 md:left-10 glass p-4 rounded-2xl shadow-xl flex items-center gap-3 animate-float"
+        style="animation-delay: 0s;">
+        <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5">
+            </path>
+          </svg>
+        </div>
+        <div>
+          <p class="text-sm font-bold text-gray-800">Mood Improved</p>
+          <p class="text-xs text-gray-500">Up 24% this week</p>
+        </div>
+      </div>
+
+      <!-- Floating Floating Card 2 -->
+      <div
+        class="absolute z-30 bottom-20 -right-4 md:right-0 glass p-4 rounded-2xl shadow-xl flex items-center gap-3 animate-float"
+        style="animation-delay: 2s;">
+        <div class="w-10 h-10 rounded-full bg-secondary-100 flex items-center justify-center text-secondary-600">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z">
+            </path>
+          </svg>
+        </div>
+        <div>
+          <p class="text-sm font-bold text-gray-800">Peer Connected</p>
+          <p class="text-xs text-gray-500">Active now</p>
+        </div>
+      </div>
+
+      <!-- Floating Dodo AI Card -->
+      <div
+        class="absolute z-30 top-1/2 -right-8 md:-right-12 glass p-3 pr-5 rounded-2xl shadow-xl flex items-center gap-3 animate-float transform -translate-y-1/2"
+        style="animation-delay: 1.5s;">
+        <div
+          class="w-12 h-12 rounded-full bg-dodo-100 border-2 border-white shadow-sm flex items-center justify-center overflow-hidden">
+          <img src="assets/dodo.png" alt="Dodo AI" class="w-10 h-10 object-contain drop-shadow-sm" />
+        </div>
+        <div>
+          <p class="text-sm font-bold text-dodo-600">Dodo AI</p>
+          <p class="text-xs text-gray-500 flex items-center gap-1">
+            <span class="w-1.5 h-1.5 rounded-full bg-green-500"></span> Online
+          </p>
+        </div>
+      </div>
+
+      <!-- Phone Mockup with subtle rotation & float -->
+      <div
+        class="relative w-[280px] sm:w-[320px] h-[570px] sm:h-[650px] bg-white rounded-[3rem] sm:rounded-[3.5rem] shadow-2xl border-[8px] sm:border-[10px] border-gray-900 overflow-hidden transform rotate-y-12 rotate-z-3 hover:rotate-0 transition-all duration-700 ease-out z-20 animate-float mx-auto lg:mx-0"
+        style="animation-delay: 1s;">
+        <!-- Notch -->
+        <div class="absolute top-0 inset-x-0 h-7 bg-gray-900 rounded-b-3xl w-44 mx-auto z-20"></div>
+
+        <!-- App Screenshot -->
+        <img src="assets/home.jpg" alt="App Home Screen" class="w-full h-full object-cover object-centre" />
+
+        <!-- Inner Screen Highlight/Reflection for realism -->
+        <div
+          class="absolute inset-0 bg-gradient-to-tr from-transparent via-white/10 to-white/30 pointer-events-none z-10">
+        </div>
+      </div>
+
+      <!-- Backdrop glow -->
+      <div class="absolute inset-0 bg-primary-400/20 blur-[100px] rounded-full z-0 transform scale-75"></div>
+    </div>
+  </div>
+</section>
