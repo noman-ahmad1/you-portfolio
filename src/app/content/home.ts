@@ -113,7 +113,7 @@ const ur: typeof en = {
     title: 'کسی تشخیص کی ضرورت نہیں۔ یہ بھی ضروری نہیں کہ آپ کو اس کا نام معلوم ہو۔',
     notes: [
       { text: 'بورڈز میں تین ہفتے رہ گئے ہیں اور نیند نہیں آتی۔', door: 'ڈوڈو، رات 2 بجے', path: '/guides/exam-stress' },
-      { text: 'ہاسٹل کا پہلا سمسٹر ہے۔ یہاں کوئی اپنا نہیں۔', door: 'کمیونٹیز', path: '/how-it-works#communities' },
+      { text: 'ہاسٹل کا پہلا سمسٹر ہے۔ یہاں کوئی اپنا نہیں۔', door: 'تنہائی', path: '/guides/feeling-lonely' },
       { text: 'گھر والے رشتہ ڈھونڈ رہے ہیں، اور میں تیار نہیں۔', door: 'ایک سامع', path: '/how-it-works#listeners' },
       { text: 'ڈگری ہو گئی، نوکری نہیں ملی۔ ہر کوئی پوچھتا ہے۔', door: 'ایک سامع', path: '/how-it-works#listeners' },
       { text: 'امی کو کیسے بتاؤں کہ میں ٹھیک نہیں؟', door: 'آپ کی ڈائری', path: '/guides/telling-your-parents' },
