@@ -2,6 +2,7 @@ import { DOCUMENT } from '@angular/common';
 import { Injectable, computed, inject, signal } from '@angular/core';
 import { NavigationEnd, Router } from '@angular/router';
 import { filter } from 'rxjs';
+import { EN_ONLY } from './en-only';
 
 export type Lang = 'en' | 'ur';
 export type Bi<T> = { en: T; ur: T };
@@ -44,10 +45,11 @@ export class LangService {
     return c[this.lang()];
   }
 
-  /** The same page in the other language. */
+  /** The same page in the other language (the Urdu home page for an English-only page). */
   otherUrl(): string {
     const [path, hash] = this.router.url.split('#');
     const clean = path.split('?')[0];
+    if (!this.isUr() && EN_ONLY.has(clean)) return '/ur';
     const out = this.isUr() ? (clean.replace(/^\/ur/, '') || '/') : `/ur${clean === '/' ? '' : clean}`;
     return hash ? `${out}#${hash}` : out;
   }

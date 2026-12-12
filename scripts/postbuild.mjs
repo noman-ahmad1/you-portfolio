@@ -48,20 +48,23 @@ const lastmod = p => {
   return git(['log', '-1', '--format=%cs', '--', ...files]) || undefined; // no git: leave it out
 };
 const dates = Object.fromEntries(en.map(p => [p, lastmod(p)]));
+// A page without an Urdu alternate in its head is English-only (src/app/core/en-only.ts).
+const htmlOf = p => readFileSync(join(OUT, p === '/' ? '' : p.slice(1), 'index.html'), 'utf8');
+const hasUr = Object.fromEntries(en.map(p => [p, htmlOf(p).includes('hreflang="ur"')]));
 
 const entry = (loc, p) => `  <url>
     <loc>${SITE}${loc}</loc>${dates[p] ? `
     <lastmod>${dates[p]}</lastmod>` : ''}
     <priority>${priority(p)}</priority>
     <xhtml:link rel="alternate" hreflang="en" href="${SITE}${p}"/>
-    <xhtml:link rel="alternate" hreflang="ur" href="${SITE}${urOf(p)}"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${p}"/>
+${hasUr[p] ? `    <xhtml:link rel="alternate" hreflang="ur" href="${SITE}${urOf(p)}"/>
+` : ''}    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${p}"/>
   </url>`;
-const missing = en.filter(p => !existsSync(join(OUT, urOf(p).slice(1), 'index.html')));
+const missing = en.filter(p => hasUr[p] && !existsSync(join(OUT, urOf(p).slice(1), 'index.html')));
 if (missing.length) throw new Error('No Urdu page for: ' + missing.join(', '));
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${en.flatMap(p => [entry(p, p), entry(urOf(p), p)]).join('\n')}
+${en.flatMap(p => (hasUr[p] ? [entry(p, p), entry(urOf(p), p)] : [entry(p, p)])).join('\n')}
 </urlset>
 `;
 writeFileSync(join(OUT, 'sitemap.xml'), xml);

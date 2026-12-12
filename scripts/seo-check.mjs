@@ -3,12 +3,14 @@
 //
 // Base rules (every indexable page; any failure fails the build):
 //   unique title and description, one canonical pointing at itself, en/ur/x-default
-//   hreflang to pages that exist, matching <html lang>, share tags, exactly one <h1>,
+//   hreflang to pages that exist (an English page with no Urdu twin and no ur hreflang is
+//   English-only, src/app/core/en-only.ts), matching <html lang>, share tags, exactly one <h1>,
 //   valid JSON-LD, internal links that resolve (and not to a redirect), no unconverted
 //   [text](/path) link markup, no draft markers (TODO), every page in the sitemap.
 //
 // Strategy rules (You Pakistan 3-month SEO content strategy). They fail the build for
-// pages first published on or after STRATEGY_START and are listed as warnings for older ones:
+// pages first published on or after STRATEGY_START, or with a clinical reviewer, and are
+// listed as warnings for older ones:
 //   articles link to the helplines guide before their first section, and to both
 //   pillars (/peer-support and the free support guide); at least 3 FAQ questions;
 //   no page linked twice; at least 2 links in from other pages' content; a named
@@ -77,7 +79,9 @@ for (const p of indexable) {
 
   const canon = attr(h, /<link rel="canonical" href="([^"]*)"/g);
   if (canon.length !== 1 || canon[0] !== url) err(p, `canonical should be ${url}, found [${canon.join(', ')}]`);
+  const enOnly = !ur && !exists(urOf(p)) && !h.includes('hreflang="ur"');
   for (const [lang, target] of [['en', enOf(p)], ['ur', ur ? p : urOf(p)], ['x-default', enOf(p)]]) {
+    if (enOnly && lang === 'ur') continue;
     const href = attr(h, new RegExp(`<link rel="alternate" hreflang="${lang}" href="([^"]*)"`, 'g'))[0];
     const want = SITE + (target === '/' ? '/' : target);
     if (href !== want) err(p, `hreflang ${lang} should be ${want}, found ${href}`);
@@ -151,7 +155,7 @@ for (const p of indexable) {
   if (!found.some(n => n.reviewedBy)) problems.push('no clinical reviewer');
 
   if (!problems.length) continue;
-  if (dated.datePublished >= STRATEGY_START) problems.forEach(m => err(p, m));
+  if (dated.datePublished >= STRATEGY_START || found.some(n => n.reviewedBy)) problems.forEach(m => err(p, m));
   else backlog.push(`${p}: ${problems.join('; ')}`);
 }
 warnings.push(...backlog);

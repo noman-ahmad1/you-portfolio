@@ -1,11 +1,10 @@
 /**
- * DRAFT, not published: not listed in LANDINGS (landing.ts), so it is not built or deployed.
- * Strategy landing page "What is peer support" (week of 14 Dec 2026), the product pillar:
- * every article's "How You can help" links here. Before adding it to LANDINGS:
- *  1. Clinical review of the final English and Urdu text; fill in `reviewer` (with written permission).
- *  2. Urdu written by a native speaker (replace every TODO-URDU; the build fails while any remain).
- *  3. At least 2 pages must link here on publish day (seo-check): feeling-lonely does in its draft;
- *     the second is /how-it-works or the free support guide's "Free peer support" section.
+ * Strategy landing page "What is peer support", the product pillar: every article's
+ * "How You can help" links here. Live in English on 12 Dec 2026 (English text reviewed by
+ * Iffa Bint Imran). Urdu: English-only for now (core/en-only.ts). A native speaker writes the
+ * Urdu below, the reviewer checks it, then remove the path from EN_ONLY and add the Urdu
+ * "What peer support is" link on /ur/how-it-works.
+ * Linked from: /how-it-works ("Is this therapy?") and /guides/feeling-lonely.
  * On 21 Dec, when /talk-to-someone exists, link it from "How peer support works on You".
  * Every fact about how You works is taken from text already on the site
  * (features.ts, /listeners, privacy summary). No outside statistics, so no sources needed.
@@ -80,7 +79,8 @@ const en: Landing = {
     { q: 'Is peer support the same as counselling?', a: 'No. A counsellor or psychologist is trained to assess and treat mental health problems. A peer supporter listens and supports you. Many people use peer support while they wait for professional help, or alongside it.' },
     { q: 'Is peer support free in Pakistan?', a: 'Often, yes. On You your first three chats with a volunteer listener are free, and you can join communities for free. If you need more than peer support, some helplines and clinics in Pakistan are also free or low-cost.' },
   ],
-  published: '2026-12-14',
+  published: '2026-12-12',
+  reviewer: { name: 'Iffa Bint Imran', credential: 'Clinical Psychologist (MS Clinical Psychology)', url: 'https://www.linkedin.com/in/iffa-bint-imran-b1861737/', date: '2026-12-12' },
   cta: { title: 'Talk to a listener today', note: 'Download You, choose a name, and tell a trained volunteer what’s on your mind. Free to start, in Urdu and English.' },
 };
 

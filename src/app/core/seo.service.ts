@@ -2,6 +2,7 @@ import { DOCUMENT } from '@angular/common';
 import { Injectable, inject } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 import { Lang } from './lang.service';
+import { EN_ONLY } from './en-only';
 
 export interface PageMeta {
   title: string;
@@ -32,6 +33,7 @@ export class SeoService {
     const en = basePath === '/' ? '/' : basePath;
     const ur = basePath === '/' ? '/ur' : `/ur${basePath}`;
     const url = SITE + (lang === 'ur' ? ur : en);
+    const hasUr = !EN_ONLY.has(en);
     const image = `${SITE}/assets/og/${lang === 'ur' ? 'share-ur' : 'share-en'}.jpg`;
 
     this.title.setTitle(m.title);
@@ -53,7 +55,9 @@ export class SeoService {
       ['name', 'twitter:image', image],
       ['property', 'og:type', m.article ? 'article' : 'website'],
     ];
-    for (const [attr, key, content] of tags) this.meta.updateTag({ [attr]: key, content } as any, `${attr}="${key}"`);
+    // An English-only page has no Urdu twin to point to.
+    if (!hasUr) this.meta.removeTag('property="og:locale:alternate"');
+    for (const [attr, key, content] of tags.filter(([, key]) => hasUr || key !== 'og:locale:alternate')) this.meta.updateTag({ [attr]: key, content } as any, `${attr}="${key}"`);
 
     // Article dates only on guides; removed again when navigating to any other page.
     for (const [key, value] of [['published_time', m.article?.published], ['modified_time', m.article?.modified]]) {
@@ -68,7 +72,8 @@ export class SeoService {
     } else {
       this.link('canonical', url);
       this.link('alternate', SITE + en, 'en');
-      this.link('alternate', SITE + ur, 'ur');
+      if (hasUr) this.link('alternate', SITE + ur, 'ur');
+      else this.doc.head.querySelector('link[rel="alternate"][hreflang="ur"]')?.remove();
       this.link('alternate', SITE + en, 'x-default');
     }
 

@@ -1,5 +1,6 @@
 import { Bi } from '../../core/lang.service';
 import { Guide } from './guide';
+import { EN_ONLY } from '../../core/en-only';
 
 /** The hub's groups (strategy: Feelings, Getting help, Family and life). */
 export type Cluster = 'feelings' | 'help' | 'life';
@@ -26,3 +27,6 @@ export const GUIDES: { slug: string; cluster: Cluster; load: () => Promise<Bi<Gu
   { slug: 'stress-kam-karne-ka-tarika', cluster: 'feelings', load: () => import('./stress-kam-karne-ka-tarika').then(m => m.GUIDE) },
   { slug: 'feeling-lonely', cluster: 'feelings', load: () => import('./feeling-lonely').then(m => m.GUIDE) },
 ];
+
+/** The guides that have a page in this language (English-only ones are left out of Urdu). */
+export const guidesIn = (ur: boolean) => GUIDES.filter(g => !ur || !EN_ONLY.has(`/guides/${g.slug}`));

@@ -4,7 +4,7 @@ import { Bi, LangService } from '../../core/lang.service';
 import { pageContent } from '../../core/page';
 import { RevealDirective } from '../../core/reveal.directive';
 import { Guide } from '../../content/guides/guide';
-import { Cluster, GROUP_AFTER, GUIDES } from '../../content/guides/registry';
+import { Cluster, GROUP_AFTER, guidesIn } from '../../content/guides/registry';
 import { GUIDES_INDEX } from '../../content/guides/ui';
 
 @Component({
@@ -61,13 +61,15 @@ export class GuidesPage {
   lang = inject(LangService);
   t = pageContent(GUIDES_INDEX, '/guides');
   private all: Bi<Guide>[] = inject(ActivatedRoute).snapshot.data['guides'];
+  /** Registry entries in the same order as `all` (the route loaded only this language's guides). */
+  private entries = guidesIn(this.lang.isUr());
   guides = computed(() => this.all.map(g => this.lang.pick(g)));
   /** Null while the hub is short enough to show as one list. */
   groups = computed(() => {
     if (this.all.length <= GROUP_AFTER) return null;
     const list = this.guides();
     return (['feelings', 'help', 'life'] as Cluster[])
-      .map(key => ({ key, guides: list.filter((_, i) => GUIDES[i].cluster === key) }))
+      .map(key => ({ key, guides: list.filter((_, i) => this.entries[i].cluster === key) }))
       .filter(grp => grp.guides.length);
   });
 }

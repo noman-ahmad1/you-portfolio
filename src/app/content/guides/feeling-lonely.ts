@@ -1,10 +1,8 @@
 /**
- * DRAFT, not published: not listed in registry.ts, so it is not built or deployed.
- * Strategy article 1 (week of 14 Dec 2026). Before adding it to registry.ts:
- *  1. Clinical review of the final English and Urdu text; fill in `reviewer` (with written permission).
- *  2. Urdu written by a native speaker (replace every TODO-URDU; the build fails while any remain).
- *  3. At least 2 pages must link here on publish day (seo-check): /peer-support does in its draft;
- *     the second is the home note "Hostel ka pehla semester…" (needs approval) or another guide.
+ * Strategy article 1, live in English on 12 Dec 2026 (English text reviewed by Iffa Bint Imran).
+ * Urdu: English-only for now (core/en-only.ts). A native speaker writes the Urdu below, the
+ * reviewer checks it, then remove the path from EN_ONLY; the home note's Urdu link then moves here too.
+ * Linked from: the home note "Hostel ka pehla semester…" and /peer-support.
  * Later, when those pages exist: link [talk to someone](/talk-to-someone) in "How You can help"
  * (21 Dec) and [low self-esteem](/guides/low-self-esteem) in "Small steps" (15 Feb).
  * Facts checked 12 Dec 2026: WHO news release 30 Jun 2025 (1 in 6; 17–21% of 13–29-year-olds);
@@ -23,7 +21,8 @@ const en: Guide = {
   description: 'Feeling lonely at home, in a hostel or even in a marriage? Why loneliness happens, small steps that help, and how to find someone to talk to.',
   crumb: 'Feeling lonely',
   read: '5 min read',
-  published: '2026-12-14',
+  published: '2026-12-12',
+  reviewer: { name: 'Iffa Bint Imran', credential: 'Clinical Psychologist (MS Clinical Psychology)', url: 'https://www.linkedin.com/in/iffa-bint-imran-b1861737/', date: '2026-12-12' },
   intro: 'Feeling lonely means feeling cut off or not understood, even when there are people around you. It’s common, it isn’t your fault, and it usually starts to ease with small steps, beginning with telling one person how you feel. In Urdu it’s often called tanhai or akelapan.',
   topNote: 'If you’re not safe right now, see [free mental health helplines in Pakistan](/guides/mental-health-helplines-pakistan), or call Rescue 1122.',
   sections: [
