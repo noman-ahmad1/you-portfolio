@@ -65,4 +65,29 @@ ${en.flatMap(p => [entry(p, p), entry(urOf(p), p)]).join('\n')}
 </urlset>
 `;
 writeFileSync(join(OUT, 'sitemap.xml'), xml);
-console.log(`postbuild: 404.html + sitemap.xml (${en.length * 2} URLs)`);
+
+// 3. llms.txt: the hand-written file from public/, plus any guide or landing page it
+//    doesn't mention yet (title and meta description from the pre-rendered page).
+const LLMS = join(OUT, 'llms.txt');
+let llms = readFileSync(LLMS, 'utf8');
+const added = [];
+const addTo = (heading, line) => {
+  const at = llms.indexOf(`\n${heading}\n`);
+  if (at < 0) throw new Error(`llms.txt has no "${heading}" section`);
+  const next = llms.indexOf('\n## ', at + heading.length + 2);
+  const end = next < 0 ? llms.length : next;
+  llms = llms.slice(0, end).replace(/\n*$/, '\n') + line + '\n' + (next < 0 ? '' : '\n' + llms.slice(end + 1));
+};
+for (const p of en) {
+  if (llms.includes(`(${SITE}${p})`)) continue;
+  const html = readFileSync(join(OUT, p === '/' ? '' : p.slice(1), 'index.html'), 'utf8');
+  const isGuide = p.startsWith('/guides/');
+  const isLanding = /"@type":"WebPage"[^<]*"datePublished"/.test(html) && p.split('/').length === 2;
+  if (!isGuide && !isLanding) continue;
+  const title = html.match(/<meta property="og:title" content="([^"]*)"/)[1].replace(/ \| You$/, '').replace(/&amp;/g, '&');
+  const desc = html.match(/<meta name="description" content="([^"]*)"/)[1].replace(/&amp;/g, '&');
+  addTo(isGuide ? '## Guides' : '## Main pages', `- [${title}](${SITE}${p}): ${desc}`);
+  added.push(p);
+}
+writeFileSync(LLMS, llms);
+console.log(`postbuild: 404.html + sitemap.xml (${en.length * 2} URLs) + llms.txt${added.length ? ` (added ${added.join(', ')})` : ''}`);

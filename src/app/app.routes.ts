@@ -1,6 +1,6 @@
 import { Routes } from '@angular/router';
 import { HomePage } from './pages/home/home.page';
-import { GUIDE_SLUGS } from './content/guide-slugs';
+import { GUIDES } from './content/guides/registry';
 import { LANDINGS } from './content/landing/landing';
 
 /** Every page exists twice: /story in English and /ur/story in Urdu. */
@@ -13,8 +13,9 @@ const pages: Routes = [
   { path: 'fund', loadComponent: () => import('./pages/fund/fund.page').then(m => m.FundPage) },
   { path: 'investors', loadComponent: () => import('./pages/investors/investors.page').then(m => m.InvestorsPage) },
   { path: 'privacy', loadComponent: () => import('./pages/privacy/privacy.page').then(m => m.PrivacyPage) },
-  { path: 'guides', loadComponent: () => import('./pages/guides/guides.page').then(m => m.GuidesPage) },
-  ...GUIDE_SLUGS.map(slug => ({ path: `guides/${slug}`, data: { slug }, loadComponent: () => import('./pages/guides/guide.page').then(m => m.GuidePage) })),
+  // Guides: each one's text is fetched (and pre-rendered) only for its own page; the hub fetches them all.
+  { path: 'guides', resolve: { guides: () => Promise.all(GUIDES.map(g => g.load())) }, loadComponent: () => import('./pages/guides/guides.page').then(m => m.GuidesPage) },
+  ...GUIDES.map(g => ({ path: `guides/${g.slug}`, resolve: { guide: g.load }, loadComponent: () => import('./pages/guides/guide.page').then(m => m.GuidePage) })),
   // Landing pages at the root; each one's text is fetched (and pre-rendered) only for its own page.
   ...LANDINGS.map(l => ({ path: l.slug, resolve: { content: l.load }, loadComponent: () => import('./pages/landing/landing.page').then(m => m.LandingPage) })),
   // Pre-rendered as 404.html; Firebase serves it with a real 404 status.

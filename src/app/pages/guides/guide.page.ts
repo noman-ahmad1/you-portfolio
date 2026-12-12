@@ -1,11 +1,12 @@
 import { Component, computed, inject } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
-import { LangService } from '../../core/lang.service';
+import { Bi, LangService } from '../../core/lang.service';
 import { pageContent } from '../../core/page';
 import { PageMeta, SITE } from '../../core/seo.service';
 import { RevealDirective } from '../../core/reveal.directive';
 import { faqPage, ORG, reviewed } from '../../core/schema';
-import { GUIDE_DATE, GUIDES, GUIDES_INDEX, Guide } from '../../content/guides';
+import { GUIDE_DATE, Guide } from '../../content/guides/guide';
+import { GUIDES_INDEX } from '../../content/guides/ui';
 import { PlayButtonComponent } from '../../shared/play-button.component';
 import { RichTextComponent } from '../../shared/rich-text.component';
 
@@ -107,8 +108,7 @@ function page(g: Guide, lang: 'en' | 'ur', more: string) {
 })
 export class GuidePage {
   lang = inject(LangService);
-  private slug: string = inject(ActivatedRoute).snapshot.data['slug'];
-  private find = (l: 'en' | 'ur') => GUIDES[l].find(x => x.slug === this.slug)!;
-  t = pageContent({ en: page(this.find('en'), 'en', GUIDES_INDEX.en.more), ur: page(this.find('ur'), 'ur', GUIDES_INDEX.ur.more) }, `/guides/${this.slug}`);
+  private guide: Bi<Guide> = inject(ActivatedRoute).snapshot.data['guide'];
+  t = pageContent({ en: page(this.guide.en, 'en', GUIDES_INDEX.en.more), ur: page(this.guide.ur, 'ur', GUIDES_INDEX.ur.more) }, `/guides/${this.guide.en.slug}`);
   idx = computed(() => this.lang.pick(GUIDES_INDEX));
 }

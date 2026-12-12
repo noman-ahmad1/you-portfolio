@@ -1,9 +1,10 @@
 import { Component, computed, inject } from '@angular/core';
-import { RouterLink } from '@angular/router';
-import { LangService } from '../../core/lang.service';
+import { ActivatedRoute, RouterLink } from '@angular/router';
+import { Bi, LangService } from '../../core/lang.service';
 import { pageContent } from '../../core/page';
 import { RevealDirective } from '../../core/reveal.directive';
-import { GUIDES, GUIDES_INDEX } from '../../content/guides';
+import { Guide } from '../../content/guides/guide';
+import { GUIDES_INDEX } from '../../content/guides/ui';
 
 @Component({
   selector: 'you-guides',
@@ -39,5 +40,6 @@ import { GUIDES, GUIDES_INDEX } from '../../content/guides';
 export class GuidesPage {
   lang = inject(LangService);
   t = pageContent(GUIDES_INDEX, '/guides');
-  guides = computed(() => this.lang.pick(GUIDES));
+  private all: Bi<Guide>[] = inject(ActivatedRoute).snapshot.data['guides'];
+  guides = computed(() => this.all.map(g => this.lang.pick(g)));
 }
