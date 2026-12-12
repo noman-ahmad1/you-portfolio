@@ -6,10 +6,97 @@
       "**/.*",
       "**/node_modules/**"
     ],
-    "rewrites": [
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "redirects": [
+      {
+        "source": "/journey",
+        "destination": "/story",
+        "type": 301
+      },
+      {
+        "source": "/partner",
+        "destination": "/organisations",
+        "type": 301
+      },
+      {
+        "source": "/volunteers",
+        "destination": "/listeners",
+        "type": 301
+      },
+      {
+        "source": "/universities",
+        "destination": "/organisations",
+        "type": 301
+      },
+      {
+        "source": "/ur/journey",
+        "destination": "/ur/story",
+        "type": 301
+      },
+      {
+        "source": "/ur/partner",
+        "destination": "/ur/organisations",
+        "type": 301
+      },
+      {
+        "source": "/ur/volunteers",
+        "destination": "/ur/listeners",
+        "type": 301
+      }
+    ],
+    "headers": [
+      {
+        "source": "!**/*.@(js|css|png|jpg|jpeg|webp|svg|ico|woff2)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(js|css)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(png|jpg|jpeg|webp|svg|ico|woff2)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=2592000"
+          }
+        ]
+      },
       {
         "source": "**",
-        "destination": "/index.html"
+        "headers": [
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "DENY"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self' mailto:; object-src 'none'; upgrade-insecure-requests"
+          }
+        ]
       }
     ]
   }

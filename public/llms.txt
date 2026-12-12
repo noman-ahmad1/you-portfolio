@@ -1,0 +1,32 @@
+# You
+
+> You is a free, anonymous, text-based mental health peer-support app for Pakistan, in Urdu and English. People talk to vetted volunteer listeners, an AI companion (Dodo) or moderated communities, under a handle instead of their name. You is peer support, not therapy, diagnosis or an emergency service.
+
+Android app: https://play.google.com/store/apps/details?id=com.youstartup.app
+Contact: you.startup.app@gmail.com
+
+## Main pages
+- [How it works](https://youpakistan.com/how-it-works): features, what is free, who can see what, safety
+- [Guides](https://youpakistan.com/guides): short, practical mental health guides for Pakistan, in English and Urdu
+
+## Guides
+- [Free mental health support in Pakistan](https://youpakistan.com/guides/free-mental-health-support-pakistan): free helplines, peer support and low-cost care, with hours
+- [Mental health helplines in Pakistan](https://youpakistan.com/guides/mental-health-helplines-pakistan): numbers, hours and what to say
+- [How to stop overthinking](https://youpakistan.com/guides/how-to-stop-overthinking): eight practical steps, including at night
+- [Stress kam karne ka tarika](https://youpakistan.com/guides/stress-kam-karne-ka-tarika): seven simple ways to reduce stress
+- [Exam stress](https://youpakistan.com/guides/exam-stress): boards, MDCAT and finals
+- [How to tell your parents you're not okay](https://youpakistan.com/guides/telling-your-parents)
+
+## More pages
+- [Become a volunteer listener](https://youpakistan.com/listeners)
+- [For universities and companies](https://youpakistan.com/organisations): from PKR 200 per person a month
+- [For NGOs and funders](https://youpakistan.com/fund)
+- [For investors](https://youpakistan.com/investors)
+- [Our story](https://youpakistan.com/story)
+- [Privacy policy](https://youpakistan.com/privacy)
+
+## Urdu
+Every page also exists in Urdu under /ur, e.g. https://youpakistan.com/ur
+
+## Safety
+If someone is in danger in Pakistan: Rescue 1122 or Police 15. Free helplines: Umang 0311 7786264; Taskeen 0316 827 5336 (Mon-Sat, 11 am-11 pm); Rozan 0800 22444 (Mon-Fri, 9:30 am-5 pm); Sehat Tahaffuz 1166.

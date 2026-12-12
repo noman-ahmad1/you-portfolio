@@ -1,0 +1,174 @@
+@let c = t();
+
+<!-- 1. Hero -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>
+        <span class="eyebrow">{{ c.hero.kicker }}</span>
+        <span class="ask serif-i">{{ c.hero.ask }}</span>
+        <span class="display">{{ c.hero.title }}</span>
+      </h1>
+      <p class="lede" rv>{{ c.hero.lede }}</p>
+      <div class="cta" rv>
+        <you-play />
+        <a class="arrow-link" [routerLink]="lang.link('/how-it-works')">{{ c.hero.secondary }} <span class="ar">→</span></a>
+      </div>
+      <ul class="trust" rv>
+        @for (x of c.hero.trust; track x) { <li class="chip"><span class="dot"></span>{{ x }}</li> }
+      </ul>
+    </div>
+    <div class="hero-art">
+      <you-jali [bubbles]="c.hero.bubbles" [caption]="c.hero.caption" [label]="c.hero.jaliLabel" />
+    </div>
+  </div>
+</section>
+
+<!-- 2. Whatever it is -->
+<section class="section on-surface whatever">
+  <div class="wrap">
+    <div class="head" rv>
+      <p class="eyebrow">{{ c.whatever.eyebrow }}</p>
+      <h2 class="h2">{{ c.whatever.title }}</h2>
+    </div>
+    <ol class="notes">
+      @for (n of c.whatever.notes; track $index) {
+        <li rv>
+          <span class="idx num">{{ ($index + 1).toString().padStart(2, '0') }}</span>
+          <q class="roman">{{ n.text }}</q>
+          <a class="door" [routerLink]="lang.link(base(n.path))" [fragment]="frag(n.path)">{{ n.door }} <span class="ar">→</span></a>
+        </li>
+      }
+    </ol>
+    <p class="small foot" rv>{{ c.whatever.foot }}</p>
+  </div>
+</section>
+
+<!-- 3. The gap -->
+<section class="section on-booth gap">
+  <div class="wrap">
+    <div class="gap-head" rv>
+      <p class="eyebrow">{{ c.gap.eyebrow }}</p>
+      <h2 class="h2">{{ c.gap.title }}</h2>
+    </div>
+    <div class="stats">
+      @for (s of c.gap.stats; track s.n; let i = $index) {
+        <figure rv [class]="'d' + (i + 1)">
+          <p class="big num ltr">{{ s.n }}<span>{{ s.unit }}</span></p>
+          <figcaption>{{ s.label }}</figcaption>
+          <a class="src latin" [href]="s.url" target="_blank" rel="noopener">{{ s.src }} ↗</a>
+        </figure>
+      }
+    </div>
+    <div class="gap-body">
+      <p class="lede" rv>{{ c.gap.body }}</p>
+      <p class="lede" rv>{{ c.gap.body2 }}</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Try it -->
+<section class="section demo" id="try">
+  <div class="wrap demo-grid">
+    <div class="demo-copy">
+      <p class="eyebrow" rv>{{ c.demo.eyebrow }}</p>
+      <h2 class="h2" rv>{{ c.demo.title }}</h2>
+      <p class="lede" rv>{{ c.demo.body }}</p>
+      <ul class="points">
+        @for (p of c.demo.points; track p.b) { <li rv><b>{{ p.b }}</b> {{ p.t }}</li> }
+      </ul>
+    </div>
+    <div rv><you-mood-demo /></div>
+  </div>
+</section>
+
+<!-- 5. Six ways in -->
+<section class="section on-paper ways">
+  <div class="wrap">
+    <div class="ways-head" rv>
+      <div>
+        <p class="eyebrow">{{ c.ways.eyebrow }}</p>
+        <h2 class="h2">{{ c.ways.title }}</h2>
+      </div>
+      <p class="body">{{ c.ways.body }}</p>
+    </div>
+    <you-features />
+  </div>
+</section>
+
+<!-- 6. Start + free promise -->
+<section class="section start">
+  <div class="wrap">
+    <div class="start-head" rv>
+      <p class="eyebrow">{{ c.start.eyebrow }}</p>
+      <h2 class="h2">{{ c.start.title }}</h2>
+    </div>
+    <ol class="steps">
+      @for (s of c.start.steps; track s.t; let i = $index) {
+        <li rv [class]="'d' + (i + 1)">
+          <span class="sn num">{{ i + 1 }}</span>
+          <h3 class="h3">{{ s.t }}</h3>
+          <p class="body">{{ s.d }}</p>
+        </li>
+      }
+    </ol>
+    <div class="booth" rv>
+      <div class="jali-band thin"></div>
+      <div class="booth-in">
+        <div>
+          <p class="eyebrow">{{ c.start.promiseEyebrow }}</p>
+          <p class="h2">{{ c.start.promise }}</p>
+        </div>
+        <div class="booth-r">
+          <p>{{ c.start.promiseBody }}</p>
+          <you-play tone="light" />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Listeners -->
+<section class="section tight on-surface listen">
+  <div class="wrap listen-grid">
+    <div rv>
+      <p class="eyebrow">{{ c.listen.eyebrow }}</p>
+      <h2 class="h2">{{ c.listen.title }}</h2>
+    </div>
+    <div class="listen-r" rv>
+      <p class="lede">{{ c.listen.body }}</p>
+      <a class="btn ghost" [routerLink]="lang.link('/listeners')">{{ c.listen.cta }} <span>→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Reach -->
+<section class="section reach">
+  <div class="wrap">
+    <div class="reach-head" rv>
+      <p class="eyebrow">{{ c.reach.eyebrow }}</p>
+      <h2 class="h2">{{ c.reach.title }}</h2>
+    </div>
+    <div class="paths">
+      @for (p of c.reach.paths; track p.k; let i = $index) {
+        <a class="path" [routerLink]="lang.link(p.path)" rv [class]="'path d' + (i + 1)">
+          <span class="eyebrow no-rule">{{ p.who }}</span>
+          <h3 class="h3">{{ p.t }}</h3>
+          <p class="body">{{ p.d }}</p>
+          <span class="arrow-link">{{ p.cta }} <span class="ar">→</span></span>
+        </a>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- 9. Final -->
+<section class="section tight final on-surface">
+  <div class="wrap final-in" rv>
+    <h2 class="h1">{{ c.final.title }}</h2>
+    <div class="final-r">
+      <p class="lede">{{ c.final.sub }}</p>
+      <you-play />
+    </div>
+  </div>
+</section>
