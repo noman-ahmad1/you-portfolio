@@ -24,4 +24,5 @@ export const GUIDES: { slug: string; cluster: Cluster; load: () => Promise<Bi<Gu
   { slug: 'free-mental-health-support-pakistan', cluster: 'help', load: () => import('./free-mental-health-support-pakistan').then(m => m.GUIDE) },
   { slug: 'how-to-stop-overthinking', cluster: 'feelings', load: () => import('./how-to-stop-overthinking').then(m => m.GUIDE) },
   { slug: 'stress-kam-karne-ka-tarika', cluster: 'feelings', load: () => import('./stress-kam-karne-ka-tarika').then(m => m.GUIDE) },
+  { slug: 'feeling-lonely', cluster: 'feelings', load: () => import('./feeling-lonely').then(m => m.GUIDE) },
 ];

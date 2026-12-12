@@ -22,7 +22,7 @@ const en = {
     title: 'You don’t need a diagnosis. You don’t even need a name for it.',
     notes: [
       { text: 'Boards mein teen hafte reh gaye hain aur neend nahi aati.', door: 'Dodo, at 2 am', path: '/guides/exam-stress' },
-      { text: 'Hostel ka pehla semester hai. Yahan koi apna nahi.', door: 'Communities', path: '/how-it-works#communities' },
+      { text: 'Hostel ka pehla semester hai. Yahan koi apna nahi.', door: 'Feeling lonely', path: '/guides/feeling-lonely' },
       { text: 'Ghar wale rishta dhoond rahe hain, aur main tayyar nahi.', door: 'A listener', path: '/how-it-works#listeners' },
       { text: 'Degree ho gayi, naukri nahi mili. Har koi poochta hai.', door: 'A listener', path: '/how-it-works#listeners' },
       { text: 'Ammi ko kaise bataun ke main theek nahi?', door: 'Your journal', path: '/guides/telling-your-parents' },
@@ -113,7 +113,7 @@ const ur: typeof en = {
     title: 'کسی تشخیص کی ضرورت نہیں۔ یہ بھی ضروری نہیں کہ آپ کو اس کا نام معلوم ہو۔',
     notes: [
       { text: 'بورڈز میں تین ہفتے رہ گئے ہیں اور نیند نہیں آتی۔', door: 'ڈوڈو، رات 2 بجے', path: '/guides/exam-stress' },
-      { text: 'ہاسٹل کا پہلا سمسٹر ہے۔ یہاں کوئی اپنا نہیں۔', door: 'کمیونٹیز', path: '/how-it-works#communities' },
+      { text: 'ہاسٹل کا پہلا سمسٹر ہے۔ یہاں کوئی اپنا نہیں۔', door: 'TODO-URDU تنہائی', path: '/guides/feeling-lonely' },
       { text: 'گھر والے رشتہ ڈھونڈ رہے ہیں، اور میں تیار نہیں۔', door: 'ایک سامع', path: '/how-it-works#listeners' },
       { text: 'ڈگری ہو گئی، نوکری نہیں ملی۔ ہر کوئی پوچھتا ہے۔', door: 'ایک سامع', path: '/how-it-works#listeners' },
       { text: 'امی کو کیسے بتاؤں کہ میں ٹھیک نہیں؟', door: 'آپ کی ڈائری', path: '/guides/telling-your-parents' },

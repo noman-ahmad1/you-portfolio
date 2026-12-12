@@ -41,7 +41,7 @@ const en = {
   faqTitle: 'Questions people ask',
   faq: [
     { q: 'Is You really free?', a: 'Yes. Mood, journal, communities, a daily allowance of Dodo and your first three listener chats are free, and anything to do with your safety is always free. YOU+ adds more, starting with a free week.' },
-    { q: 'Is this therapy?', a: 'No. You offers peer support and self-help tools. Our listeners are trained volunteers, not counsellors, psychologists or doctors. If you need more than a listener, we’ll point you to people who can help.' },
+    { q: 'Is this therapy?', a: 'No. You offers peer support and self-help tools. Our listeners are trained volunteers, not counsellors, psychologists or doctors. If you need more than a listener, we’ll point you to people who can help.', link: { t: 'What peer support is →', p: '/peer-support' } },
     { q: 'Who are the listeners?', a: 'Students and young professionals who volunteer a few hours a week. Each one is interviewed by a psychologist, trained in a small group, and supported by a supervisor. A new listener’s first three chats are reviewed.', link: { t: 'How to become a listener →', p: '/listeners' } },
     { q: 'Who can read my chats with a listener?', a: 'Only you and your listener. If someone may be in danger, if you report your listener, or in a new listener’s first three chats, our safety team can read that chat to help. Chats are deleted 30 days after they end, or after three months if they were escalated.', link: { t: 'Read the privacy policy →', p: '/privacy' } },
     { q: 'Is my journal private?', a: 'Yes. Your journal entries, written and voice, can only be opened by you. Our team and listeners cannot read them.', link: { t: 'Read the privacy policy →', p: '/privacy' } },
@@ -90,7 +90,7 @@ const ur: typeof en = {
   faqTitle: 'لوگ کیا پوچھتے ہیں',
   faq: [
     { q: 'کیا You واقعی مفت ہے؟', a: 'جی ہاں۔ موڈ، ڈائری، کمیونٹیز، روزانہ ڈوڈو کی کچھ حد اور پہلی تین سامع چیٹس مفت ہیں، اور آپ کی حفاظت سے جڑی ہر چیز ہمیشہ مفت ہے۔ ⁦YOU+⁩ مزید سہولتیں دیتا ہے، ایک مفت ہفتے کے ساتھ۔' },
-    { q: 'کیا یہ تھراپی ہے؟', a: 'نہیں۔ You ساتھیوں کا سہارا اور اپنی مدد آپ کے ٹولز فراہم کرتی ہے۔ ہمارے سامع تربیت یافتہ رضاکار ہیں، کاؤنسلر، ماہرِ نفسیات یا ڈاکٹر نہیں۔ اگر آپ کو سامع سے زیادہ کی ضرورت ہو تو ہم آپ کو ان لوگوں تک پہنچائیں گے جو مدد کر سکتے ہیں۔' },
+    { q: 'کیا یہ تھراپی ہے؟', a: 'نہیں۔ You ساتھیوں کا سہارا اور اپنی مدد آپ کے ٹولز فراہم کرتی ہے۔ ہمارے سامع تربیت یافتہ رضاکار ہیں، کاؤنسلر، ماہرِ نفسیات یا ڈاکٹر نہیں۔ اگر آپ کو سامع سے زیادہ کی ضرورت ہو تو ہم آپ کو ان لوگوں تک پہنچائیں گے جو مدد کر سکتے ہیں۔', link: { t: 'TODO-URDU پیئر سپورٹ کیا ہے ←', p: '/peer-support' } },
     { q: 'سامع کون ہیں؟', a: 'طلبہ اور نوجوان پیشہ ور جو ہفتے میں چند گھنٹے رضاکارانہ طور پر دیتے ہیں۔ ہر ایک کا انٹرویو ایک ماہرِ نفسیات لیتا ہے، چھوٹے گروپ میں تربیت ہوتی ہے، اور ایک نگران ساتھ ہوتا ہے۔ نئے سامع کی پہلی تین چیٹس کا جائزہ لیا جاتا ہے۔', link: { t: 'سامع کیسے بنیں ←', p: '/listeners' } },
     { q: 'سامع کے ساتھ میری چیٹس کون پڑھ سکتا ہے؟', a: 'صرف آپ اور آپ کا سامع۔ اگر کسی کو خطرہ ہو، آپ سامع کی شکایت کریں، یا نئے سامع کی پہلی تین چیٹس میں، ہماری سیفٹی ٹیم مدد کے لیے وہ چیٹ پڑھ سکتی ہے۔ چیٹس ختم ہونے کے 30 دن بعد مٹا دی جاتی ہیں، یا اگر ہنگامی طور پر آگے بھیجی گئی ہوں تو تین ماہ بعد۔', link: { t: 'پرائیویسی پالیسی پڑھیں ←', p: '/privacy' } },
     { q: 'کیا میری ڈائری نجی ہے؟', a: 'جی ہاں۔ آپ کی ڈائری، لکھی ہوئی ہو یا آواز میں، صرف آپ کھول سکتے ہیں۔ ہماری ٹیم اور سامع اسے نہیں پڑھ سکتے۔', link: { t: 'پرائیویسی پالیسی پڑھیں ←', p: '/privacy' } },

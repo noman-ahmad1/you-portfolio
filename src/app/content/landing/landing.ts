@@ -25,4 +25,6 @@ export interface Landing {
 /** Every landing page. Each one's text lives in its own file next to this one
  *  and is downloaded only on that page:
  *  { slug: 'peer-support', load: () => import('./peer-support').then(m => m.PEER_SUPPORT) } */
-export const LANDINGS: { slug: string; load: () => Promise<Bi<Landing>> }[] = [];
+export const LANDINGS: { slug: string; load: () => Promise<Bi<Landing>> }[] = [
+  { slug: 'peer-support', load: () => import('./peer-support').then(m => m.PEER_SUPPORT) },
+];
