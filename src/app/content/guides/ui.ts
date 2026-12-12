@@ -11,6 +11,7 @@ export const GUIDES_INDEX = {
     faq: 'Common questions',
     sources: 'Sources',
     reviewedBy: 'Reviewed by',
+    groups: { feelings: 'Feelings', help: 'Getting help', life: 'Family and life' },
   },
   ur: {
     meta: { crumb: 'رہنمائی', title: 'پاکستان کے نوجوانوں کے لیے ذہنی صحت کی رہنمائی | You', description: 'اردو اور انگریزی میں مختصر رہنمائی: زیادہ سوچنا، اسٹریس، امتحان کا دباؤ، والدین کو بتانا، اور پاکستان میں ذہنی صحت کی مفت مدد۔' },
@@ -23,5 +24,6 @@ export const GUIDES_INDEX = {
     faq: 'عام سوالات',
     sources: 'حوالے',
     reviewedBy: 'نظرِ ثانی:',
+    groups: { feelings: 'احساسات', help: 'مدد کیسے لیں', life: 'خاندان اور زندگی' },
   },
 };
