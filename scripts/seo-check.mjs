@@ -5,13 +5,14 @@
 //   unique title and description, one canonical pointing at itself, en/ur/x-default
 //   hreflang to pages that exist, matching <html lang>, share tags, exactly one <h1>,
 //   valid JSON-LD, internal links that resolve (and not to a redirect), no unconverted
-//   [text](/path) link markup, every page in the sitemap.
+//   [text](/path) link markup, no draft markers (TODO), every page in the sitemap.
 //
 // Strategy rules (You Pakistan 3-month SEO content strategy). They fail the build for
 // pages first published on or after STRATEGY_START and are listed as warnings for older ones:
 //   articles link to the helplines guide before their first section, and to both
 //   pillars (/peer-support and the free support guide); at least 3 FAQ questions;
-//   no page linked twice; at least 2 links in from other pages' content.
+//   no page linked twice; at least 2 links in from other pages' content; a named
+//   clinical reviewer (standard 1: no strategy page goes live without sign-off).
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -101,6 +102,8 @@ for (const p of indexable) {
   const leftover = main.replace(/<[^>]+>/g, '').match(/\[[^\]]+\]\([^)\s]+\)/);
   if (leftover) err(p, `link markup shown as text: ${leftover[0]} (links must start with / or https://)`);
   if (!sitemap.includes(`<loc>${url}</loc>`)) err(p, 'not in sitemap.xml');
+  const todo = h.match(/TODO[-\w]*/);
+  if (todo) err(p, `draft marker ${todo[0]} still in the page`);
 }
 for (const p of Object.keys(pages)) {
   for (const l of new Set(pages[p].links)) {
@@ -145,6 +148,7 @@ for (const p of indexable) {
   if (twice.length) problems.push(`links more than once to ${twice.join(', ')}`);
   const into = inbound[p]?.size ?? 0;
   if (into < 2) problems.push(`${into} links in from other pages' content (want 2+)`);
+  if (!found.some(n => n.reviewedBy)) problems.push('no clinical reviewer');
 
   if (!problems.length) continue;
   if (dated.datePublished >= STRATEGY_START) problems.forEach(m => err(p, m));
