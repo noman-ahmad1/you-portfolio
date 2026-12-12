@@ -4,7 +4,8 @@
     "ignore": [
       "firebase.json",
       "**/.*",
-      "**/node_modules/**"
+      "**/node_modules/**",
+      "index.csr.html"
     ],
     "cleanUrls": true,
     "trailingSlash": false,
@@ -42,6 +43,11 @@
       {
         "source": "/ur/volunteers",
         "destination": "/ur/listeners",
+        "type": 301
+      },
+      {
+        "source": "/ur/universities",
+        "destination": "/ur/organisations",
         "type": 301
       }
     ],

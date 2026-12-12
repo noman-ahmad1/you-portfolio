@@ -1,7 +1,9 @@
 // Runs automatically after `npm run build`.
 // 1. 404.html: Firebase serves it (with a real 404 status) for unknown addresses.
-// 2. sitemap.xml: every pre-rendered page, with English/Urdu pairs and today's date.
-import { copyFileSync, existsSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+// 2. sitemap.xml: every pre-rendered page, with English/Urdu pairs and the date
+//    its content last changed (Google ignores lastmod if it's always "today").
+import { execFileSync } from 'node:child_process';
+import { copyFileSync, existsSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const OUT = 'dist/you-portfolio/browser';
@@ -27,9 +29,29 @@ const en = ['/', ...pages.filter(p => !p.startsWith('/ur') && !SKIP.has(p) && p 
 const priority = p => (p === '/' ? '1.0' : p === '/how-it-works' ? '0.9' : p.startsWith('/guides') ? '0.8' : p === '/privacy' ? '0.3' : '0.7');
 const today = new Date().toISOString().slice(0, 10);
 const urOf = p => (p === '/' ? '/ur' : `/ur${p}`);
+
+// Source files whose text each page shows (shared header/footer left out on purpose).
+const SOURCES = {
+  '/': ['src/app/pages/home', 'src/app/content/home.ts', 'src/app/content/features.ts', 'src/app/content/mood-demo.ts'],
+  '/how-it-works': ['src/app/pages/how', 'src/app/content/features.ts'],
+  '/guides': ['src/app/pages/guides/guides.page.ts', 'src/app/content/guides.ts', 'src/app/content/guides-more.ts'],
+  '/organisations': ['src/app/pages/orgs'],
+};
+const git = args => { try { return execFileSync('git', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim(); } catch { return ''; } };
+const lastmod = p => {
+  // Guides carry their own date in the Article schema (dateModified).
+  const html = readFileSync(join(OUT, p === '/' ? '' : p.slice(1), 'index.html'), 'utf8');
+  const fromSchema = html.match(/"dateModified":"(\d{4}-\d{2}-\d{2})"/)?.[1];
+  if (fromSchema) return fromSchema;
+  const files = SOURCES[p] ?? [`src/app/pages${p}`];
+  if (git(['status', '--porcelain', '--', ...files])) return today; // edited, not yet committed
+  return git(['log', '-1', '--format=%cs', '--', ...files]) || undefined; // no git: leave it out
+};
+const dates = Object.fromEntries(en.map(p => [p, lastmod(p)]));
+
 const entry = (loc, p) => `  <url>
-    <loc>${SITE}${loc}</loc>
-    <lastmod>${today}</lastmod>
+    <loc>${SITE}${loc}</loc>${dates[p] ? `
+    <lastmod>${dates[p]}</lastmod>` : ''}
     <priority>${priority(p)}</priority>
     <xhtml:link rel="alternate" hreflang="en" href="${SITE}${p}"/>
     <xhtml:link rel="alternate" hreflang="ur" href="${SITE}${urOf(p)}"/>

@@ -12,6 +12,8 @@ export interface PageMeta {
   jsonLd?: object;
   /** Keep this page out of search results (the 404 page). */
   noindex?: boolean;
+  /** Set on guides: share cards become og:type=article with these ISO dates. */
+  article?: { published: string; modified: string };
 }
 
 export const SITE = 'https://youpakistan.com';
@@ -49,12 +51,20 @@ export class SeoService {
       ['name', 'twitter:title', m.title],
       ['name', 'twitter:description', m.description],
       ['name', 'twitter:image', image],
+      ['property', 'og:type', m.article ? 'article' : 'website'],
     ];
     for (const [attr, key, content] of tags) this.meta.updateTag({ [attr]: key, content } as any, `${attr}="${key}"`);
 
+    // Article dates only on guides; removed again when navigating to any other page.
+    for (const [key, value] of [['published_time', m.article?.published], ['modified_time', m.article?.modified]]) {
+      if (value) this.meta.updateTag({ property: `article:${key}`, content: value }, `property="article:${key}"`);
+      else this.meta.removeTag(`property="article:${key}"`);
+    }
+
     if (m.noindex) {
-      // A 404 has no canonical or language twin.
+      // A 404 has no canonical, language twin or shareable address.
       this.doc.head.querySelectorAll('link[rel="canonical"], link[rel="alternate"][hreflang]').forEach(l => l.remove());
+      this.meta.removeTag('property="og:url"');
     } else {
       this.link('canonical', url);
       this.link('alternate', SITE + en, 'en');

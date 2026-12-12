@@ -13,6 +13,7 @@ function page(g: Guide, lang: 'en' | 'ur', more: string) {
     title: g.metaTitle,
     description: g.description,
     crumb: g.crumb,
+    article: { published: GUIDE_DATE, modified: g.updated ?? GUIDE_DATE },
     jsonLd: { '@context': 'https://schema.org', '@graph': [{
       '@type': 'Article',
       headline: g.title,
