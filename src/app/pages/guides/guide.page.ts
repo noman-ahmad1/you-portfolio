@@ -4,44 +4,45 @@ import { LangService } from '../../core/lang.service';
 import { pageContent } from '../../core/page';
 import { PageMeta, SITE } from '../../core/seo.service';
 import { RevealDirective } from '../../core/reveal.directive';
+import { faqPage, ORG, reviewed } from '../../core/schema';
 import { GUIDE_DATE, GUIDES, GUIDES_INDEX, Guide } from '../../content/guides';
 import { PlayButtonComponent } from '../../shared/play-button.component';
+import { RichTextComponent } from '../../shared/rich-text.component';
 
 function page(g: Guide, lang: 'en' | 'ur', more: string) {
   const url = `${SITE}${lang === 'ur' ? '/ur' : ''}/guides/${g.slug}`;
+  const published = g.published ?? GUIDE_DATE;
+  const updated = g.updated ?? published;
   const meta: PageMeta = {
     title: g.metaTitle,
     description: g.description,
     crumb: g.crumb,
-    article: { published: GUIDE_DATE, modified: g.updated ?? GUIDE_DATE },
+    article: { published, modified: updated },
     jsonLd: { '@context': 'https://schema.org', '@graph': [{
       '@type': 'Article',
       headline: g.title,
       description: g.description,
       inLanguage: lang,
-      datePublished: GUIDE_DATE,
-      dateModified: g.updated ?? GUIDE_DATE,
+      datePublished: published,
+      dateModified: updated,
       mainEntityOfPage: url,
       image: `${SITE}/assets/og/share-${lang}.jpg`,
-      author: { '@id': `${SITE}/#org` },
-      publisher: { '@id': `${SITE}/#org` },
+      author: ORG,
+      publisher: ORG,
       ...(g.sources?.length ? { citation: g.sources.map(x => x.url) } : {}),
     },
-    ...(g.faq?.length ? [{
-      '@type': 'FAQPage',
-      inLanguage: lang,
-      mainEntity: g.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
-    }] : []),
+    ...(g.faq?.length ? [faqPage(g.faq, lang)] : []),
+    // The page the Article lives on, carrying the clinical sign-off.
+    ...(g.reviewer ? [{ '@type': 'WebPage', '@id': url, url, inLanguage: lang, ...reviewed(g.reviewer) }] : []),
     ] },
   };
-  const updated = g.updated ?? GUIDE_DATE;
   const updatedLabel = new Date(updated + 'T00:00:00Z').toLocaleDateString(lang === 'ur' ? 'ur-PK' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   return { meta, g, more, updated, updatedLabel };
 }
 
 @Component({
   selector: 'you-guide',
-  imports: [RouterLink, RevealDirective, PlayButtonComponent],
+  imports: [RouterLink, RevealDirective, PlayButtonComponent, RichTextComponent],
   template: `
     @let c = t(); @let g = c.g;
     <article>
@@ -49,8 +50,9 @@ function page(g: Guide, lang: 'en' | 'ur', more: string) {
         <div class="wrap gh">
           <a class="eyebrow back" [routerLink]="lang.link('/guides')">{{ idx().eyebrow }}</a>
           <h1 class="h1">{{ g.title }}</h1>
-          <p class="small">{{ idx().updated }} <time [attr.datetime]="c.updated">{{ c.updatedLabel }}</time> · {{ g.read }}</p>
-          <p class="lede">{{ g.intro }}</p>
+          <p class="small">{{ idx().updated }} <time [attr.datetime]="c.updated">{{ c.updatedLabel }}</time> · {{ g.read }}@if (g.reviewer) { · {{ idx().reviewedBy }} {{ g.reviewer.name }}, {{ g.reviewer.credential }}}</p>
+          <p class="lede" [youRich]="g.intro"></p>
+          @if (g.topNote) { <p class="top-note" [youRich]="g.topNote"></p> }
         </div>
       </header>
       <div class="section on-surface">
@@ -58,16 +60,16 @@ function page(g: Guide, lang: 'en' | 'ur', more: string) {
           @for (s of g.sections; track s.h) {
             <section class="sec" rv>
               <h2 class="h2">{{ s.h }}</h2>
-              @for (p of s.p ?? []; track $index) { <p class="lede">{{ p }}</p> }
-              @if (s.list) { <ul class="check">@for (li of s.list; track li) { <li>{{ li }}</li> }</ul> }
-              @if (s.quote) { <blockquote class="q">{{ s.quote }}</blockquote> }
+              @for (p of s.p ?? []; track $index) { <p class="lede" [youRich]="p"></p> }
+              @if (s.list) { <ul class="check">@for (li of s.list; track li) { <li [youRich]="li"></li> }</ul> }
+              @if (s.quote) { <blockquote class="q" [youRich]="s.quote"></blockquote> }
             </section>
           }
           @if (g.faq?.length) {
             <section class="sec" rv>
               <h2 class="h2">{{ idx().faq }}</h2>
               @for (f of g.faq; track f.q) {
-                <div class="qa"><h3 class="h3">{{ f.q }}</h3><p class="lede">{{ f.a }}</p></div>
+                <div class="qa"><h3 class="h3">{{ f.q }}</h3><p class="lede" [youRich]="f.a"></p></div>
               }
             </section>
           }
@@ -95,6 +97,7 @@ function page(g: Guide, lang: 'en' | 'ur', more: string) {
     .sec { display: grid; gap: 16px; }
     .sec .lede { color: var(--ink); font-size: 1.06rem; }
     .check li { font-size: 1.04rem; }
+    .top-note { margin: 0; padding: 14px 18px; border-radius: 14px; background: var(--paper); border: 1px solid var(--line); font-size: .98rem; color: var(--ink); max-width: 46em; }
     .q { margin: 0; padding: 18px 22px; border-inline-start: 3px solid var(--mauve-text); background: var(--paper); border-radius: 12px; font-size: 1.1rem; }
     .qa { display: grid; gap: 6px; }
     .src ul { margin: 8px 0 0; padding-inline-start: 18px; display: grid; gap: 6px; font-size: .92rem; color: var(--ink-2); }

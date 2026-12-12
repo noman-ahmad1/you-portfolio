@@ -5,8 +5,10 @@
  * (help_view.dart). Have the clinical lead review before promoting widely.
  */
 import { EN_MORE, UR_MORE } from './guides-more';
+import { Faq, Reviewer, Section, Source } from './types';
 
-export interface GuideSection { h: string; p?: string[]; list?: string[]; quote?: string; }
+/** Text in intro, topNote, sections and FAQ answers may contain links: [descriptive text](/path). */
+export type GuideSection = Section;
 export interface Guide {
   slug: string;
   title: string;          // H1 and headline
@@ -15,10 +17,14 @@ export interface Guide {
   crumb: string;
   read: string;           // "4 min read"
   intro: string;
+  /** Shown right under the intro, e.g. a link to the helplines guide (strategy: "crisis route first"). */
+  topNote?: string;
   sections: GuideSection[];
-  faq?: { q: string; a: string }[];      // shown on the page and as FAQPage schema
-  sources?: { t: string; url: string }[];
-  updated?: string;       // ISO date of the last content change; defaults to GUIDE_DATE
+  faq?: Faq[];            // shown on the page and as FAQPage schema
+  sources?: Source[];
+  published?: string;     // ISO date first published; defaults to GUIDE_DATE
+  updated?: string;       // ISO date of the last content change; defaults to the published date
+  reviewer?: Reviewer;    // shown as "Reviewed by …" and as reviewedBy schema
   next: { t: string; p: string }[];
 }
 
@@ -339,6 +345,7 @@ export const GUIDES_INDEX = {
     updated: 'Updated',
     faq: 'Common questions',
     sources: 'Sources',
+    reviewedBy: 'Reviewed by',
   },
   ur: {
     meta: { crumb: 'رہنمائی', title: 'پاکستان کے نوجوانوں کے لیے ذہنی صحت کی رہنمائی | You', description: 'اردو اور انگریزی میں مختصر رہنمائی: زیادہ سوچنا، اسٹریس، امتحان کا دباؤ، والدین کو بتانا، اور پاکستان میں ذہنی صحت کی مفت مدد۔' },
@@ -350,5 +357,6 @@ export const GUIDES_INDEX = {
     updated: 'اپ ڈیٹ',
     faq: 'عام سوالات',
     sources: 'حوالے',
+    reviewedBy: 'نظرِ ثانی:',
   },
 };
