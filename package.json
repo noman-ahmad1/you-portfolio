@@ -7,7 +7,8 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "postbuild": "node scripts/postbuild.mjs"
+    "postbuild": "node scripts/postbuild.mjs && node scripts/seo-check.mjs",
+    "seo-check": "node scripts/seo-check.mjs"
   },
   "private": true,
   "dependencies": {
