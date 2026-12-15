@@ -1,13 +1,13 @@
 const en = {
   meta: {
     title: 'YOU | Free, Anonymous Mental Health Support App in Pakistan',
-    description: 'Log kya kahenge? Talk to a volunteer listener, an AI companion or people who get it, by text, under a name you choose. Free, in Urdu and English.',
+    description: 'Log kya kahenge? Talk to people who get it or an AI companion, by text, under a name you choose. Free, in Urdu and English.',
   },
   hero: {
     kicker: 'Free, anonymous mental health support in Pakistan',
     ask: 'Log kya kahenge?',
     title: 'Here, nobody knows it’s you.',
-    lede: 'YOU is a free app where you can talk to a volunteer listener, an AI companion, or people going through the same thing. It’s all by text, under a name you choose, so there’s no phone call and nobody at home, college or work will know.',
+    lede: 'YOU is a free app where you can talk to people going through the same thing, or to an AI companion. Our first volunteer listeners are in training now. It’s all by text, under a name you choose, so there’s no phone call and nobody at home, college or work will know.',
     secondary: 'See how it works',
     trust: ['Free to start', 'Urdu & English', 'For Android'],
     bubbles: [
@@ -23,8 +23,8 @@ const en = {
     notes: [
       { text: 'Boards mein teen hafte reh gaye hain aur neend nahi aati.', door: 'Dodo, at 2 am', path: '/guides/exam-stress' },
       { text: 'Hostel ka pehla semester hai. Yahan koi apna nahi.', door: 'Feeling lonely', path: '/guides/feeling-lonely' },
-      { text: 'Ghar wale rishta dhoond rahe hain, aur main tayyar nahi.', door: 'A listener', path: '/how-it-works#listeners' },
-      { text: 'Degree ho gayi, naukri nahi mili. Har koi poochta hai.', door: 'A listener', path: '/how-it-works#listeners' },
+      { text: 'Ghar wale rishta dhoond rahe hain, aur main tayyar nahi.', door: 'Communities', path: '/how-it-works#communities' },
+      { text: 'Degree ho gayi, naukri nahi mili. Har koi poochta hai.', door: 'Communities', path: '/how-it-works#communities' },
       { text: 'Ammi ko kaise bataun ke main theek nahi?', door: 'Your journal', path: '/guides/telling-your-parents' },
       { text: 'Pata nahi kya hua hai. Bas sab bhaari lagta hai.', door: 'Mood check-in', path: '/how-it-works#mood' },
     ],
@@ -47,7 +47,7 @@ const en = {
     body: 'This is the app’s real mood check-in, shrunk onto the page. Pick a mood and see what YOU would offer next: a listener, Dodo, a breathing exercise or a private page.',
     points: [
       { b: 'Lighter days', t: 'get saved, so you can find them again.' },
-      { b: 'Heavier days', t: 'always offer a real person first, and help numbers if you’re not safe.' },
+      { b: 'Heavier days', t: 'always offer someone to talk to, and help numbers if you’re not safe.' },
       { b: 'Over weeks', t: 'you start to see what your hard days have in common.' },
     ],
   },
@@ -62,7 +62,7 @@ const en = {
     steps: [
       { t: 'Download YOU', d: 'Free on Google Play. It’s text-first, so it stays light on data.' },
       { t: 'Pick a handle', d: 'Something like @sada_insan. Your real name is never shown to anyone you talk to.' },
-      { t: 'Choose a door', d: 'Talk to a listener, talk to Dodo, join a circle, or just log how you feel and leave it there.' },
+      { t: 'Choose a door', d: 'Talk to Dodo, join a circle, or just log how you feel and leave it there.' },
     ],
     promiseEyebrow: 'What’s free',
     promise: 'What keeps you safe is always free.',
@@ -92,13 +92,13 @@ const en = {
 const ur: typeof en = {
   meta: {
     title: 'YOU | پاکستان میں مفت اور گمنام ذہنی صحت کی سپورٹ ایپ',
-    description: 'ایک رضاکار سامع، AI ساتھی یا اپنے جیسے لوگوں سے لکھ کر بات کریں، اپنے چنے ہوئے نام سے۔ مفت، اردو اور انگریزی میں۔',
+    description: 'اپنے جیسے لوگوں یا AI ساتھی سے لکھ کر بات کریں، اپنے چنے ہوئے نام سے۔ مفت، اردو اور انگریزی میں۔',
   },
   hero: {
     kicker: 'پاکستان میں مفت اور گمنام ذہنی صحت کی سپورٹ',
     ask: 'لوگ کیا کہیں گے؟',
     title: 'یہاں کسی کو پتا نہیں کہ آپ کون ہیں۔',
-    lede: 'YOU ایک مفت ایپ ہے جہاں آپ ایک رضاکار سامع، ایک AI ساتھی، یا اپنے جیسے حالات سے گزرنے والوں سے بات کر سکتے ہیں۔ ساری بات لکھ کر اور اپنے چنے ہوئے نام سے ہوتی ہے، اس لیے فون کال کی ضرورت نہیں، اور گھر، کالج یا دفتر میں کسی کو پتا نہیں چلے گا۔',
+    lede: 'YOU ایک مفت ایپ ہے جہاں آپ اپنے جیسے حالات سے گزرنے والوں یا ایک AI ساتھی سے بات کر سکتے ہیں۔ ہمارے پہلے رضاکار سامعین کی تربیت جاری ہے۔ ساری بات لکھ کر اور اپنے چنے ہوئے نام سے ہوتی ہے، اس لیے فون کال کی ضرورت نہیں، اور گھر، کالج یا دفتر میں کسی کو پتا نہیں چلے گا۔',
     secondary: 'دیکھیں یہ کیسے کام کرتی ہے',
     trust: ['شروعات مفت', 'اردو اور انگریزی', 'اینڈرائیڈ کے لیے'],
     bubbles: [
@@ -114,8 +114,8 @@ const ur: typeof en = {
     notes: [
       { text: 'بورڈز میں تین ہفتے رہ گئے ہیں اور نیند نہیں آتی۔', door: 'ڈوڈو، رات 2 بجے', path: '/guides/exam-stress' },
       { text: 'ہاسٹل کا پہلا سمسٹر ہے۔ یہاں کوئی اپنا نہیں۔', door: 'تنہائی', path: '/guides/feeling-lonely' },
-      { text: 'گھر والے رشتہ ڈھونڈ رہے ہیں، اور میں تیار نہیں۔', door: 'ایک سامع', path: '/how-it-works#listeners' },
-      { text: 'ڈگری ہو گئی، نوکری نہیں ملی۔ ہر کوئی پوچھتا ہے۔', door: 'ایک سامع', path: '/how-it-works#listeners' },
+      { text: 'گھر والے رشتہ ڈھونڈ رہے ہیں، اور میں تیار نہیں۔', door: 'کمیونٹیز', path: '/how-it-works#communities' },
+      { text: 'ڈگری ہو گئی، نوکری نہیں ملی۔ ہر کوئی پوچھتا ہے۔', door: 'کمیونٹیز', path: '/how-it-works#communities' },
       { text: 'امی کو کیسے بتاؤں کہ میں ٹھیک نہیں؟', door: 'آپ کی ڈائری', path: '/guides/telling-your-parents' },
       { text: 'پتا نہیں کیا ہوا ہے۔ بس سب بھاری لگتا ہے۔', door: 'موڈ چیک اِن', path: '/how-it-works#mood' },
     ],
@@ -138,7 +138,7 @@ const ur: typeof en = {
     body: 'یہ ایپ کا اصل موڈ چیک اِن ہے، اس صفحے پر چھوٹا کر کے۔ ایک موڈ چنیں اور دیکھیں کہ YOU آگے کیا پیش کرتی ہے: ایک سامع، ڈوڈو، سانس کی مشق یا ایک نجی صفحہ۔',
     points: [
       { b: 'ہلکے دن', t: 'محفوظ ہو جاتے ہیں، تاکہ آپ انہیں دوبارہ دیکھ سکیں۔' },
-      { b: 'بھاری دنوں میں', t: 'ہمیشہ پہلے ایک حقیقی انسان پیش کیا جاتا ہے، اور اگر آپ محفوظ نہیں تو مدد کے نمبر۔' },
+      { b: 'بھاری دنوں میں', t: 'ہمیشہ بات کرنے کا راستہ دکھایا جاتا ہے، اور اگر آپ محفوظ نہیں تو مدد کے نمبر۔' },
       { b: 'ہفتوں کے ساتھ', t: 'آپ دیکھنے لگتے ہیں کہ مشکل دنوں میں کیا بات مشترک ہے۔' },
     ],
   },
@@ -153,7 +153,7 @@ const ur: typeof en = {
     steps: [
       { t: 'YOU ڈاؤن لوڈ کریں', d: 'Google Play پر مفت۔ یہ زیادہ تر لکھنے پر چلتی ہے، اس لیے ڈیٹا کم خرچ ہوتا ہے۔' },
       { t: 'ایک ہینڈل چنیں', d: 'جیسے ⁦@sada_insan⁩۔ آپ کا اصل نام کبھی کسی کو نہیں دکھایا جاتا جس سے آپ بات کریں۔' },
-      { t: 'ایک دروازہ چنیں', d: 'سامع سے بات کریں، ڈوڈو سے بات کریں، کسی حلقے میں شامل ہوں، یا بس اپنا موڈ درج کریں اور وہیں چھوڑ دیں۔' },
+      { t: 'ایک دروازہ چنیں', d: 'ڈوڈو سے بات کریں، کسی حلقے میں شامل ہوں، یا بس اپنا موڈ درج کریں اور وہیں چھوڑ دیں۔' },
     ],
     promiseEyebrow: 'کیا مفت ہے',
     promise: 'جو چیز آپ کو محفوظ رکھے، وہ ہمیشہ مفت ہے۔',

@@ -31,7 +31,7 @@ export const GUIDE: Bi<Guide> = {
           'Break big jobs into small pieces and do just the first one.',
           'Write your worries down so they aren’t only in your head.',
           'Cut back on news and scrolling, especially before bed.',
-          'Talk to someone you trust: a friend, a sibling, or a listener.',
+          'Talk to someone you trust: a friend, a sibling or a cousin.',
         ],
       },
       {
@@ -48,7 +48,7 @@ export const GUIDE: Bi<Guide> = {
       },
       {
         h: 'How YOU can help',
-        p: ['On YOU you can vent to a volunteer listener without giving your name, try a one-minute breathing exercise, or track your mood to see what sets the stress off. It’s free.'],
+        p: ['On YOU you can vent in a community without giving your name, try a one-minute breathing exercise, or track your mood to see what sets the stress off. It’s free.'],
       },
     ],
     faq: [
@@ -90,7 +90,7 @@ export const GUIDE: Bi<Guide> = {
           'بڑے کام کو چھوٹے حصوں میں بانٹیں اور صرف پہلا حصہ کریں۔',
           'اپنی فکریں لکھ لیں تاکہ وہ صرف ذہن میں نہ رہیں۔',
           'خبریں اور اسکرولنگ کم کریں، خاص طور پر سونے سے پہلے۔',
-          'کسی بھروسے والے سے بات کریں: دوست، بہن بھائی، یا کوئی سامع۔',
+          'کسی بھروسے والے سے بات کریں: دوست، بہن بھائی یا کوئی کزن۔',
         ],
       },
       {
@@ -107,7 +107,7 @@ export const GUIDE: Bi<Guide> = {
       },
       {
         h: 'YOU کیسے مدد کر سکتی ہے',
-        p: ['YOU پر آپ نام بتائے بغیر کسی رضاکار سامع سے دل کی بات کر سکتے ہیں، ایک منٹ کی سانس کی مشق کر سکتے ہیں، یا اپنا موڈ ٹریک کر کے دیکھ سکتے ہیں کہ دباؤ کس چیز سے بڑھتا ہے۔ یہ مفت ہے۔'],
+        p: ['YOU پر آپ نام بتائے بغیر کسی کمیونٹی میں دل کی بات کر سکتے ہیں، ایک منٹ کی سانس کی مشق کر سکتے ہیں، یا اپنا موڈ ٹریک کر کے دیکھ سکتے ہیں کہ دباؤ کس چیز سے بڑھتا ہے۔ یہ مفت ہے۔'],
       },
     ],
     faq: [

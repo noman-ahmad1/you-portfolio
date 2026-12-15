@@ -30,7 +30,7 @@ export const GUIDE: Bi<Guide> = {
       {
         h: 'Free peer support: someone to talk to, by text',
         p: [
-          'Peer support means talking to a trained, caring person who listens, rather than a doctor who diagnoses. On YOU you choose a handle instead of your name and text a volunteer listener. Listeners are interviewed by a psychologist and trained before they start. You can also talk to Dodo, an AI companion, at any hour, or join communities of people going through the same thing. It is free, in Urdu and English.',
+          'Peer support means talking to a trained, caring person who listens, rather than a doctor who diagnoses. On YOU you choose a handle instead of your name. Our first volunteer listeners, each interviewed by a psychologist, are in training now. Meanwhile, you can talk to Dodo, an AI companion, at any hour, or join communities of people going through the same thing. It is free, in Urdu and English.',
           'Peer support is not therapy or an emergency service. It is a good first step if you’re not ready to see a professional, or need someone between appointments.',
         ],
       },
@@ -47,7 +47,7 @@ export const GUIDE: Bi<Guide> = {
         list: [
           'In danger right now: Rescue 1122 or Police 15.',
           'Want to talk to a counsellor by phone: Taskeen or Rozan.',
-          'Want to talk without anyone knowing it’s you: a volunteer listener on YOU.',
+          'Want to talk without anyone knowing it’s you: the communities on YOU.',
           'Low mood, panic or worry for weeks: a doctor, psychologist or public-hospital psychiatry OPD.',
         ],
       },
@@ -58,7 +58,7 @@ export const GUIDE: Bi<Guide> = {
     ],
     faq: [
       { q: 'Is there free therapy in Pakistan?', a: 'Full therapy is rarely free, but free counselling is available by phone from helplines such as Taskeen and Rozan, and public hospitals offer psychiatric care at low cost. For someone to talk to before you’re ready for therapy, or between sessions, peer-support apps like YOU are free.' },
-      { q: 'Can I talk to someone anonymously for free?', a: 'Yes. On YOU you use a handle instead of your name and can text a volunteer listener for free. Helplines don’t require your name either.' },
+      { q: 'Can I talk to someone anonymously for free?', a: 'Yes. On YOU you use a handle instead of your name and can talk to people in communities, or to an AI companion, for free. Helplines don’t require your name either.' },
       { q: 'What number do I call in a mental health emergency in Pakistan?', a: 'If someone is in immediate danger, call Rescue 1122 or Police 15. For crisis support, call a helpline such as Umang (0311 7786264) or Taskeen (0316 827 5336, Monday to Saturday, 11 am to 11 pm).' },
     ],
     sources: [HELPLINES_SRC, ROZAN_SRC],
@@ -94,7 +94,7 @@ export const GUIDE: Bi<Guide> = {
       {
         h: 'ساتھیوں کا مفت سہارا: لکھ کر کسی سے بات',
         p: [
-          'ساتھیوں کے سہارے کا مطلب ہے کسی تربیت یافتہ، ہمدرد انسان سے بات کرنا جو سنتا ہے، نہ کہ کسی ڈاکٹر سے جو تشخیص کرتا ہے۔ YOU پر آپ اپنا نام نہیں بلکہ ایک ہینڈل چنتے ہیں اور کسی رضاکار سامع سے لکھ کر بات کرتے ہیں۔ سامعین کا انٹرویو ماہرِ نفسیات لیتے ہیں اور شروع کرنے سے پہلے ان کی تربیت ہوتی ہے۔ آپ کسی بھی وقت AI ساتھی ڈوڈو سے بات کر سکتے ہیں، یا اپنے جیسے لوگوں کی کمیونٹیز میں شامل ہو سکتے ہیں۔ یہ مفت ہے، اردو اور انگریزی میں۔',
+          'ساتھیوں کے سہارے کا مطلب ہے کسی تربیت یافتہ، ہمدرد انسان سے بات کرنا جو سنتا ہے، نہ کہ کسی ڈاکٹر سے جو تشخیص کرتا ہے۔ YOU پر آپ اپنا نام نہیں بلکہ ایک ہینڈل چنتے ہیں۔ ہمارے پہلے رضاکار سامعین، جن کا انٹرویو ماہرِ نفسیات لیتے ہیں، ابھی تربیت میں ہیں۔ اس دوران آپ کسی بھی وقت AI ساتھی ڈوڈو سے بات کر سکتے ہیں، یا اپنے جیسے لوگوں کی کمیونٹیز میں شامل ہو سکتے ہیں۔ یہ مفت ہے، اردو اور انگریزی میں۔',
           'ساتھیوں کا سہارا تھراپی یا ایمرجنسی سروس نہیں۔ اگر آپ ابھی کسی ماہر کے پاس جانے کے لیے تیار نہیں، یا ملاقاتوں کے بیچ کسی سے بات کرنی ہو، تو یہ اچھا پہلا قدم ہے۔',
         ],
       },
@@ -111,7 +111,7 @@ export const GUIDE: Bi<Guide> = {
         list: [
           'ابھی خطرے میں: ریسکیو 1122 یا پولیس 15۔',
           'فون پر کاؤنسلر سے بات: تسکین یا روزن۔',
-          'ایسے بات کرنی ہو کہ کسی کو پتا نہ چلے: YOU پر رضاکار سامع۔',
+          'ایسے بات کرنی ہو کہ کسی کو پتا نہ چلے: YOU کی کمیونٹیز۔',
           'ہفتوں سے اداسی، گھبراہٹ یا فکر: ڈاکٹر، ماہرِ نفسیات یا سرکاری ہسپتال کی نفسیات او پی ڈی۔',
         ],
       },
@@ -122,7 +122,7 @@ export const GUIDE: Bi<Guide> = {
     ],
     faq: [
       { q: 'کیا پاکستان میں مفت تھراپی ملتی ہے؟', a: 'پوری تھراپی کم ہی مفت ملتی ہے، مگر تسکین اور روزن جیسی ہیلپ لائنز فون پر مفت کاؤنسلنگ دیتی ہیں، اور سرکاری ہسپتال کم خرچ پر نفسیاتی علاج کرتے ہیں۔ تھراپی سے پہلے یا ملاقاتوں کے بیچ بات کرنے کے لیے YOU جیسی ایپس مفت ہیں۔' },
-      { q: 'کیا میں نام بتائے بغیر مفت کسی سے بات کر سکتا ہوں؟', a: 'جی ہاں۔ YOU پر آپ نام کی جگہ ہینڈل استعمال کرتے ہیں اور مفت کسی رضاکار سامع سے لکھ کر بات کر سکتے ہیں۔ ہیلپ لائنز بھی نام نہیں مانگتیں۔' },
+      { q: 'کیا میں نام بتائے بغیر مفت کسی سے بات کر سکتا ہوں؟', a: 'جی ہاں۔ YOU پر آپ نام کی جگہ ہینڈل استعمال کرتے ہیں اور کمیونٹیز میں لوگوں سے یا ایک AI ساتھی سے مفت بات کر سکتے ہیں۔ ہیلپ لائنز بھی نام نہیں مانگتیں۔' },
       { q: 'پاکستان میں ذہنی صحت کی ایمرجنسی میں کس نمبر پر کال کریں؟', a: 'اگر کوئی فوری خطرے میں ہو تو ریسکیو 1122 یا پولیس 15 پر کال کریں۔ بحران میں سہارے کے لیے امنگ (0311 7786264) یا تسکین (0316 827 5336، پیر تا ہفتہ، صبح 11 سے رات 11 بجے) پر کال کریں۔' },
     ],
     sources: [HELPLINES_SRC, ROZAN_SRC],

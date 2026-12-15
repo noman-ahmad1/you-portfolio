@@ -17,7 +17,7 @@ const en: Feature[] = [
   {
     key: 'listeners', name: 'Listeners', tag: 'A real person, one to one.',
     when: 'When you want a human to hear you.',
-    body: 'Tell the app what’s on your mind, the language you’d like and who you’d feel comfortable with. You’re matched with a volunteer listener who has been interviewed by a psychologist and trained to listen without judging. Chats are by text, so nobody hears your voice.',
+    body: 'Our first listeners are in training, so this isn’t open yet. When it is, you’ll tell the app what’s on your mind, the language you’d like and who you’d feel comfortable with, and be matched with a volunteer who has been interviewed by a psychologist and trained to listen without judging. Chats are by text, so nobody hears your voice.',
     free: '3 chats', plus: 'As many as you need, matched first',
     sees: 'You and your listener. Our safety team only if someone may be in danger, if you report the listener, or in a new listener’s first three chats, which a supervisor reviews. Deleted 30 days after the chat ends.',
   },
@@ -62,7 +62,7 @@ const ur: Feature[] = [
   {
     key: 'listeners', name: 'سامع', tag: 'ایک حقیقی انسان، آمنے سامنے۔',
     when: 'جب آپ چاہیں کہ کوئی انسان آپ کی بات سنے۔',
-    body: 'ایپ کو بتائیں کہ دل میں کیا ہے، کس زبان میں بات کرنا چاہتے ہیں اور کس سے بات کرنا آپ کو آرام دہ لگے گا۔ آپ کو ایک رضاکار سامع سے ملایا جاتا ہے جس کا انٹرویو ایک ماہرِ نفسیات نے لیا ہے اور جسے بغیر جج کیے سننے کی تربیت دی گئی ہے۔ بات لکھ کر ہوتی ہے، اس لیے کوئی آپ کی آواز نہیں سنتا۔',
+    body: 'ہمارے پہلے سامعین کی تربیت جاری ہے، اس لیے یہ سہولت ابھی شروع نہیں ہوئی۔ شروع ہونے پر آپ ایپ کو بتائیں گے کہ دل میں کیا ہے، کس زبان میں بات کرنا چاہتے ہیں اور کس سے بات کرنا آپ کو آرام دہ لگے گا، اور آپ کو ایک رضاکار سامع سے ملایا جائے گا جس کا انٹرویو ایک ماہرِ نفسیات نے لیا ہے اور جسے بغیر جج کیے سننے کی تربیت دی گئی ہے۔ بات لکھ کر ہوتی ہے، اس لیے کوئی آپ کی آواز نہیں سنتا۔',
     free: '3 چیٹس', plus: 'جتنی ضرورت ہو، اور پہلے میچنگ',
     sees: 'صرف آپ اور آپ کا سامع۔ ہماری سیفٹی ٹیم صرف تب، جب کسی کو خطرہ ہو، آپ سامع کی شکایت کریں، یا نئے سامع کی پہلی تین چیٹس میں جنہیں ایک نگران دیکھتا ہے۔ چیٹ ختم ہونے کے 30 دن بعد مٹا دی جاتی ہے۔',
   },

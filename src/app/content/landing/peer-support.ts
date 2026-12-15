@@ -60,11 +60,11 @@ const en: Landing = {
       h: 'How peer support works on YOU',
       list: [
         'You choose a handle instead of your name. Nobody you talk to sees your name, number or email.',
-        'Tell the app what’s on your mind and the language you’d like, and you’re matched with a [volunteer listener](/how-it-works#listeners).',
+        'Our first [volunteer listeners](/how-it-works#listeners) are in training. Once they start, you’ll tell the app what’s on your mind and the language you’d like, and be matched with one.',
         'Listeners are interviewed by a psychologist and trained before they start, and a supervisor reviews a new listener’s first three chats.',
         'Chats are by text and deleted 30 days after they end. Our safety team only steps in if someone may be in danger.',
-        'You can also join communities of people who feel the same, or talk to Dodo, an AI companion, at any hour.',
-        'Your first three listener chats are free.',
+        'Today you can join communities of people who feel the same, or talk to Dodo, an AI companion, at any hour.',
+        'Your first three listener chats will be free.',
       ],
     },
     {
@@ -75,11 +75,11 @@ const en: Landing = {
   faq: [
     { q: 'What is peer support in mental health?', a: 'It’s support from a trained, caring person who listens to you as an equal, rather than a professional who diagnoses or treats you. It can be one to one or in a group, in person or by text.' },
     { q: 'Is peer support the same as counselling?', a: 'No. A counsellor or psychologist is trained to assess and treat mental health problems. A peer supporter listens and supports you. Many people use peer support while they wait for professional help, or alongside it.' },
-    { q: 'Is peer support free in Pakistan?', a: 'Often, yes. On YOU your first three chats with a volunteer listener are free, and you can join communities for free. If you need more than peer support, some helplines and clinics in Pakistan are also free or low-cost.' },
+    { q: 'Is peer support free in Pakistan?', a: 'Often, yes. On YOU you can join communities for free, and your first three chats with a volunteer listener will be free once our first group finishes training. If you need more than peer support, some helplines and clinics in Pakistan are also free or low-cost.' },
   ],
   published: '2026-12-12',
   reviewer: { name: 'Iffa Bint Imran', credential: 'Clinical Psychologist (MS Clinical Psychology)', url: 'https://www.linkedin.com/in/iffa-bint-imran-b1861737/', date: '2026-12-12' },
-  cta: { title: 'Talk to a listener today', note: 'Download YOU, choose a name, and tell a trained volunteer what’s on your mind. Free to start, in Urdu and English.' },
+  cta: { title: 'Find people who get it', note: 'Download YOU, choose a name, and join a community or talk to Dodo at any hour. Our first volunteer listeners are in training. Free to start, in Urdu and English.' },
 };
 
 // Urdu draft live 12 Dec 2026 for native-speaker review on the site. No reviewer shown until
@@ -134,11 +134,11 @@ const ur: Landing = {
       h: 'YOU پر پیئر سپورٹ کیسے کام کرتی ہے',
       list: [
         'آپ اپنے نام کی بجائے ایک ہینڈل چنتے ہیں۔ جس سے بھی آپ بات کریں، وہ آپ کا نام، نمبر یا ای میل نہیں دیکھتا۔',
-        'ایپ کو بتائیں کہ دل میں کیا ہے اور کس زبان میں بات کرنا چاہتے ہیں، اور آپ کو ایک [رضاکار سامع](/how-it-works#listeners) سے ملا دیا جاتا ہے۔',
+        'ہمارے پہلے [رضاکار سامعین](/how-it-works#listeners) کی تربیت جاری ہے۔ ان کے شروع ہونے پر آپ ایپ کو بتائیں گے کہ دل میں کیا ہے اور کس زبان میں بات کرنا چاہتے ہیں، اور آپ کو ایک سامع سے ملا دیا جائے گا۔',
         'سامعین کا انٹرویو ایک ماہرِ نفسیات لیتا ہے اور کام شروع کرنے سے پہلے ان کی تربیت ہوتی ہے، اور نئے سامع کی پہلی تین چیٹس ایک نگران دیکھتا ہے۔',
         'بات لکھ کر ہوتی ہے، اور چیٹ ختم ہونے کے 30 دن بعد مٹا دی جاتی ہے۔ ہماری سیفٹی ٹیم صرف تب شامل ہوتی ہے جب کسی کو خطرہ ہو۔',
-        'آپ ایسے لوگوں کی کمیونٹیز میں بھی شامل ہو سکتے ہیں جو آپ جیسا محسوس کرتے ہیں، یا کسی بھی وقت ڈوڈو سے بات کر سکتے ہیں، جو ایک اے آئی ساتھی ہے۔',
-        'سامع کے ساتھ پہلی تین چیٹس مفت ہیں۔',
+        'آج بھی آپ ایسے لوگوں کی کمیونٹیز میں شامل ہو سکتے ہیں جو آپ جیسا محسوس کرتے ہیں، یا کسی بھی وقت ڈوڈو سے بات کر سکتے ہیں، جو ایک اے آئی ساتھی ہے۔',
+        'سامع کے ساتھ پہلی تین چیٹس مفت ہوں گی۔',
       ],
     },
     {
@@ -149,10 +149,10 @@ const ur: Landing = {
   faq: [
     { q: 'ذہنی صحت میں پیئر سپورٹ کیا ہے؟', a: 'یہ کسی تربیت یافتہ، ہمدرد شخص کا سہارا ہے جو آپ کو برابر سمجھ کر سنتا ہے، کسی ایسے ماہر کی طرح نہیں جو تشخیص یا علاج کرے۔ یہ کسی ایک شخص سے یا گروپ میں، مل کر یا لکھ کر، ہو سکتی ہے۔' },
     { q: 'کیا پیئر سپورٹ اور کاؤنسلنگ ایک ہی چیز ہیں؟', a: 'نہیں۔ کاؤنسلر یا ماہرِ نفسیات کو ذہنی صحت کے مسائل جانچنے اور ان کا علاج کرنے کی تربیت ہوتی ہے۔ پیئر سپورٹر آپ کو سنتا ہے اور سہارا دیتا ہے۔ بہت سے لوگ کسی ماہر کی مدد کا انتظار کرتے ہوئے، یا اس کے ساتھ ساتھ، پیئر سپورٹ لیتے ہیں۔' },
-    { q: 'کیا پاکستان میں پیئر سپورٹ مفت ہے؟', a: 'اکثر ہاں۔ YOU پر رضاکار سامع کے ساتھ پہلی تین چیٹس مفت ہیں، اور کمیونٹیز میں شامل ہونا بھی مفت ہے۔ اگر آپ کو پیئر سپورٹ سے زیادہ مدد چاہیے تو پاکستان میں کچھ ہیلپ لائنز اور کلینکس بھی مفت یا کم خرچ ہیں۔' },
+    { q: 'کیا پاکستان میں پیئر سپورٹ مفت ہے؟', a: 'اکثر ہاں۔ YOU پر کمیونٹیز میں شامل ہونا مفت ہے، اور ہمارے پہلے سامعین کی تربیت مکمل ہونے پر ان کے ساتھ پہلی تین چیٹس بھی مفت ہوں گی۔ اگر آپ کو پیئر سپورٹ سے زیادہ مدد چاہیے تو پاکستان میں کچھ ہیلپ لائنز اور کلینکس بھی مفت یا کم خرچ ہیں۔' },
   ],
   published: '2026-12-12',
-  cta: { title: 'آج ہی کسی سامع سے بات کریں', note: 'YOU ڈاؤن لوڈ کریں، ایک نام چنیں، اور کسی تربیت یافتہ رضاکار کو بتائیں کہ دل میں کیا ہے۔ شروع کرنا مفت ہے، اردو اور انگریزی میں۔' },
+  cta: { title: 'ایسے لوگوں سے ملیں جو سمجھتے ہیں', note: 'YOU ڈاؤن لوڈ کریں، ایک نام چنیں، اور کسی کمیونٹی میں شامل ہوں یا کسی بھی وقت ڈوڈو سے بات کریں۔ ہمارے پہلے رضاکار سامعین کی تربیت جاری ہے۔ شروع کرنا مفت ہے، اردو اور انگریزی میں۔' },
 };
 
 export const PEER_SUPPORT: Bi<Landing> = { en, ur };

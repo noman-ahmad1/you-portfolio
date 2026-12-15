@@ -37,7 +37,7 @@ export const GUIDE: Bi<Guide> = {
       },
       {
         h: 'When it isn’t an emergency',
-        p: ['Sometimes you’re not in danger but you still need to talk. On YOU you can text a volunteer listener without giving your name, or talk to Dodo, our AI companion, at any hour. YOU is peer support, not an emergency service, and the helplines above are always one tap away in the app.'],
+        p: ['Sometimes you’re not in danger but you still need to talk. On YOU you can talk to people in our communities without giving your name, or talk to Dodo, our AI companion, at any hour. YOU is peer support, not an emergency service, and the helplines above are always one tap away in the app.'],
       },
     ],
     faq: [
@@ -89,7 +89,7 @@ export const GUIDE: Bi<Guide> = {
       },
       {
         h: 'جب ایمرجنسی نہ ہو',
-        p: ['کبھی آپ خطرے میں نہیں ہوتے مگر پھر بھی بات کرنی ہوتی ہے۔ YOU پر آپ نام بتائے بغیر کسی رضاکار سامع سے لکھ کر بات کر سکتے ہیں، یا کسی بھی وقت ہمارے AI ساتھی ڈوڈو سے۔ YOU ساتھیوں کا سہارا ہے، ایمرجنسی سروس نہیں، اور اوپر دی گئی ہیلپ لائنز ایپ میں ہمیشہ ایک ٹیپ پر ہیں۔'],
+        p: ['کبھی آپ خطرے میں نہیں ہوتے مگر پھر بھی بات کرنی ہوتی ہے۔ YOU پر آپ نام بتائے بغیر ہماری کمیونٹیز میں لوگوں سے بات کر سکتے ہیں، یا کسی بھی وقت ہمارے AI ساتھی ڈوڈو سے۔ YOU ساتھیوں کا سہارا ہے، ایمرجنسی سروس نہیں، اور اوپر دی گئی ہیلپ لائنز ایپ میں ہمیشہ ایک ٹیپ پر ہیں۔'],
       },
     ],
     faq: [

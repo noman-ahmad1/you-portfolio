@@ -28,7 +28,7 @@ export const GUIDE: Bi<Guide> = {
         h: 'If it doesn’t go well',
         p: [
           'Parents sometimes react with worry, denial or even anger the first time. That first reaction often softens after a few days. You can try again, bring a written note, or ask another trusted adult to be there.',
-          'You can also talk to a teacher or your school or university counsellor. And if you just need someone to hear you in the meantime, a volunteer listener on YOU is there, anonymously.',
+          'You can also talk to a teacher or your school or university counsellor. And if you just need someone to hear you in the meantime, the communities on YOU are there, anonymously.',
         ],
       },
       {
@@ -40,7 +40,7 @@ export const GUIDE: Bi<Guide> = {
     ],
     next: [
       { t: 'Free mental health helplines in Pakistan', p: '/guides/mental-health-helplines-pakistan' },
-      { t: 'Talk to a volunteer listener', p: '/how-it-works' },
+      { t: 'How YOU works', p: '/how-it-works' },
     ],
   },
   ur: {
@@ -69,7 +69,7 @@ export const GUIDE: Bi<Guide> = {
         h: 'اگر بات ٹھیک نہ جائے',
         p: [
           'پہلی بار والدین کبھی فکر، انکار یا غصے سے بھی ردِعمل دیتے ہیں۔ یہ پہلا ردِعمل اکثر چند دنوں میں نرم ہو جاتا ہے۔ آپ دوبارہ کوشش کر سکتے ہیں، لکھا ہوا نوٹ دے سکتے ہیں، یا کسی اور بھروسے والے بڑے کو ساتھ بٹھا سکتے ہیں۔',
-          'آپ کسی استاد یا اپنے اسکول یا یونیورسٹی کے کاؤنسلر سے بھی بات کر سکتے ہیں۔ اور اگر اس دوران بس کسی کے سننے کی ضرورت ہو تو YOU پر رضاکار سامع گمنام طور پر موجود ہیں۔',
+          'آپ کسی استاد یا اپنے اسکول یا یونیورسٹی کے کاؤنسلر سے بھی بات کر سکتے ہیں۔ اور اگر اس دوران بس کسی کے سننے کی ضرورت ہو تو YOU پر کمیونٹیز موجود ہیں، جہاں آپ گمنام رہ کر بات کر سکتے ہیں۔',
         ],
       },
       {
@@ -81,7 +81,7 @@ export const GUIDE: Bi<Guide> = {
     ],
     next: [
       { t: 'پاکستان میں ذہنی صحت کی مفت ہیلپ لائنز', p: '/guides/mental-health-helplines-pakistan' },
-      { t: 'رضاکار سامع سے بات کریں', p: '/how-it-works' },
+      { t: 'YOU کیسے کام کرتی ہے', p: '/how-it-works' },
     ],
   },
 };

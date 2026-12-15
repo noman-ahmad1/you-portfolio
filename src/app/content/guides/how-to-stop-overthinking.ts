@@ -57,7 +57,7 @@ export const GUIDE: Bi<Guide> = {
       },
       {
         h: 'How YOU can help',
-        p: ['On YOU you can tell a volunteer listener what’s going round in your head without giving your name, write in a private journal only you can open, or talk to Dodo at 2 am. It’s free.'],
+        p: ['On YOU you can share what’s going round in your head with a community without giving your name, write in a private journal only you can open, or talk to Dodo at 2 am. It’s free.'],
       },
     ],
     faq: [
@@ -125,7 +125,7 @@ export const GUIDE: Bi<Guide> = {
       },
       {
         h: 'YOU کیسے مدد کر سکتی ہے',
-        p: ['YOU پر آپ نام بتائے بغیر کسی رضاکار سامع کو بتا سکتے ہیں کہ ذہن میں کیا چل رہا ہے، ایسی ڈائری میں لکھ سکتے ہیں جو صرف آپ کھول سکتے ہیں، یا رات 2 بجے ڈوڈو سے بات کر سکتے ہیں۔ یہ مفت ہے۔'],
+        p: ['YOU پر آپ نام بتائے بغیر کسی کمیونٹی میں بتا سکتے ہیں کہ ذہن میں کیا چل رہا ہے، ایسی ڈائری میں لکھ سکتے ہیں جو صرف آپ کھول سکتے ہیں، یا رات 2 بجے ڈوڈو سے بات کر سکتے ہیں۔ یہ مفت ہے۔'],
       },
     ],
     faq: [

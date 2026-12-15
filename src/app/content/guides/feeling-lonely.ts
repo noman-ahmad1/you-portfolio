@@ -65,7 +65,7 @@ const en: Guide = {
     },
     {
       h: 'How YOU can help',
-      p: ['Sometimes the hardest part is having no one to say it to. On YOU you can text a volunteer listener under a name you choose, join the loneliness circle in communities to talk with people who feel the same, or talk to Dodo at 2 am. It’s [peer support](/peer-support): someone who listens, not a therapist. Your first three listener chats are free.'],
+      p: ['Sometimes the hardest part is having no one to say it to. On YOU you can join the loneliness circle in communities, under a name you choose, to talk with people who feel the same, or talk to Dodo at 2 am. It’s [peer support](/peer-support), not therapy. Our first volunteer listeners are in training now.'],
     },
   ],
   faq: [
@@ -133,7 +133,7 @@ const ur: Guide = {
     },
     {
       h: 'YOU کیسے مدد کر سکتی ہے',
-      p: ['کبھی کبھی سب سے مشکل بات یہ ہوتی ہے کہ کہنے کے لیے کوئی نہیں ہوتا۔ YOU پر آپ اپنے چنے ہوئے نام سے کسی رضاکار سامع کو لکھ سکتے ہیں، کمیونٹیز میں تنہائی کے حلقے میں شامل ہو کر ان لوگوں سے بات کر سکتے ہیں جو ایسا ہی محسوس کرتے ہیں، یا رات 2 بجے ڈوڈو سے بات کر سکتے ہیں۔ یہ [ساتھیوں کا سہارا (پیئر سپورٹ)](/peer-support) ہے: کوئی جو سنتا ہے، تھراپسٹ نہیں۔ سامع کے ساتھ پہلی تین چیٹس مفت ہیں۔'],
+      p: ['کبھی کبھی سب سے مشکل بات یہ ہوتی ہے کہ کہنے کے لیے کوئی نہیں ہوتا۔ YOU پر آپ اپنے چنے ہوئے نام سے کمیونٹیز میں تنہائی کے حلقے میں شامل ہو کر ان لوگوں سے بات کر سکتے ہیں جو ایسا ہی محسوس کرتے ہیں، یا رات 2 بجے ڈوڈو سے بات کر سکتے ہیں۔ یہ [ساتھیوں کا سہارا (پیئر سپورٹ)](/peer-support) ہے، تھراپی نہیں۔ ہمارے پہلے رضاکار سامعین کی تربیت جاری ہے۔'],
     },
   ],
   faq: [

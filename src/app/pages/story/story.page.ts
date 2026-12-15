@@ -44,7 +44,19 @@ const en = {
     { when: '2025-26', t: 'Built from scratch', d: 'App, backend, safety and moderation tools, and an admin panel with a live escalation feed.' },
     { when: '2026', t: 'Live on Google Play', d: 'Dodo, communities, journal, mood and calm tools, in English and Urdu.' },
     { when: 'December 2026', t: 'Version 1.2', d: 'A calmer design, linked listener accounts, stronger privacy and an easier way to become a listener.' },
-    { when: 'Next', t: 'Our first trained listener cohort', d: 'A small, supervised group, watched closely before we widen. Then campuses.', open: true },
+    { when: 'Next', t: 'Our first trained listener cohort', d: 'In training now. A small, supervised group, watched closely before we widen. Then campuses.', open: true },
+  ],
+  teamTitle: 'Who’s building YOU',
+  teamIntro: 'Right now YOU is one founder in Lahore, and our first volunteer listeners are in training. More people will appear here as they join.',
+  team: [
+    {
+      name: 'Noman Ahmad', role: 'Founder', photo: 'assets/noman_480.webp',
+      bio: 'Designed and built YOU end to end: the app, the safety tools and the panel we use when someone is at risk. Before YOU, he spent more than three years as a full-stack developer.',
+      links: [
+        { label: 'Portfolio', href: 'https://nomanahmadcodes.web.app/' },
+        { label: 'LinkedIn', href: 'https://www.linkedin.com/in/noman-ahmad-827a64195/' },
+      ],
+    },
   ],
   neverTitle: 'What we will never do',
   never: [
@@ -97,7 +109,19 @@ const ur: typeof en = {
     { when: '2025-26', t: 'شروع سے تیار کی گئی', d: 'ایپ، بیک اینڈ، حفاظتی اور ماڈریشن ٹولز، اور فوری ہنگامی اطلاعات والا ایڈمن پینل۔' },
     { when: '2026', t: 'Google Play پر دستیاب', d: 'ڈوڈو، کمیونٹیز، ڈائری، موڈ اور سکون کے ٹولز، انگریزی اور اردو میں۔' },
     { when: 'دسمبر 2026', t: 'ورژن 1.2', d: 'زیادہ پُرسکون ڈیزائن، جُڑے ہوئے سامع اکاؤنٹس، بہتر پرائیویسی اور سامع بننے کا آسان طریقہ۔' },
-    { when: 'آگے', t: 'تربیت یافتہ سامعین کا پہلا گروپ', d: 'ایک چھوٹا، نگرانی میں کام کرنے والا گروپ، جسے وسعت دینے سے پہلے قریب سے دیکھا جائے گا۔ پھر کیمپس۔', open: true },
+    { when: 'آگے', t: 'تربیت یافتہ سامعین کا پہلا گروپ', d: 'تربیت جاری ہے۔ ایک چھوٹا، نگرانی میں کام کرنے والا گروپ، جسے وسعت دینے سے پہلے قریب سے دیکھا جائے گا۔ پھر کیمپس۔', open: true },
+  ],
+  teamTitle: 'YOU کون بنا رہا ہے',
+  teamIntro: 'ابھی YOU کے پیچھے لاہور میں ایک بانی ہے، اور ہمارے پہلے رضاکار سامعین کی تربیت جاری ہے۔ جو بھی ساتھ جڑے گا، اس کا نام یہاں آئے گا۔',
+  team: [
+    {
+      name: 'نعمان احمد', role: 'بانی', photo: 'assets/noman_480.webp',
+      bio: 'YOU کو شروع سے آخر تک خود ڈیزائن اور تیار کیا: ایپ، حفاظتی نظام اور وہ پینل جس سے ہم خطرے میں موجود کسی شخص کی مدد کو پہنچتے ہیں۔ YOU سے پہلے تین سال سے زیادہ فل اسٹیک ڈیولپر کے طور پر کام کیا۔',
+      links: [
+        { label: 'پورٹ فولیو', href: 'https://nomanahmadcodes.web.app/' },
+        { label: 'LinkedIn', href: 'https://www.linkedin.com/in/noman-ahmad-827a64195/' },
+      ],
+    },
   ],
   neverTitle: 'ہم کبھی یہ نہیں کریں گے',
   never: [
@@ -152,6 +176,30 @@ const ur: typeof en = {
       </div>
     </section>
 
+    <section class="section on-surface">
+      <div class="wrap split">
+        <div class="stack">
+          <h2 class="h2" rv>{{ c.teamTitle }}</h2>
+          <p class="body" rv>{{ c.teamIntro }}</p>
+        </div>
+        <ul class="team" rv>
+          @for (m of c.team; track m.name) {
+            <li class="member">
+              <img [src]="m.photo" [alt]="m.name" width="240" height="240" loading="lazy" decoding="async">
+              <div class="who">
+                <h3 class="h3">{{ m.name }}</h3>
+                <p class="role">{{ m.role }}</p>
+                <p class="body">{{ m.bio }}</p>
+                <p class="mlinks">
+                  @for (l of m.links; track l.href) { <a class="link" [href]="l.href" target="_blank" rel="noopener">{{ l.label }}</a> }
+                </p>
+              </div>
+            </li>
+          }
+        </ul>
+      </div>
+    </section>
+
     <section class="section on-paper">
       <div class="wrap split">
         <h2 class="h2" rv>{{ c.neverTitle }}</h2>
@@ -181,6 +229,13 @@ const ur: typeof en = {
     .mission .wrap { padding-top: clamp(56px, 7vw, 96px); max-width: 1000px; }
     .never li p { color: var(--ink); position: relative; padding-inline-start: 36px; }
     .never li p::before { content: ""; position: absolute; inset-inline-start: 0; top: .6em; width: 18px; height: 1.5px; background: var(--mauve-text); }
+    .team { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; }
+    .member { display: grid; grid-template-columns: 132px 1fr; gap: 24px; align-items: start; padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
+    .member img { width: 132px; height: 132px; border-radius: 50%; object-fit: cover; display: block; }
+    .who { display: grid; gap: 6px; }
+    .role { color: var(--mauve-text); font-weight: 600; font-size: .95rem; margin-bottom: 6px; }
+    .mlinks { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 8px; }
+    @media (max-width: 560px) { .member { grid-template-columns: 1fr; } .member img { width: 104px; height: 104px; } }
     .nx { display: grid; gap: 28px; }
     .nx-links { display: flex; gap: 12px; flex-wrap: wrap; }
   `],
