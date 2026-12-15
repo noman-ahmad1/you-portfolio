@@ -1,10 +1,10 @@
 /**
  * Strategy landing page "What is peer support", the product pillar: every article's
- * "How You can help" links here. Live 12 Dec 2026. English text reviewed by Iffa Bint Imran;
+ * "How YOU can help" links here. Live 12 Dec 2026. English text reviewed by Iffa Bint Imran;
  * the Urdu is a draft under native-speaker review, not yet clinically reviewed (so no byline in Urdu).
  * Linked from: /how-it-works ("Is this therapy?") and /guides/feeling-lonely.
- * On 21 Dec, when /talk-to-someone exists, link it from "How peer support works on You".
- * Every fact about how You works is taken from text already on the site
+ * On 21 Dec, when /talk-to-someone exists, link it from "How peer support works on YOU".
+ * Every fact about how YOU works is taken from text already on the site
  * (features.ts, /listeners, privacy summary). No outside statistics, so no sources needed.
  */
 import { Bi } from '../../core/lang.service';
@@ -12,7 +12,7 @@ import { Landing } from './landing';
 
 const en: Landing = {
   slug: 'peer-support',
-  metaTitle: 'What Is Peer Support in Mental Health? | You',
+  metaTitle: 'What Is Peer Support in Mental Health? | YOU',
   description: 'Peer support means being heard by a trained, caring person rather than diagnosed. How it differs from therapy, and how to get it free in Pakistan.',
   crumb: 'Peer support',
   eyebrow: 'Peer support',
@@ -24,7 +24,7 @@ const en: Landing = {
       h: 'Peer support meaning, in plain words',
       p: [
         '“Peer” means someone on the same level as you, not an expert above you. A peer supporter listens without judging, helps you put things into words, and helps you think about what you’d like to do next.',
-        'They don’t give a diagnosis, prescribe medicine or tell you what to do. Sometimes they have been through something similar themselves; always, they are there to listen.',
+        'They don’t give a diagnosis, prescribe medicine or tell you what to do. Sometimes they have been through something similar themselves. They are always there to listen.',
       ],
     },
     {
@@ -57,7 +57,7 @@ const en: Landing = {
       ],
     },
     {
-      h: 'How peer support works on You',
+      h: 'How peer support works on YOU',
       list: [
         'You choose a handle instead of your name. Nobody you talk to sees your name, number or email.',
         'Tell the app what’s on your mind and the language you’d like, and you’re matched with a [volunteer listener](/how-it-works#listeners).',
@@ -75,18 +75,18 @@ const en: Landing = {
   faq: [
     { q: 'What is peer support in mental health?', a: 'It’s support from a trained, caring person who listens to you as an equal, rather than a professional who diagnoses or treats you. It can be one to one or in a group, in person or by text.' },
     { q: 'Is peer support the same as counselling?', a: 'No. A counsellor or psychologist is trained to assess and treat mental health problems. A peer supporter listens and supports you. Many people use peer support while they wait for professional help, or alongside it.' },
-    { q: 'Is peer support free in Pakistan?', a: 'Often, yes. On You your first three chats with a volunteer listener are free, and you can join communities for free. If you need more than peer support, some helplines and clinics in Pakistan are also free or low-cost.' },
+    { q: 'Is peer support free in Pakistan?', a: 'Often, yes. On YOU your first three chats with a volunteer listener are free, and you can join communities for free. If you need more than peer support, some helplines and clinics in Pakistan are also free or low-cost.' },
   ],
   published: '2026-12-12',
   reviewer: { name: 'Iffa Bint Imran', credential: 'Clinical Psychologist (MS Clinical Psychology)', url: 'https://www.linkedin.com/in/iffa-bint-imran-b1861737/', date: '2026-12-12' },
-  cta: { title: 'Talk to a listener today', note: 'Download You, choose a name, and tell a trained volunteer what’s on your mind. Free to start, in Urdu and English.' },
+  cta: { title: 'Talk to a listener today', note: 'Download YOU, choose a name, and tell a trained volunteer what’s on your mind. Free to start, in Urdu and English.' },
 };
 
 // Urdu draft live 12 Dec 2026 for native-speaker review on the site. No reviewer shown until
 // Iffa Bint Imran has checked this Urdu text; then add `reviewer: en.reviewer`.
 const ur: Landing = {
   slug: 'peer-support',
-  metaTitle: 'ذہنی صحت میں پیئر سپورٹ کیا ہے؟ | You',
+  metaTitle: 'ذہنی صحت میں پیئر سپورٹ کیا ہے؟ | YOU',
   description: 'پیئر سپورٹ یعنی کوئی تربیت یافتہ، ہمدرد شخص آپ کی بات سنے، تشخیص نہ کرے۔ یہ تھراپی سے کیسے مختلف ہے، اور پاکستان میں مفت کیسے ملتی ہے۔',
   crumb: 'پیئر سپورٹ',
   eyebrow: 'پیئر سپورٹ',
@@ -98,7 +98,7 @@ const ur: Landing = {
       h: 'پیئر سپورٹ کا مطلب، آسان الفاظ میں',
       p: [
         '"پیئر" کا مطلب ہے آپ کے برابر کا کوئی، آپ سے اوپر کوئی ماہر نہیں۔ پیئر سپورٹر بغیر جج کیے سنتا ہے، آپ کی بات کو الفاظ دینے میں مدد کرتا ہے، اور یہ سوچنے میں ساتھ دیتا ہے کہ آپ آگے کیا کرنا چاہیں گے۔',
-        'وہ نہ تشخیص کرتے ہیں، نہ دوا لکھتے ہیں، نہ یہ بتاتے ہیں کہ آپ کو کیا کرنا ہے۔ کبھی وہ خود بھی ایسے حالات سے گزر چکے ہوتے ہیں؛ مگر ہر حال میں وہ سننے کے لیے ہوتے ہیں۔',
+        'وہ نہ تشخیص کرتے ہیں، نہ دوا لکھتے ہیں، نہ یہ بتاتے ہیں کہ آپ کو کیا کرنا ہے۔ کبھی وہ خود بھی ایسے حالات سے گزر چکے ہوتے ہیں، مگر ہر حال میں وہ سننے کے لیے ہوتے ہیں۔',
       ],
     },
     {
@@ -131,7 +131,7 @@ const ur: Landing = {
       ],
     },
     {
-      h: 'You پر پیئر سپورٹ کیسے کام کرتی ہے',
+      h: 'YOU پر پیئر سپورٹ کیسے کام کرتی ہے',
       list: [
         'آپ اپنے نام کی بجائے ایک ہینڈل چنتے ہیں۔ جس سے بھی آپ بات کریں، وہ آپ کا نام، نمبر یا ای میل نہیں دیکھتا۔',
         'ایپ کو بتائیں کہ دل میں کیا ہے اور کس زبان میں بات کرنا چاہتے ہیں، اور آپ کو ایک [رضاکار سامع](/how-it-works#listeners) سے ملا دیا جاتا ہے۔',
@@ -149,10 +149,10 @@ const ur: Landing = {
   faq: [
     { q: 'ذہنی صحت میں پیئر سپورٹ کیا ہے؟', a: 'یہ کسی تربیت یافتہ، ہمدرد شخص کا سہارا ہے جو آپ کو برابر سمجھ کر سنتا ہے، کسی ایسے ماہر کی طرح نہیں جو تشخیص یا علاج کرے۔ یہ کسی ایک شخص سے یا گروپ میں، مل کر یا لکھ کر، ہو سکتی ہے۔' },
     { q: 'کیا پیئر سپورٹ اور کاؤنسلنگ ایک ہی چیز ہیں؟', a: 'نہیں۔ کاؤنسلر یا ماہرِ نفسیات کو ذہنی صحت کے مسائل جانچنے اور ان کا علاج کرنے کی تربیت ہوتی ہے۔ پیئر سپورٹر آپ کو سنتا ہے اور سہارا دیتا ہے۔ بہت سے لوگ کسی ماہر کی مدد کا انتظار کرتے ہوئے، یا اس کے ساتھ ساتھ، پیئر سپورٹ لیتے ہیں۔' },
-    { q: 'کیا پاکستان میں پیئر سپورٹ مفت ہے؟', a: 'اکثر ہاں۔ You پر رضاکار سامع کے ساتھ پہلی تین چیٹس مفت ہیں، اور کمیونٹیز میں شامل ہونا بھی مفت ہے۔ اگر آپ کو پیئر سپورٹ سے زیادہ مدد چاہیے تو پاکستان میں کچھ ہیلپ لائنز اور کلینکس بھی مفت یا کم خرچ ہیں۔' },
+    { q: 'کیا پاکستان میں پیئر سپورٹ مفت ہے؟', a: 'اکثر ہاں۔ YOU پر رضاکار سامع کے ساتھ پہلی تین چیٹس مفت ہیں، اور کمیونٹیز میں شامل ہونا بھی مفت ہے۔ اگر آپ کو پیئر سپورٹ سے زیادہ مدد چاہیے تو پاکستان میں کچھ ہیلپ لائنز اور کلینکس بھی مفت یا کم خرچ ہیں۔' },
   ],
   published: '2026-12-12',
-  cta: { title: 'آج ہی کسی سامع سے بات کریں', note: 'You ڈاؤن لوڈ کریں، ایک نام چنیں، اور کسی تربیت یافتہ رضاکار کو بتائیں کہ دل میں کیا ہے۔ شروع کرنا مفت ہے، اردو اور انگریزی میں۔' },
+  cta: { title: 'آج ہی کسی سامع سے بات کریں', note: 'YOU ڈاؤن لوڈ کریں، ایک نام چنیں، اور کسی تربیت یافتہ رضاکار کو بتائیں کہ دل میں کیا ہے۔ شروع کرنا مفت ہے، اردو اور انگریزی میں۔' },
 };
 
 export const PEER_SUPPORT: Bi<Landing> = { en, ur };

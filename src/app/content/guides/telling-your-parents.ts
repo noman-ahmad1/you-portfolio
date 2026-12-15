@@ -5,7 +5,7 @@ export const GUIDE: Bi<Guide> = {
   en: {
     slug: 'telling-your-parents',
     title: 'How to tell your parents you’re not okay',
-    metaTitle: 'How to Tell Your Parents You’re Not Okay | You',
+    metaTitle: 'How to Tell Your Parents You’re Not Okay | YOU',
     description: 'Log kya kahenge, “just focus on your studies”. Why it’s hard to tell your parents you’re struggling, what to say, and what to do if it doesn’t go well.',
     crumb: 'Telling your parents',
     read: '4 min read',
@@ -28,7 +28,7 @@ export const GUIDE: Bi<Guide> = {
         h: 'If it doesn’t go well',
         p: [
           'Parents sometimes react with worry, denial or even anger the first time. That first reaction often softens after a few days. You can try again, bring a written note, or ask another trusted adult to be there.',
-          'You can also talk to a teacher or your school or university counsellor. And if you just need someone to hear you in the meantime, a volunteer listener on You is there, anonymously.',
+          'You can also talk to a teacher or your school or university counsellor. And if you just need someone to hear you in the meantime, a volunteer listener on YOU is there, anonymously.',
         ],
       },
       {
@@ -46,7 +46,7 @@ export const GUIDE: Bi<Guide> = {
   ur: {
     slug: 'telling-your-parents',
     title: 'والدین کو کیسے بتائیں کہ آپ ٹھیک نہیں',
-    metaTitle: 'والدین کو کیسے بتائیں کہ آپ ٹھیک نہیں | You',
+    metaTitle: 'والدین کو کیسے بتائیں کہ آپ ٹھیک نہیں | YOU',
     description: 'لوگ کیا کہیں گے، "بس پڑھائی پر دھیان دو"۔ والدین کو اپنی مشکل بتانا کیوں مشکل ہے، کیا کہیں، اور اگر بات ٹھیک نہ جائے تو کیا کریں۔',
     crumb: 'والدین کو بتانا',
     read: '4 منٹ',
@@ -69,7 +69,7 @@ export const GUIDE: Bi<Guide> = {
         h: 'اگر بات ٹھیک نہ جائے',
         p: [
           'پہلی بار والدین کبھی فکر، انکار یا غصے سے بھی ردِعمل دیتے ہیں۔ یہ پہلا ردِعمل اکثر چند دنوں میں نرم ہو جاتا ہے۔ آپ دوبارہ کوشش کر سکتے ہیں، لکھا ہوا نوٹ دے سکتے ہیں، یا کسی اور بھروسے والے بڑے کو ساتھ بٹھا سکتے ہیں۔',
-          'آپ کسی استاد یا اپنے اسکول یا یونیورسٹی کے کاؤنسلر سے بھی بات کر سکتے ہیں۔ اور اگر اس دوران بس کسی کے سننے کی ضرورت ہو تو You پر رضاکار سامع گمنام طور پر موجود ہیں۔',
+          'آپ کسی استاد یا اپنے اسکول یا یونیورسٹی کے کاؤنسلر سے بھی بات کر سکتے ہیں۔ اور اگر اس دوران بس کسی کے سننے کی ضرورت ہو تو YOU پر رضاکار سامع گمنام طور پر موجود ہیں۔',
         ],
       },
       {

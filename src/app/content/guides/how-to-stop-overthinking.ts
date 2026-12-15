@@ -6,7 +6,7 @@ export const GUIDE: Bi<Guide> = {
   en: {
     slug: 'how-to-stop-overthinking',
     title: 'How to stop overthinking: 8 things that actually help',
-    metaTitle: 'How to Stop Overthinking: 8 Things That Help | You',
+    metaTitle: 'How to Stop Overthinking: 8 Things That Help | YOU',
     description: 'Overthinking at night, replaying conversations, worrying what people will say? Eight practical ways to quieten your mind, and when to talk to someone.',
     crumb: 'Overthinking',
     read: '5 min read',
@@ -56,12 +56,12 @@ export const GUIDE: Bi<Guide> = {
         p: ['If worry or low mood lasts for weeks, you have panic attacks, you can’t eat, sleep or study, or you have thoughts of hurting yourself, please talk to a doctor or psychologist, or call a helpline today. Umang’s free helpline is 0311 7786264.'],
       },
       {
-        h: 'How You can help',
-        p: ['On You you can tell a volunteer listener what’s going round in your head without giving your name, write in a private journal only you can open, or talk to Dodo at 2 am. It’s free.'],
+        h: 'How YOU can help',
+        p: ['On YOU you can tell a volunteer listener what’s going round in your head without giving your name, write in a private journal only you can open, or talk to Dodo at 2 am. It’s free.'],
       },
     ],
     faq: [
-      { q: 'Is overthinking a mental illness?', a: 'Overthinking on its own isn’t a diagnosis; it’s a thinking habit almost everyone has. When it comes with constant worry, panic or low mood for weeks and gets in the way of daily life, it can be part of anxiety or depression, and it’s worth talking to a doctor or psychologist.' },
+      { q: 'Is overthinking a mental illness?', a: 'Overthinking on its own isn’t a diagnosis. It’s a thinking habit almost everyone has. When it comes with constant worry, panic or low mood for weeks and gets in the way of daily life, it can be part of anxiety or depression, and it’s worth talking to a doctor or psychologist.' },
       { q: 'How do I stop overthinking at night?', a: 'Write the thought down instead of following it, put your phone away 30 minutes before bed, and breathe slowly in for 5 and out for 5. If you’re awake after 20 minutes, get up and do something calm, then try again.' },
       { q: 'What is overthinking called in Urdu?', a: 'Overthinking is usually called “zyada sochna” (زیادہ سوچنا). Many people also just say “overthinking” when speaking Urdu.' },
     ],
@@ -74,7 +74,7 @@ export const GUIDE: Bi<Guide> = {
   ur: {
     slug: 'how-to-stop-overthinking',
     title: 'زیادہ سوچنا (اوور تھنکنگ) کیسے روکیں: 8 چیزیں جو واقعی مدد کرتی ہیں',
-    metaTitle: 'اوور تھنکنگ کیسے روکیں: 8 کارآمد طریقے | You',
+    metaTitle: 'اوور تھنکنگ کیسے روکیں: 8 کارآمد طریقے | YOU',
     description: 'رات کو سوچیں، باتیں دہرانا، لوگ کیا کہیں گے کی فکر؟ ذہن کو پرسکون کرنے کے 8 عملی طریقے، اور کب کسی سے بات کرنی چاہیے۔',
     crumb: 'اوور تھنکنگ',
     read: '5 منٹ',
@@ -124,12 +124,12 @@ export const GUIDE: Bi<Guide> = {
         p: ['اگر فکر یا اداسی ہفتوں سے ہے، گھبراہٹ کے دورے پڑتے ہیں، کھانا، نیند یا پڑھائی نہیں ہو پا رہی، یا خود کو نقصان پہنچانے کے خیال آتے ہیں، تو آج ہی کسی ڈاکٹر یا ماہرِ نفسیات سے بات کریں یا ہیلپ لائن پر کال کریں۔ امنگ کی مفت ہیلپ لائن: 0311 7786264۔'],
       },
       {
-        h: 'You کیسے مدد کر سکتی ہے',
-        p: ['You پر آپ نام بتائے بغیر کسی رضاکار سامع کو بتا سکتے ہیں کہ ذہن میں کیا چل رہا ہے، ایسی ڈائری میں لکھ سکتے ہیں جو صرف آپ کھول سکتے ہیں، یا رات 2 بجے ڈوڈو سے بات کر سکتے ہیں۔ یہ مفت ہے۔'],
+        h: 'YOU کیسے مدد کر سکتی ہے',
+        p: ['YOU پر آپ نام بتائے بغیر کسی رضاکار سامع کو بتا سکتے ہیں کہ ذہن میں کیا چل رہا ہے، ایسی ڈائری میں لکھ سکتے ہیں جو صرف آپ کھول سکتے ہیں، یا رات 2 بجے ڈوڈو سے بات کر سکتے ہیں۔ یہ مفت ہے۔'],
       },
     ],
     faq: [
-      { q: 'کیا زیادہ سوچنا کوئی ذہنی بیماری ہے؟', a: 'صرف زیادہ سوچنا کوئی تشخیص نہیں؛ یہ سوچنے کی ایک عادت ہے جو تقریباً ہر کسی میں ہوتی ہے۔ اگر اس کے ساتھ ہفتوں تک مسلسل فکر، گھبراہٹ یا اداسی ہو اور روزمرہ زندگی متاثر ہو، تو یہ اینگزائٹی یا ڈپریشن کا حصہ ہو سکتا ہے، اور ڈاکٹر یا ماہرِ نفسیات سے بات کرنا بہتر ہے۔' },
+      { q: 'کیا زیادہ سوچنا کوئی ذہنی بیماری ہے؟', a: 'صرف زیادہ سوچنا کوئی تشخیص نہیں۔ یہ سوچنے کی ایک عادت ہے جو تقریباً ہر کسی میں ہوتی ہے۔ اگر اس کے ساتھ ہفتوں تک مسلسل فکر، گھبراہٹ یا اداسی ہو اور روزمرہ زندگی متاثر ہو، تو یہ اینگزائٹی یا ڈپریشن کا حصہ ہو سکتا ہے، اور ڈاکٹر یا ماہرِ نفسیات سے بات کرنا بہتر ہے۔' },
       { q: 'رات کو زیادہ سوچنا کیسے روکیں؟', a: 'سوچ کے پیچھے جانے کی بجائے اسے لکھ دیں، سونے سے 30 منٹ پہلے فون دور رکھیں، اور آہستہ سانس لیں: 5 تک اندر، 5 تک باہر۔ اگر 20 منٹ بعد بھی جاگ رہے ہوں تو اٹھ کر کوئی پرسکون کام کریں، پھر دوبارہ کوشش کریں۔' },
       { q: 'اوور تھنکنگ کو اردو میں کیا کہتے ہیں؟', a: 'اوور تھنکنگ کو عموماً "زیادہ سوچنا" کہا جاتا ہے۔ بہت سے لوگ اردو بولتے ہوئے بھی "اوور تھنکنگ" ہی کہتے ہیں۔' },
     ],

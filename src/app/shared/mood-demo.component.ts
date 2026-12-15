@@ -2,7 +2,7 @@ import { Component, OnDestroy, computed, effect, inject, signal, untracked } fro
 import { LangService } from '../core/lang.service';
 import { Action, DemoView, Line, MOOD_DEMO } from '../content/mood-demo';
 
-/** A working miniature of the app's mood flow: pick a mood, see what You offers next. */
+/** A working miniature of the app's mood flow: pick a mood, see what YOU offers next. */
 @Component({
   selector: 'you-mood-demo',
   template: `

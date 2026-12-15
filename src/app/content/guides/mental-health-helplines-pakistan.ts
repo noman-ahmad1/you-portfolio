@@ -5,7 +5,7 @@ export const GUIDE: Bi<Guide> = {
   en: {
     slug: 'mental-health-helplines-pakistan',
     title: 'Free mental health helplines in Pakistan',
-    metaTitle: 'Free Mental Health Helplines in Pakistan (2026) | You',
+    metaTitle: 'Free Mental Health Helplines in Pakistan (2026) | YOU',
     description: 'Free helplines in Pakistan for when you need to talk or you’re not safe: Umang, Taskeen, Rozan, 1166, Rescue 1122 and Police 15. What to say when you call.',
     crumb: 'Helplines',
     read: '3 min read',
@@ -37,7 +37,7 @@ export const GUIDE: Bi<Guide> = {
       },
       {
         h: 'When it isn’t an emergency',
-        p: ['Sometimes you’re not in danger but you still need to talk. On You you can text a volunteer listener without giving your name, or talk to Dodo, our AI companion, at any hour. You is peer support, not an emergency service, and the helplines above are always one tap away in the app.'],
+        p: ['Sometimes you’re not in danger but you still need to talk. On YOU you can text a volunteer listener without giving your name, or talk to Dodo, our AI companion, at any hour. YOU is peer support, not an emergency service, and the helplines above are always one tap away in the app.'],
       },
     ],
     faq: [
@@ -57,7 +57,7 @@ export const GUIDE: Bi<Guide> = {
   ur: {
     slug: 'mental-health-helplines-pakistan',
     title: 'پاکستان میں ذہنی صحت کی مفت ہیلپ لائنز',
-    metaTitle: 'پاکستان میں ذہنی صحت کی مفت ہیلپ لائنز | You',
+    metaTitle: 'پاکستان میں ذہنی صحت کی مفت ہیلپ لائنز | YOU',
     description: 'پاکستان میں مفت ہیلپ لائنز، جب بات کرنی ہو یا آپ محفوظ نہ ہوں: امنگ، تسکین، روزن، 1166، ریسکیو 1122 اور پولیس 15۔ اور کال پر کیا کہیں۔',
     crumb: 'ہیلپ لائنز',
     read: '3 منٹ',
@@ -89,7 +89,7 @@ export const GUIDE: Bi<Guide> = {
       },
       {
         h: 'جب ایمرجنسی نہ ہو',
-        p: ['کبھی آپ خطرے میں نہیں ہوتے مگر پھر بھی بات کرنی ہوتی ہے۔ You پر آپ نام بتائے بغیر کسی رضاکار سامع سے لکھ کر بات کر سکتے ہیں، یا کسی بھی وقت ہمارے AI ساتھی ڈوڈو سے۔ You ساتھیوں کا سہارا ہے، ایمرجنسی سروس نہیں، اور اوپر دی گئی ہیلپ لائنز ایپ میں ہمیشہ ایک ٹیپ پر ہیں۔'],
+        p: ['کبھی آپ خطرے میں نہیں ہوتے مگر پھر بھی بات کرنی ہوتی ہے۔ YOU پر آپ نام بتائے بغیر کسی رضاکار سامع سے لکھ کر بات کر سکتے ہیں، یا کسی بھی وقت ہمارے AI ساتھی ڈوڈو سے۔ YOU ساتھیوں کا سہارا ہے، ایمرجنسی سروس نہیں، اور اوپر دی گئی ہیلپ لائنز ایپ میں ہمیشہ ایک ٹیپ پر ہیں۔'],
       },
     ],
     faq: [

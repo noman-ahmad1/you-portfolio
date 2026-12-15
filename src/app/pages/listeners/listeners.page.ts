@@ -5,22 +5,22 @@ import { RevealDirective } from '../../core/reveal.directive';
 import { PlayButtonComponent } from '../../shared/play-button.component';
 
 const en = {
-  meta: { crumb: 'Become a listener', title: 'Become a Volunteer Listener in Pakistan | You', description: 'Give a few hours a week to listen, by text, to someone who has no one else to tell. Interviewed by a psychologist, trained in small groups.' },
+  meta: { crumb: 'Become a listener', title: 'Become a Volunteer Listener in Pakistan | YOU', description: 'Give a few hours a week to listen, by text, to someone who has no one else to tell. Interviewed by a psychologist, trained in small groups.' },
   eyebrow: 'Become a listener',
   title: 'Some people just need to be heard. You could be the one who hears them.',
-  lede: 'Listeners are volunteers — students and young professionals — who give a few hours a week to text with someone who has no one else to tell. No advice-giving, no fixing. Just steady, kind attention.',
+  lede: 'Listeners are volunteers, mostly students and young professionals, who give a few hours a week to text with someone who has no one else to tell. You don’t give advice or try to fix things. You listen, calmly and kindly.',
   cta: 'Apply in the app',
-  ctaNote: 'Open You and tap “Become a listener”.',
+  ctaNote: 'Open YOU and tap “Become a listener”.',
   isTitle: 'What a listener is',
   is: [
     'Someone who stays calm, lets people finish and doesn’t judge.',
     'Comfortable writing in Urdu, English or a regional language.',
-    'Online when it suits you — switch yourself off any time.',
+    'Online when it suits you, and you can switch yourself off any time.',
     'Anonymous too: people see your listener handle, not your name.',
   ],
   notTitle: 'What a listener is not',
   not: [
-    'A counsellor, a therapist or a doctor — and never called one.',
+    'A counsellor, a therapist or a doctor, and never called one.',
     'Someone who handles an emergency alone. One tap escalates to our safety team.',
     'On call around the clock. You choose your hours.',
   ],
@@ -28,7 +28,7 @@ const en = {
   pathTitle: 'From application to your first chat',
   path: [
     { t: 'Apply in the app', d: 'Tell us a little about yourself, your languages and why you’d like to listen.' },
-    { t: 'Attend a session', d: 'An introduction to listening and to how You keeps people safe — on campus or online.' },
+    { t: 'Attend a session', d: 'An introduction to listening and to how YOU keeps people safe, on campus or online.' },
     { t: 'Talk with a psychologist', d: 'A short one-to-one conversation, so we can understand how you listen.' },
     { t: 'Train with your batch', d: 'Small-group training over a few sessions, with others starting at the same time.' },
     { t: 'Start listening', d: 'Once approved, you go online when you choose. A supervisor reviews your first three chats with you.' },
@@ -41,26 +41,26 @@ const en = {
     { t: 'One login, two sides', d: 'Keep your own space in the app and switch to your listener side whenever you go online.' },
     { t: 'A record of your listening', d: 'Your hours and chats, for you to keep.' },
   ],
-  close: 'Ready? Download You and tap “Become a listener”.',
+  close: 'Ready? Download YOU and tap “Become a listener”.',
 };
 
 const ur: typeof en = {
-  meta: { crumb: 'سامع بنیں', title: 'رضاکار سامع بنیں — پاکستان میں ذہنی صحت کے لیے رضاکاری | You', description: 'ہفتے میں چند گھنٹے دیں اور لکھ کر اس کی بات سنیں جس کے پاس بتانے کو کوئی اور نہیں۔ ماہرِ نفسیات کا انٹرویو، چھوٹے گروپ میں تربیت، اور سنتے وقت ساتھ۔' },
+  meta: { crumb: 'سامع بنیں', title: 'رضاکار سامع بنیں: پاکستان میں ذہنی صحت کے لیے رضاکاری | YOU', description: 'ہفتے میں چند گھنٹے دیں اور لکھ کر اس کی بات سنیں جس کے پاس بتانے کو کوئی اور نہیں۔ ماہرِ نفسیات کا انٹرویو، چھوٹے گروپ میں تربیت، اور سنتے وقت ساتھ۔' },
   eyebrow: 'سامع بنیں',
   title: 'کچھ لوگوں کو بس سنے جانے کی ضرورت ہوتی ہے۔ سننے والے آپ ہو سکتے ہیں۔',
-  lede: 'سامع رضاکار ہیں — طلبہ اور نوجوان پیشہ ور — جو ہفتے میں چند گھنٹے ایسے شخص سے لکھ کر بات کرنے میں دیتے ہیں جس کے پاس بتانے کو کوئی اور نہیں۔ نہ نصیحت، نہ مسئلہ حل کرنا۔ بس مستقل، نرم توجہ۔',
+  lede: 'سامع رضاکار ہیں، زیادہ تر طلبہ اور نوجوان پیشہ ور، جو ہفتے میں چند گھنٹے ایسے شخص سے لکھ کر بات کرنے میں دیتے ہیں جس کے پاس بتانے کو کوئی اور نہیں۔ آپ کو نصیحت نہیں کرنی اور نہ مسئلہ حل کرنا ہے۔ بس سکون اور نرمی سے سننا ہے۔',
   cta: 'ایپ میں درخواست دیں',
-  ctaNote: 'You کھولیں اور "سامع بنیں" دبائیں۔',
+  ctaNote: 'YOU کھولیں اور "سامع بنیں" دبائیں۔',
   isTitle: 'سامع کون ہوتا ہے',
   is: [
     'جو پُرسکون رہے، بات پوری ہونے دے اور جج نہ کرے۔',
     'جو اردو، انگریزی یا کسی علاقائی زبان میں آرام سے لکھ سکے۔',
-    'جب سہولت ہو تب آن لائن — جب چاہیں خود کو آف کر دیں۔',
+    'جب سہولت ہو تب آن لائن، اور جب چاہیں خود کو آف کر دیں۔',
     'خود بھی گمنام: لوگ آپ کا سامع ہینڈل دیکھتے ہیں، نام نہیں۔',
   ],
   notTitle: 'سامع کیا نہیں ہوتا',
   not: [
-    'کاؤنسلر، تھراپسٹ یا ڈاکٹر — اور اسے کبھی یہ نہیں کہا جاتا۔',
+    'کاؤنسلر، تھراپسٹ یا ڈاکٹر، اور اسے کبھی یہ نہیں کہا جاتا۔',
     'جو ایمرجنسی اکیلے سنبھالے۔ ایک ٹیپ سے بات ہماری سیفٹی ٹیم تک پہنچ جاتی ہے۔',
     'چوبیس گھنٹے ڈیوٹی پر۔ اوقات آپ خود چنتے ہیں۔',
   ],
@@ -68,7 +68,7 @@ const ur: typeof en = {
   pathTitle: 'درخواست سے پہلی چیٹ تک',
   path: [
     { t: 'ایپ میں درخواست دیں', d: 'اپنے بارے میں، اپنی زبانوں کے بارے میں اور یہ کہ آپ کیوں سننا چاہتے ہیں، تھوڑا سا بتائیں۔' },
-    { t: 'ایک سیشن میں شرکت کریں', d: 'سننے کا تعارف، اور یہ کہ You لوگوں کو کیسے محفوظ رکھتی ہے — کیمپس پر یا آن لائن۔' },
+    { t: 'ایک سیشن میں شرکت کریں', d: 'سننے کا تعارف، اور یہ کہ YOU لوگوں کو کیسے محفوظ رکھتی ہے، کیمپس پر یا آن لائن۔' },
     { t: 'ماہرِ نفسیات سے بات کریں', d: 'ایک مختصر ون ٹو ون گفتگو، تاکہ ہم سمجھ سکیں کہ آپ کیسے سنتے ہیں۔' },
     { t: 'اپنے بیچ کے ساتھ تربیت', d: 'چند سیشنز پر مشتمل چھوٹے گروپ کی تربیت، ان لوگوں کے ساتھ جو آپ کے ساتھ شروع کر رہے ہیں۔' },
     { t: 'سننا شروع کریں', d: 'منظوری کے بعد، جب چاہیں آن لائن ہوں۔ آپ کی پہلی تین چیٹس ایک نگران آپ کے ساتھ دیکھتا ہے۔' },
@@ -81,7 +81,7 @@ const ur: typeof en = {
     { t: 'ایک لاگ اِن، دو رخ', d: 'ایپ میں اپنی جگہ رکھیں اور آن لائن ہوتے وقت اپنے سامع والے رخ پر چلے جائیں۔' },
     { t: 'آپ کے سننے کا ریکارڈ', d: 'آپ کے گھنٹے اور چیٹس، آپ کے پاس رکھنے کے لیے۔' },
   ],
-  close: 'تیار ہیں؟ You ڈاؤن لوڈ کریں اور "سامع بنیں" دبائیں۔',
+  close: 'تیار ہیں؟ YOU ڈاؤن لوڈ کریں اور "سامع بنیں" دبائیں۔',
 };
 
 @Component({

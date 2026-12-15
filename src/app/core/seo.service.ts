@@ -46,7 +46,7 @@ export class SeoService {
       ['property', 'og:image', image],
       ['property', 'og:image:width', '1200'],
       ['property', 'og:image:height', '630'],
-      ['property', 'og:image:alt', lang === 'ur' ? 'You — یہاں کسی کو پتا نہیں کہ آپ کون ہیں' : 'You — here, nobody knows it’s you'],
+      ['property', 'og:image:alt', lang === 'ur' ? 'YOU: یہاں کسی کو پتا نہیں کہ آپ کون ہیں' : 'YOU: here, nobody knows it’s you'],
       ['property', 'og:locale', lang === 'ur' ? 'ur_PK' : 'en_PK'],
       ['property', 'og:locale:alternate', lang === 'ur' ? 'en_PK' : 'ur_PK'],
       ['name', 'twitter:card', 'summary_large_image'],
@@ -82,7 +82,7 @@ export class SeoService {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'You', item: SITE + (lang === 'ur' ? '/ur' : '/') },
+        { '@type': 'ListItem', position: 1, name: 'YOU', item: SITE + (lang === 'ur' ? '/ur' : '/') },
         { '@type': 'ListItem', position: 2, name: m.crumb, item: url },
       ],
     } : undefined);

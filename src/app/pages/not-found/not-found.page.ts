@@ -5,10 +5,10 @@ import { pageContent } from '../../core/page';
 import { PageMeta } from '../../core/seo.service';
 
 const en = {
-  meta: { title: 'Page not found — You', description: 'This page doesn’t exist. Find your way back to You.', noindex: true } as PageMeta,
+  meta: { title: 'Page not found | YOU', description: 'This page doesn’t exist. Find your way back to YOU.', noindex: true } as PageMeta,
   eyebrow: '404',
   title: 'This page doesn’t exist.',
-  lede: 'The link may be old, or there may be a typo. Everything on You is one tap from here:',
+  lede: 'The link may be old, or there may be a typo. Everything on YOU is one tap from here:',
   links: [
     { t: 'Home', p: '/' },
     { t: 'How it works', p: '/how-it-works' },
@@ -18,10 +18,10 @@ const en = {
   help: 'If you need help right now, the helplines are at the bottom of this page.',
 };
 const ur: typeof en = {
-  meta: { title: 'صفحہ نہیں ملا — You', description: 'یہ صفحہ موجود نہیں۔ You پر واپس جائیں۔', noindex: true },
+  meta: { title: 'صفحہ نہیں ملا | YOU', description: 'یہ صفحہ موجود نہیں۔ YOU پر واپس جائیں۔', noindex: true },
   eyebrow: '404',
   title: 'یہ صفحہ موجود نہیں۔',
-  lede: 'لنک پرانا ہو سکتا ہے، یا ٹائپ میں غلطی۔ You پر سب کچھ یہاں سے ایک ٹیپ پر ہے:',
+  lede: 'لنک پرانا ہو سکتا ہے، یا ٹائپ میں غلطی۔ YOU پر سب کچھ یہاں سے ایک ٹیپ پر ہے:',
   links: [
     { t: 'ہوم', p: '/' },
     { t: 'یہ کیسے کام کرتی ہے', p: '/how-it-works' },

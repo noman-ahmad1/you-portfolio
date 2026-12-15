@@ -1,12 +1,12 @@
 import { Component, input } from '@angular/core';
 
-/** The app's own mark (logo_round.png) beside a "You" wordmark. */
+/** The app's own mark (logo_round.png) beside a "YOU" wordmark. */
 @Component({
   selector: 'you-logo',
   template: `
     <span class="logo" [class.inverse]="inverse()">
       <img src="assets/logo_96.webp" alt="" width="34" height="34" decoding="async">
-      <span class="word">You</span>
+      <span class="word">YOU</span>
     </span>
   `,
   styles: [`

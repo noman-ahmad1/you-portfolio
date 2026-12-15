@@ -5,7 +5,7 @@ export const GUIDE: Bi<Guide> = {
   en: {
     slug: 'exam-stress',
     title: 'Exam stress: what actually helps when boards are close',
-    metaTitle: 'Exam Stress in Pakistan: What Helps Before Boards | You',
+    metaTitle: 'Exam Stress in Pakistan: What Helps Before Boards | YOU',
     description: 'Boards, MDCAT or finals coming up and you can’t sleep or focus? Practical things that help with exam stress, and when it’s time to talk to someone.',
     crumb: 'Exam stress',
     read: '4 min read',
@@ -46,21 +46,21 @@ export const GUIDE: Bi<Guide> = {
         ],
       },
       {
-        h: 'How You can help',
+        h: 'How YOU can help',
         p: [
-          'On You you can text a volunteer listener without giving your name, talk to Dodo at 2 am when everyone is asleep, join the exams circle, or do a one-minute breathing exercise. It’s free.',
+          'On YOU you can text a volunteer listener without giving your name, talk to Dodo at 2 am when everyone is asleep, join the exams circle, or do a one-minute breathing exercise. It’s free.',
         ],
       },
     ],
     next: [
       { t: 'How to tell your parents you’re not okay', p: '/guides/telling-your-parents' },
-      { t: 'How You works', p: '/how-it-works' },
+      { t: 'How YOU works', p: '/how-it-works' },
     ],
   },
   ur: {
     slug: 'exam-stress',
     title: 'امتحان کا دباؤ: بورڈز قریب ہوں تو کیا واقعی مدد کرتا ہے',
-    metaTitle: 'امتحان کا دباؤ: بورڈز سے پہلے کیا مدد کرتا ہے | You',
+    metaTitle: 'امتحان کا دباؤ: بورڈز سے پہلے کیا مدد کرتا ہے | YOU',
     description: 'بورڈز، MDCAT یا فائنلز قریب ہیں اور نیند یا توجہ نہیں؟ امتحان کے دباؤ میں کیا چیزیں مدد کرتی ہیں، اور کب کسی سے بات کرنی چاہیے۔',
     crumb: 'امتحان کا دباؤ',
     read: '4 منٹ',
@@ -101,15 +101,15 @@ export const GUIDE: Bi<Guide> = {
         ],
       },
       {
-        h: 'You کیسے مدد کر سکتی ہے',
+        h: 'YOU کیسے مدد کر سکتی ہے',
         p: [
-          'You پر آپ اپنا نام بتائے بغیر کسی رضاکار سامع سے لکھ کر بات کر سکتے ہیں، رات 2 بجے جب سب سو رہے ہوں ڈوڈو سے بات کر سکتے ہیں، امتحانات کے حلقے میں شامل ہو سکتے ہیں، یا ایک منٹ کی سانس کی مشق کر سکتے ہیں۔ یہ مفت ہے۔',
+          'YOU پر آپ اپنا نام بتائے بغیر کسی رضاکار سامع سے لکھ کر بات کر سکتے ہیں، رات 2 بجے جب سب سو رہے ہوں ڈوڈو سے بات کر سکتے ہیں، امتحانات کے حلقے میں شامل ہو سکتے ہیں، یا ایک منٹ کی سانس کی مشق کر سکتے ہیں۔ یہ مفت ہے۔',
         ],
       },
     ],
     next: [
       { t: 'والدین کو کیسے بتائیں کہ آپ ٹھیک نہیں', p: '/guides/telling-your-parents' },
-      { t: 'You کیسے کام کرتی ہے', p: '/how-it-works' },
+      { t: 'YOU کیسے کام کرتی ہے', p: '/how-it-works' },
     ],
   },
 };

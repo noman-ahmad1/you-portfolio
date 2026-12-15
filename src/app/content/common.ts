@@ -8,7 +8,7 @@ const en = {
     listeners: 'Become a listener',
     work: 'Work with us',
     orgs: 'Universities & companies',
-    orgsNote: 'Make You free for your people',
+    orgsNote: 'Make YOU free for your people',
     fund: 'NGOs & funders',
     fundNote: 'Sponsor access, train listeners',
     investors: 'Investors',
@@ -21,11 +21,11 @@ const en = {
     dark: 'Switch to dark mode',
     light: 'Switch to light mode',
   },
-  play: { small: 'Get it on', big: 'Google Play', aria: 'Get You on Google Play' },
+  play: { small: 'Get it on', big: 'Google Play', aria: 'Get YOU on Google Play' },
   crisis: {
     eyebrow: 'Get help now',
     title: 'If you might hurt yourself, or you’re not safe right now, please call a person.',
-    note: 'You is peer support, not an emergency service. These people are there for exactly this moment.',
+    note: 'YOU is peer support, not an emergency service. These people are there for exactly this moment.',
     lines: {
       umang: { name: 'Umang', desc: 'Mental health helpline · 24/7 · free' },
       rescue: { name: 'Rescue 1122', desc: 'Ambulance, if someone is hurt or in danger' },
@@ -39,7 +39,7 @@ const en = {
     sub: 'Built in Lahore for everyone in Pakistan who has something they can’t say at home.',
     cols: {
       product: 'The app',
-      company: 'You',
+      company: 'YOU',
       work: 'Work with us',
       reach: 'Reach us',
     },
@@ -52,8 +52,8 @@ const en = {
     ],
     privacy: 'Privacy & disclaimer',
     email: 'Email',
-    legal: 'You offers peer support and self-help tools. It is not therapy, diagnosis or an emergency service. Our volunteers are listeners, not counsellors or doctors.',
-    copy: '© 2026 You. Made in Pakistan.',
+    legal: 'YOU offers peer support and self-help tools. It is not therapy, diagnosis or an emergency service. Our volunteers are listeners, not counsellors or doctors.',
+    copy: '© 2026 YOU. Made in Pakistan.',
   },
 };
 
@@ -67,7 +67,7 @@ const ur: typeof en = {
     listeners: 'سامع بنیں',
     work: 'ہمارے ساتھ کام کریں',
     orgs: 'یونیورسٹیاں اور کمپنیاں',
-    orgsNote: 'اپنے لوگوں کے لیے You مفت کریں',
+    orgsNote: 'اپنے لوگوں کے لیے YOU مفت کریں',
     fund: 'این جی اوز اور عطیہ دہندگان',
     fundNote: 'رسائی اسپانسر کریں، سامع تیار کریں',
     investors: 'سرمایہ کار',
@@ -80,11 +80,11 @@ const ur: typeof en = {
     dark: 'ڈارک موڈ',
     light: 'لائٹ موڈ',
   },
-  play: { small: 'ڈاؤن لوڈ کریں', big: 'Google Play', aria: 'Google Play سے You حاصل کریں' },
+  play: { small: 'ڈاؤن لوڈ کریں', big: 'Google Play', aria: 'Google Play سے YOU حاصل کریں' },
   crisis: {
     eyebrow: 'ابھی مدد لیں',
     title: 'اگر آپ خود کو نقصان پہنچا سکتے ہیں، یا ابھی محفوظ نہیں ہیں، تو براہِ کرم کسی انسان کو فون کریں۔',
-    note: 'You ساتھیوں کا سہارا ہے، ایمرجنسی سروس نہیں۔ یہ لوگ اسی لمحے کے لیے موجود ہیں۔',
+    note: 'YOU ساتھیوں کا سہارا ہے، ایمرجنسی سروس نہیں۔ یہ لوگ اسی لمحے کے لیے موجود ہیں۔',
     lines: {
       umang: { name: 'امنگ', desc: 'ذہنی صحت ہیلپ لائن · 24 گھنٹے · مفت' },
       rescue: { name: 'ریسکیو 1122', desc: 'ایمبولینس، اگر کوئی زخمی یا خطرے میں ہو' },
@@ -98,7 +98,7 @@ const ur: typeof en = {
     sub: 'لاہور میں بنی، پاکستان کے ہر اس شخص کے لیے جس کے دل میں کوئی بات ہے جو وہ گھر پر نہیں کہہ سکتا۔',
     cols: {
       product: 'ایپ',
-      company: 'You',
+      company: 'YOU',
       work: 'ہمارے ساتھ کام کریں',
       reach: 'رابطہ',
     },
@@ -111,8 +111,8 @@ const ur: typeof en = {
     ],
     privacy: 'پرائیویسی اور اعلان',
     email: 'ای میل',
-    legal: 'You ساتھیوں کا سہارا اور اپنی مدد آپ کے ٹولز فراہم کرتی ہے۔ یہ تھراپی، تشخیص یا ایمرجنسی سروس نہیں۔ ہمارے رضاکار سامع ہیں، کاؤنسلر یا ڈاکٹر نہیں۔',
-    copy: '© 2026 You · پاکستان میں بنی',
+    legal: 'YOU ساتھیوں کا سہارا اور اپنی مدد آپ کے ٹولز فراہم کرتی ہے۔ یہ تھراپی، تشخیص یا ایمرجنسی سروس نہیں۔ ہمارے رضاکار سامع ہیں، کاؤنسلر یا ڈاکٹر نہیں۔',
+    copy: '© 2026 YOU · پاکستان میں بنی',
   },
 };
 

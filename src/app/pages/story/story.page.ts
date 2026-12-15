@@ -5,43 +5,43 @@ import { pageContent } from '../../core/page';
 import { RevealDirective } from '../../core/reveal.directive';
 
 const en = {
-  meta: { crumb: 'Our story', title: 'Why We Built You: Anonymous Support for Pakistan', description: 'Why You exists: in Pakistan the hardest part of asking for help is being seen. So we built help that doesn’t need you to be.' },
+  meta: { crumb: 'Our story', title: 'Why We Built YOU: Anonymous Support for Pakistan', description: 'Why YOU exists: in Pakistan the hardest part of asking for help is being seen. So we built help that doesn’t need you to be.' },
   eyebrow: 'Our story',
-  title: 'We built You for the message people type, and then delete.',
-  lede: 'The one that starts “I don’t know who to tell…” and never gets sent — because the only people to send it to would recognise you.',
+  title: 'We built YOU for the message people type, and then delete.',
+  lede: 'The one that starts “I don’t know who to tell…” and never gets sent, because the only people to send it to would recognise you.',
   chapters: [
     {
       n: '01', h: 'Three words',
       p: [
-        'In Pakistan, the hardest part of asking for help usually isn’t the fee or the distance. It’s being seen. Walking into a clinic, calling a helpline, telling a parent — each one means someone knows. And three words, log kya kahenge, stop people long before money does.',
-        'Meanwhile, the people carrying the most — students before boards, graduates without jobs, daughters facing a rishta they didn’t choose — already spend their nights on their phones. They text. They don’t call.',
+        'In Pakistan, the hardest part of asking for help is usually being seen, more than the fee or the distance. If you walk into a clinic, call a helpline or tell a parent, someone knows. And three words, log kya kahenge, stop people long before money does.',
+        'Meanwhile, the people carrying the most already spend their nights on their phones: students before boards, graduates without jobs, daughters facing a rishta they didn’t choose. They text, they don’t call.',
       ],
     },
     {
       n: '02', h: 'So we started with privacy, not features',
       p: [
-        'Before deciding what You would do, we decided what it would never ask for. Not your real name. Not your face. Not your voice, unless you choose to record it for yourself. You talk under a handle, by text, from the phone already in your pocket.',
+        'Before deciding what YOU would do, we decided what it would never ask for: your real name, your face, or your voice, unless you choose to record it for yourself. You talk under a handle, by text, from the phone already in your pocket.',
         'Then we built the doors: a volunteer listener for when you need a person, Dodo for 3 am, circles of people who understand, a private journal and a mood check-in that notices patterns you can’t.',
       ],
     },
     {
       n: '03', h: 'Peer support, not therapy',
       p: [
-        'You sits before the clinic, not instead of it. Most heaviness doesn’t need a diagnosis — it needs to be heard early, before it hardens. For anything serious, You points people to professionals and helplines rather than trying to handle it alone.',
+        'YOU sits before the clinic, not instead of it. Most heavy feelings don’t need a diagnosis. They need to be heard early, before they get worse. For anything serious, YOU points people to professionals and helplines rather than trying to handle it alone.',
         'That line is held everywhere: our listeners are never called counsellors, Dodo never diagnoses, and the help numbers are one tap away on every screen.',
       ],
     },
     {
       n: '04', h: 'Built in Lahore',
       p: [
-        'You was designed and built in Lahore by founder Noman Ahmad — the app, the safety tools behind it and the panel our team uses to respond when someone is at risk. It is self-funded and early, and we’d rather say so than pretend otherwise.',
+        'YOU was designed and built in Lahore by founder Noman Ahmad. That includes the app, the safety tools behind it and the panel our team uses to respond when someone is at risk. It is self-funded and early, and we’d rather say so than pretend otherwise.',
       ],
     },
   ],
-  mission: 'Make it easier to say “I’m not okay” in Pakistan — and make sure someone is listening when you do.',
+  mission: 'Make it easier to say “I’m not okay” in Pakistan, and make sure someone is listening when you do.',
   timelineTitle: 'Where we are',
   timeline: [
-    { when: '2025–26', t: 'Built from scratch', d: 'App, backend, safety and moderation tools, and an admin panel with a live escalation feed.' },
+    { when: '2025-26', t: 'Built from scratch', d: 'App, backend, safety and moderation tools, and an admin panel with a live escalation feed.' },
     { when: '2026', t: 'Live on Google Play', d: 'Dodo, communities, journal, mood and calm tools, in English and Urdu.' },
     { when: 'December 2026', t: 'Version 1.2', d: 'A calmer design, linked listener accounts, stronger privacy and an easier way to become a listener.' },
     { when: 'Next', t: 'Our first trained listener cohort', d: 'A small, supervised group, watched closely before we widen. Then campuses.', open: true },
@@ -52,49 +52,49 @@ const en = {
     'Put crisis help behind a payment, a limit or a menu.',
     'Sell your data, or show you ads.',
     'Call a volunteer a counsellor, a therapist or a doctor.',
-    'Tell an organisation which of its people used You.',
+    'Tell an organisation which of its people used YOU.',
   ],
-  next: { t: 'Be part of the next chapter', listen: 'Become a listener', orgs: 'Bring You to your campus', fund: 'Fund access' },
+  next: { t: 'Be part of the next chapter', listen: 'Become a listener', orgs: 'Bring YOU to your campus', fund: 'Fund access' },
 };
 
 const ur: typeof en = {
-  meta: { crumb: 'ہماری کہانی', title: 'ہماری کہانی — ہم نے You کیوں بنائی', description: 'You کیوں بنی: پاکستان میں مدد مانگنے کا سب سے مشکل حصہ پہچانا جانا ہے۔ اس لیے ہم نے ایسی مدد بنائی جس کے لیے پہچان ضروری نہیں۔' },
+  meta: { crumb: 'ہماری کہانی', title: 'ہماری کہانی: ہم نے YOU کیوں بنائی', description: 'YOU کیوں بنی: پاکستان میں مدد مانگنے کا سب سے مشکل حصہ پہچانا جانا ہے۔ اس لیے ہم نے ایسی مدد بنائی جس کے لیے پہچان ضروری نہیں۔' },
   eyebrow: 'ہماری کہانی',
-  title: 'ہم نے You اس پیغام کے لیے بنائی جو لوگ لکھتے ہیں، اور پھر مٹا دیتے ہیں۔',
-  lede: 'وہ پیغام جو "سمجھ نہیں آتا کس کو بتاؤں…" سے شروع ہوتا ہے اور کبھی بھیجا نہیں جاتا — کیونکہ جنہیں بھیجا جا سکتا ہے، وہ سب آپ کو پہچانتے ہیں۔',
+  title: 'ہم نے YOU اس پیغام کے لیے بنائی جو لوگ لکھتے ہیں، اور پھر مٹا دیتے ہیں۔',
+  lede: 'وہ پیغام جو "سمجھ نہیں آتا کس کو بتاؤں…" سے شروع ہوتا ہے اور کبھی بھیجا نہیں جاتا، کیونکہ جنہیں بھیجا جا سکتا ہے، وہ سب آپ کو پہچانتے ہیں۔',
   chapters: [
     {
       n: '01', h: 'چار لفظ',
       p: [
-        'پاکستان میں مدد مانگنے کا سب سے مشکل حصہ عموماً فیس یا فاصلہ نہیں ہوتا۔ پہچانا جانا ہوتا ہے۔ کلینک جانا، ہیلپ لائن پر فون کرنا، والدین کو بتانا — ہر ایک کا مطلب ہے کہ کسی کو پتا چل جائے گا۔ اور چار لفظ، لوگ کیا کہیں گے، پیسوں سے بہت پہلے لوگوں کو روک دیتے ہیں۔',
-        'دوسری طرف، جو سب سے زیادہ بوجھ اٹھائے ہوئے ہیں — بورڈز سے پہلے طلبہ، نوکری کے بغیر گریجویٹ، ایسے رشتے کا سامنا کرتی بیٹیاں جو انہوں نے نہیں چنا — وہ اپنی راتیں پہلے ہی فون پر گزارتے ہیں۔ وہ لکھتے ہیں۔ فون نہیں کرتے۔',
+        'پاکستان میں مدد مانگنے کا سب سے مشکل حصہ عموماً فیس یا فاصلے سے زیادہ پہچانا جانا ہوتا ہے۔ کلینک جائیں، ہیلپ لائن پر فون کریں یا والدین کو بتائیں، کسی نہ کسی کو پتا چل جاتا ہے۔ اور چار لفظ، لوگ کیا کہیں گے، پیسوں سے بہت پہلے لوگوں کو روک دیتے ہیں۔',
+        'دوسری طرف، جو سب سے زیادہ بوجھ اٹھائے ہوئے ہیں، وہ اپنی راتیں پہلے ہی فون پر گزارتے ہیں: بورڈز سے پہلے طلبہ، نوکری کے بغیر گریجویٹ، ایسے رشتے کا سامنا کرتی بیٹیاں جو انہوں نے نہیں چنا۔ وہ لکھتے ہیں، فون نہیں کرتے۔',
       ],
     },
     {
       n: '02', h: 'اس لیے ہم نے فیچرز سے نہیں، پرائیویسی سے شروعات کی',
       p: [
-        'یہ طے کرنے سے پہلے کہ You کیا کرے گی، ہم نے طے کیا کہ وہ کبھی کیا نہیں مانگے گی۔ نہ آپ کا اصل نام، نہ آپ کا چہرہ، نہ آپ کی آواز — جب تک آپ خود اپنے لیے ریکارڈ نہ کرنا چاہیں۔ آپ ایک ہینڈل سے، لکھ کر، اسی فون سے بات کرتے ہیں جو پہلے سے آپ کی جیب میں ہے۔',
+        'یہ طے کرنے سے پہلے کہ YOU کیا کرے گی، ہم نے طے کیا کہ وہ کبھی کیا نہیں مانگے گی۔ نہ آپ کا اصل نام، نہ آپ کا چہرہ، نہ آپ کی آواز، جب تک آپ خود اپنے لیے ریکارڈ نہ کرنا چاہیں۔ آپ ایک ہینڈل سے، لکھ کر، اسی فون سے بات کرتے ہیں جو پہلے سے آپ کی جیب میں ہے۔',
         'پھر ہم نے دروازے بنائے: جب کسی انسان کی ضرورت ہو تو رضاکار سامع، رات تین بجے کے لیے ڈوڈو، سمجھنے والے لوگوں کے حلقے، ایک نجی ڈائری اور موڈ چیک اِن جو وہ پیٹرن دیکھ لیتا ہے جو آپ نہیں دیکھ پاتے۔',
       ],
     },
     {
       n: '03', h: 'ساتھیوں کا سہارا، تھراپی نہیں',
       p: [
-        'You کلینک سے پہلے آتی ہے، اس کی جگہ نہیں لیتی۔ زیادہ تر بوجھ کو تشخیص کی ضرورت نہیں ہوتی — اسے جلد سنے جانے کی ضرورت ہوتی ہے، اس سے پہلے کہ وہ سخت ہو جائے۔ کسی بھی سنجیدہ بات کے لیے You لوگوں کو ماہرین اور ہیلپ لائنز کی طرف بھیجتی ہے، خود سنبھالنے کی کوشش نہیں کرتی۔',
+        'YOU کلینک سے پہلے آتی ہے، اس کی جگہ نہیں لیتی۔ زیادہ تر بوجھ کو تشخیص کی ضرورت نہیں ہوتی۔ ضرورت یہ ہوتی ہے کہ اسے جلد سنا جائے، اس سے پہلے کہ وہ اور بڑھ جائے۔ کسی بھی سنجیدہ بات کے لیے YOU لوگوں کو ماہرین اور ہیلپ لائنز کی طرف بھیجتی ہے، خود سنبھالنے کی کوشش نہیں کرتی۔',
         'یہ حد ہر جگہ قائم ہے: ہمارے سامعین کو کبھی کاؤنسلر نہیں کہا جاتا، ڈوڈو کبھی تشخیص نہیں کرتا، اور مدد کے نمبر ہر اسکرین پر ایک ٹیپ کے فاصلے پر ہیں۔',
       ],
     },
     {
       n: '04', h: 'لاہور میں بنی',
       p: [
-        'You کو لاہور میں بانی نعمان احمد نے ڈیزائن اور تیار کیا — ایپ، اس کے پیچھے حفاظتی نظام، اور وہ پینل جس سے ہماری ٹیم خطرے میں موجود کسی شخص کی مدد کو پہنچتی ہے۔ یہ اپنے وسائل سے بنی ہے اور ابھی ابتدائی مرحلے میں ہے، اور ہم یہ صاف بتانا بہتر سمجھتے ہیں۔',
+        'YOU کو لاہور میں بانی نعمان احمد نے ڈیزائن اور تیار کیا۔ اس میں ایپ، اس کے پیچھے حفاظتی نظام اور وہ پینل شامل ہے جس سے ہماری ٹیم خطرے میں موجود کسی شخص کی مدد کو پہنچتی ہے۔ یہ اپنے وسائل سے بنی ہے اور ابھی ابتدائی مرحلے میں ہے، اور ہم یہ صاف بتانا بہتر سمجھتے ہیں۔',
       ],
     },
   ],
-  mission: 'پاکستان میں یہ کہنا آسان بنانا کہ "میں ٹھیک نہیں ہوں" — اور یہ یقینی بنانا کہ جب آپ کہیں تو کوئی سن رہا ہو۔',
+  mission: 'پاکستان میں یہ کہنا آسان بنانا کہ "میں ٹھیک نہیں ہوں"، اور یہ یقینی بنانا کہ جب آپ کہیں تو کوئی سن رہا ہو۔',
   timelineTitle: 'ہم کہاں ہیں',
   timeline: [
-    { when: '2025–26', t: 'شروع سے تیار کی گئی', d: 'ایپ، بیک اینڈ، حفاظتی اور ماڈریشن ٹولز، اور فوری ہنگامی اطلاعات والا ایڈمن پینل۔' },
+    { when: '2025-26', t: 'شروع سے تیار کی گئی', d: 'ایپ، بیک اینڈ، حفاظتی اور ماڈریشن ٹولز، اور فوری ہنگامی اطلاعات والا ایڈمن پینل۔' },
     { when: '2026', t: 'Google Play پر دستیاب', d: 'ڈوڈو، کمیونٹیز، ڈائری، موڈ اور سکون کے ٹولز، انگریزی اور اردو میں۔' },
     { when: 'دسمبر 2026', t: 'ورژن 1.2', d: 'زیادہ پُرسکون ڈیزائن، جُڑے ہوئے سامع اکاؤنٹس، بہتر پرائیویسی اور سامع بننے کا آسان طریقہ۔' },
     { when: 'آگے', t: 'تربیت یافتہ سامعین کا پہلا گروپ', d: 'ایک چھوٹا، نگرانی میں کام کرنے والا گروپ، جسے وسعت دینے سے پہلے قریب سے دیکھا جائے گا۔ پھر کیمپس۔', open: true },
@@ -105,9 +105,9 @@ const ur: typeof en = {
     'ہنگامی مدد کو ادائیگی، حد یا مینو کے پیچھے رکھنا۔',
     'آپ کا ڈیٹا بیچنا، یا آپ کو اشتہار دکھانا۔',
     'کسی رضاکار کو کاؤنسلر، تھراپسٹ یا ڈاکٹر کہنا۔',
-    'کسی ادارے کو بتانا کہ اس کے کن لوگوں نے You استعمال کی۔',
+    'کسی ادارے کو بتانا کہ اس کے کن لوگوں نے YOU استعمال کی۔',
   ],
-  next: { t: 'اگلے باب کا حصہ بنیں', listen: 'سامع بنیں', orgs: 'اپنے کیمپس میں You لائیں', fund: 'رسائی کے لیے تعاون کریں' },
+  next: { t: 'اگلے باب کا حصہ بنیں', listen: 'سامع بنیں', orgs: 'اپنے کیمپس میں YOU لائیں', fund: 'رسائی کے لیے تعاون کریں' },
 };
 
 @Component({

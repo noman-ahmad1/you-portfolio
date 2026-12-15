@@ -1,9 +1,12 @@
-# You
+# YOU
 
-> You is a free, anonymous, text-based mental health peer-support app for Pakistan, in Urdu and English. People talk to vetted volunteer listeners, an AI companion (Dodo) or moderated communities, under a handle instead of their name. You is peer support, not therapy, diagnosis or an emergency service.
+> YOU is a free, anonymous, text-based mental health peer-support app for Pakistan, in Urdu and English. People talk to vetted volunteer listeners, an AI companion (Dodo) or moderated communities, under a handle instead of their name. YOU is peer support, not therapy, diagnosis or an emergency service.
 
 Android app: https://play.google.com/store/apps/details?id=com.youstartup.app
-Contact: you.startup.app@gmail.com
+Contact: hello@youpakistan.com
+Partnerships (universities, employers, NGOs, funders): partnerships@youpakistan.com
+Investors: noman@youpakistan.com
+Privacy and data requests: privacy@youpakistan.com
 
 ## Main pages
 - [How it works](https://youpakistan.com/how-it-works): features, what is free, who can see what, safety

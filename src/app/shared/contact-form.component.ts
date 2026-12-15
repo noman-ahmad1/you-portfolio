@@ -43,7 +43,7 @@ export interface FormCopy {
       </div>
       <div class="end">
         <button class="btn" type="submit">{{ c.submit }} <span>→</span></button>
-        <p class="small">{{ sent() ? c.sent : c.note }} <a class="link latin" [href]="'mailto:' + email">{{ email }}</a></p>
+        <p class="small">{{ sent() ? c.sent : c.note }} <a class="link latin" [href]="'mailto:' + to()">{{ to() }}</a></p>
       </div>
       @if (missing()) { <p class="err" role="alert">{{ missing() }}</p> }
     </form>
@@ -60,7 +60,7 @@ export interface FormCopy {
 })
 export class ContactFormComponent {
   copy = input.required<FormCopy>();
-  email = EMAIL;
+  to = input<string>(EMAIL);
   id = 'cf' + Math.random().toString(36).slice(2, 7) + '-';
   sent = signal(false);
   missing = signal('');
@@ -77,7 +77,7 @@ export class ContactFormComponent {
     }
     this.missing.set('');
     const body = c.fields.map(f => `${f.label}: ${String(data.get(f.name) ?? '').trim()}`).join('\n\n');
-    window.location.href = mailto(c.subject, body);
+    window.location.href = mailto(c.subject, body, this.to());
     this.sent.set(true);
   }
 }

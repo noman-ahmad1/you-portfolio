@@ -6,11 +6,11 @@ export const GUIDE: Bi<Guide> = {
   en: {
     slug: 'stress-kam-karne-ka-tarika',
     title: 'Stress kam karne ka tarika: 7 simple ways to reduce stress',
-    metaTitle: 'Stress Kam Karne Ka Tarika: 7 Simple Ways | You',
+    metaTitle: 'Stress Kam Karne Ka Tarika: 7 Simple Ways | YOU',
     description: 'Stress kaise kam kare? Seven simple, free ways to reduce stress at home, school or work in Pakistan, and when to talk to someone.',
     crumb: 'Reducing stress',
     read: '4 min read',
-    intro: 'Stress is your body’s response to pressure: exams, money, family expectations, work. A little helps you act; too much for too long wears you down. These seven ways to reduce stress (stress kam karne ke tareeqe) are free and you can start today.',
+    intro: 'Stress is your body’s response to pressure: exams, money, family expectations, work. A little helps you act, but too much for too long wears you down. These seven ways to reduce stress (stress kam karne ke tareeqe) are free and you can start today.',
     sections: [
       {
         h: 'Signs of stress (stress ki nishaniyan)',
@@ -47,8 +47,8 @@ export const GUIDE: Bi<Guide> = {
         p: ['If stress lasts for weeks, you can’t sleep or function, you feel hopeless, or you have thoughts of hurting yourself, talk to a doctor or call a helpline today. Umang’s free helpline is 0311 7786264. Don’t take stress or sleeping tablets without a doctor’s advice.'],
       },
       {
-        h: 'How You can help',
-        p: ['On You you can vent to a volunteer listener without giving your name, try a one-minute breathing exercise, or track your mood to see what sets the stress off. It’s free.'],
+        h: 'How YOU can help',
+        p: ['On YOU you can vent to a volunteer listener without giving your name, try a one-minute breathing exercise, or track your mood to see what sets the stress off. It’s free.'],
       },
     ],
     faq: [
@@ -65,11 +65,11 @@ export const GUIDE: Bi<Guide> = {
   ur: {
     slug: 'stress-kam-karne-ka-tarika',
     title: 'اسٹریس کم کرنے کا طریقہ: ذہنی دباؤ کم کرنے کے 7 آسان طریقے',
-    metaTitle: 'اسٹریس کم کرنے کا طریقہ: 7 آسان طریقے | You',
+    metaTitle: 'اسٹریس کم کرنے کا طریقہ: 7 آسان طریقے | YOU',
     description: 'اسٹریس کیسے کم کریں؟ گھر، اسکول یا کام پر ذہنی دباؤ کم کرنے کے 7 آسان اور مفت طریقے، اور کب کسی سے بات کرنی چاہیے۔',
     crumb: 'اسٹریس کم کرنا',
     read: '4 منٹ',
-    intro: 'اسٹریس یا ذہنی دباؤ دباؤ پر جسم کا ردِعمل ہے: امتحان، پیسہ، گھر والوں کی توقعات، کام۔ تھوڑا دباؤ کام کرنے میں مدد دیتا ہے؛ بہت زیادہ اور بہت دیر تک ہو تو تھکا دیتا ہے۔ یہ سات طریقے مفت ہیں اور آج سے شروع ہو سکتے ہیں۔',
+    intro: 'اسٹریس یا ذہنی دباؤ دباؤ پر جسم کا ردِعمل ہے: امتحان، پیسہ، گھر والوں کی توقعات، کام۔ تھوڑا دباؤ کام کرنے میں مدد دیتا ہے، مگر بہت زیادہ اور بہت دیر تک ہو تو تھکا دیتا ہے۔ یہ سات طریقے مفت ہیں اور آج سے شروع ہو سکتے ہیں۔',
     sections: [
       {
         h: 'اسٹریس کی نشانیاں',
@@ -106,8 +106,8 @@ export const GUIDE: Bi<Guide> = {
         p: ['اگر دباؤ ہفتوں سے ہے، نیند یا روزمرہ کام نہیں ہو پا رہے، ناامیدی محسوس ہوتی ہے، یا خود کو نقصان پہنچانے کے خیال آتے ہیں، تو آج ہی ڈاکٹر سے بات کریں یا ہیلپ لائن پر کال کریں۔ امنگ کی مفت ہیلپ لائن: 0311 7786264۔ ڈاکٹر کے مشورے کے بغیر اسٹریس یا نیند کی گولیاں نہ لیں۔'],
       },
       {
-        h: 'You کیسے مدد کر سکتی ہے',
-        p: ['You پر آپ نام بتائے بغیر کسی رضاکار سامع سے دل کی بات کر سکتے ہیں، ایک منٹ کی سانس کی مشق کر سکتے ہیں، یا اپنا موڈ ٹریک کر کے دیکھ سکتے ہیں کہ دباؤ کس چیز سے بڑھتا ہے۔ یہ مفت ہے۔'],
+        h: 'YOU کیسے مدد کر سکتی ہے',
+        p: ['YOU پر آپ نام بتائے بغیر کسی رضاکار سامع سے دل کی بات کر سکتے ہیں، ایک منٹ کی سانس کی مشق کر سکتے ہیں، یا اپنا موڈ ٹریک کر کے دیکھ سکتے ہیں کہ دباؤ کس چیز سے بڑھتا ہے۔ یہ مفت ہے۔'],
       },
     ],
     faq: [

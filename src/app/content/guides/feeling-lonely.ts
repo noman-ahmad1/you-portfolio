@@ -2,7 +2,7 @@
  * Strategy article 1, live 12 Dec 2026. English text reviewed by Iffa Bint Imran; the Urdu
  * is a draft under native-speaker review, not yet clinically reviewed (so no byline in Urdu).
  * Linked from: the home note "Hostel ka pehla semester…" and /peer-support.
- * Later, when those pages exist: link [talk to someone](/talk-to-someone) in "How You can help"
+ * Later, when those pages exist: link [talk to someone](/talk-to-someone) in "How YOU can help"
  * (21 Dec) and [low self-esteem](/guides/low-self-esteem) in "Small steps" (15 Feb).
  * Facts checked 12 Dec 2026: WHO news release 30 Jun 2025 (1 in 6; 17–21% of 13–29-year-olds);
  * NHS Every Mind Matters "Dealing with loneliness" (tips; risk of anxiety, low mood, depression).
@@ -16,7 +16,7 @@ const NHS_LONELINESS = { t: 'NHS Every Mind Matters: Dealing with loneliness', u
 const en: Guide = {
   slug: 'feeling-lonely',
   title: 'Feeling lonely: what helps when no one seems to get it',
-  metaTitle: 'Feeling Lonely? What Helps When No One Gets It | You',
+  metaTitle: 'Feeling Lonely? What Helps When No One Gets It | YOU',
   description: 'Feeling lonely at home, in a hostel or even in a marriage? Why loneliness happens, small steps that help, and how to find someone to talk to.',
   crumb: 'Feeling lonely',
   read: '5 min read',
@@ -64,8 +64,8 @@ const en: Guide = {
       p: ['Loneliness on its own isn’t an illness. But if it is severe or lasts a long time, it can raise the risk of stress, anxiety, low mood and depression. If you’ve felt low or empty for weeks, can’t sleep, eat or study, or have thoughts of hurting yourself, please talk to a doctor or psychologist. This guide to [free mental health support in Pakistan](/guides/free-mental-health-support-pakistan) lists helplines, peer support and low-cost care.'],
     },
     {
-      h: 'How You can help',
-      p: ['Sometimes the hardest part is having no one to say it to. On You you can text a volunteer listener under a name you choose, join the loneliness circle in communities to talk with people who feel the same, or talk to Dodo at 2 am. It’s [peer support](/peer-support): someone who listens, not a therapist. Your first three listener chats are free.'],
+      h: 'How YOU can help',
+      p: ['Sometimes the hardest part is having no one to say it to. On YOU you can text a volunteer listener under a name you choose, join the loneliness circle in communities to talk with people who feel the same, or talk to Dodo at 2 am. It’s [peer support](/peer-support): someone who listens, not a therapist. Your first three listener chats are free.'],
     },
   ],
   faq: [
@@ -85,7 +85,7 @@ const en: Guide = {
 const ur: Guide = {
   slug: 'feeling-lonely',
   title: 'تنہائی: جب لگے کہ کوئی نہیں سمجھتا تو کیا مدد کرتا ہے',
-  metaTitle: 'تنہائی محسوس ہوتی ہے؟ جب کوئی نہ سمجھے تو کیا کریں | You',
+  metaTitle: 'تنہائی محسوس ہوتی ہے؟ جب کوئی نہ سمجھے تو کیا کریں | YOU',
   description: 'گھر میں، ہاسٹل میں یا شادی کے بعد بھی اکیلا پن؟ تنہائی کیوں ہوتی ہے، کون سے چھوٹے قدم مدد کرتے ہیں، اور بات کرنے کے لیے کسی کو کیسے ڈھونڈیں۔',
   crumb: 'تنہائی',
   read: '5 منٹ',
@@ -132,8 +132,8 @@ const ur: Guide = {
       p: ['صرف تنہائی کوئی بیماری نہیں۔ لیکن اگر یہ شدید ہو یا لمبے عرصے تک رہے تو اس سے اسٹریس، اینگزائٹی، اداسی اور ڈپریشن کا خطرہ بڑھ سکتا ہے۔ اگر آپ ہفتوں سے اداس یا خالی خالی محسوس کر رہے ہیں، نیند، کھانا یا پڑھائی نہیں ہو پا رہی، یا خود کو نقصان پہنچانے کے خیال آتے ہیں، تو کسی ڈاکٹر یا ماہرِ نفسیات سے بات کریں۔ [پاکستان میں ذہنی صحت کی مفت مدد](/guides/free-mental-health-support-pakistan) کی اس رہنمائی میں ہیلپ لائنز، ساتھیوں کے سہارے اور کم خرچ علاج کی تفصیل ہے۔'],
     },
     {
-      h: 'You کیسے مدد کر سکتی ہے',
-      p: ['کبھی کبھی سب سے مشکل بات یہ ہوتی ہے کہ کہنے کے لیے کوئی نہیں ہوتا۔ You پر آپ اپنے چنے ہوئے نام سے کسی رضاکار سامع کو لکھ سکتے ہیں، کمیونٹیز میں تنہائی کے حلقے میں شامل ہو کر ان لوگوں سے بات کر سکتے ہیں جو ایسا ہی محسوس کرتے ہیں، یا رات 2 بجے ڈوڈو سے بات کر سکتے ہیں۔ یہ [ساتھیوں کا سہارا (پیئر سپورٹ)](/peer-support) ہے: کوئی جو سنتا ہے، تھراپسٹ نہیں۔ سامع کے ساتھ پہلی تین چیٹس مفت ہیں۔'],
+      h: 'YOU کیسے مدد کر سکتی ہے',
+      p: ['کبھی کبھی سب سے مشکل بات یہ ہوتی ہے کہ کہنے کے لیے کوئی نہیں ہوتا۔ YOU پر آپ اپنے چنے ہوئے نام سے کسی رضاکار سامع کو لکھ سکتے ہیں، کمیونٹیز میں تنہائی کے حلقے میں شامل ہو کر ان لوگوں سے بات کر سکتے ہیں جو ایسا ہی محسوس کرتے ہیں، یا رات 2 بجے ڈوڈو سے بات کر سکتے ہیں۔ یہ [ساتھیوں کا سہارا (پیئر سپورٹ)](/peer-support) ہے: کوئی جو سنتا ہے، تھراپسٹ نہیں۔ سامع کے ساتھ پہلی تین چیٹس مفت ہیں۔'],
     },
   ],
   faq: [

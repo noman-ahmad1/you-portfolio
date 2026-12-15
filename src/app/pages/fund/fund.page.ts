@@ -1,3 +1,4 @@
+import { PARTNERSHIPS_EMAIL } from '../../core/links';
 import { Component, computed, inject, signal } from '@angular/core';
 import { LangService } from '../../core/lang.service';
 import { pageContent } from '../../core/page';
@@ -7,16 +8,16 @@ import { ContactFormComponent, FormCopy } from '../../shared/contact-form.compon
 const PER_YEAR = 2400; // PKR 200 a month × 12
 
 const en = {
-  meta: { crumb: 'NGOs & funders', title: 'Fund Mental Health Access in Rural Pakistan | You', description: 'Sponsor free access to anonymous support for young people in smaller cities and villages, fund listener training, and bring You into more languages.' },
+  meta: { crumb: 'NGOs & funders', title: 'Fund Mental Health Access in Rural Pakistan | YOU', description: 'Sponsor free access to anonymous support for young people in smaller cities and villages, fund listener training, and bring YOU into more languages.' },
   eyebrow: 'For NGOs & funders',
   title: 'Help someone in a town with no psychologist find someone to talk to.',
-  lede: '61% of Pakistanis live outside the cities, where mental health care is hardest to reach and being seen asking for it costs the most. Your support makes You free for them, trains the listeners they’ll talk to, and brings the app into the languages they think in.',
+  lede: '61% of Pakistanis live outside the cities, where mental health care is hardest to reach and being seen asking for it costs the most. Your support makes YOU free for them, trains the listeners they’ll talk to, and brings the app into the languages they think in.',
   cta: 'Talk to us',
   waysTitle: 'Three ways to fund',
   ways: [
-    { k: 'PKR 2,400', unit: 'a person, a year', t: 'Sponsor access', d: 'Full YOU+ — unlimited listener chats, Dodo and voice journaling — for young people in the districts, universities or communities you choose. You can name the area; we never name the person.' },
+    { k: 'PKR 2,400', unit: 'a person, a year', t: 'Sponsor access', d: 'Full YOU+, with unlimited listener chats, Dodo and voice journaling, for young people in the districts, universities or communities you choose. You can name the area, but we never name the person.' },
     { k: 'A cohort', unit: 'of listeners', t: 'Train listeners', d: 'Fund a batch of volunteer listeners end to end: the introductory session, a psychologist’s one-to-one interview, group training and a supervisor while they listen.' },
-    { k: 'A language', unit: 'or a region', t: 'Reach and language', d: 'Help us match people with listeners in Punjabi, Sindhi, Pashto, Saraiki and more, and bring You to the communities you already work with.' },
+    { k: 'A language', unit: 'or a region', t: 'Reach and language', d: 'Help us match people with listeners in Punjabi, Sindhi, Pashto, Saraiki and more, and bring YOU to the communities you already work with.' },
   ],
   calcTitle: 'See what your support covers',
   calcAmount: 'Your contribution',
@@ -27,14 +28,14 @@ const en = {
   accTitle: 'What you’ll get back',
   acc: [
     'A quarterly report in totals: how many people your funding reached, which support they used, how moods moved over time.',
-    'How many were pointed to crisis help or a professional — never who.',
+    'How many were pointed to crisis help or a professional, but never who.',
     'A clear account of where every rupee went.',
     'Your name on our supporters page, if you’d like it there.',
   ],
-  honest: 'Honest note: You is early and is being registered as a company in Pakistan. We’ll share registration and banking documents with you before any transfer, and agree reporting in writing.',
+  honest: 'Please note: YOU is early and is being registered as a company in Pakistan. We’ll share registration and banking documents with you before any transfer, and agree reporting in writing.',
   formTitle: 'Start a conversation',
   form: {
-    subject: 'Funding You',
+    subject: 'Funding YOU',
     submit: 'Send',
     note: 'This opens an email in your mail app. Or write to us directly:',
     sent: 'Your mail app should have opened. If not, write to',
@@ -50,16 +51,16 @@ const en = {
 };
 
 const ur: typeof en = {
-  meta: { crumb: 'این جی اوز اور عطیہ دہندگان', title: 'دیہی پاکستان میں ذہنی صحت تک رسائی | You', description: 'چھوٹے شہروں اور دیہات کے نوجوانوں کے لیے گمنام سہارے تک مفت رسائی اسپانسر کریں، سامعین کی تربیت کریں، اور You کو مزید زبانوں تک لائیں۔' },
+  meta: { crumb: 'این جی اوز اور عطیہ دہندگان', title: 'دیہی پاکستان میں ذہنی صحت تک رسائی | YOU', description: 'چھوٹے شہروں اور دیہات کے نوجوانوں کے لیے گمنام سہارے تک مفت رسائی اسپانسر کریں، سامعین کی تربیت کریں، اور YOU کو مزید زبانوں تک لائیں۔' },
   eyebrow: 'این جی اوز اور عطیہ دہندگان کے لیے',
   title: 'جس قصبے میں کوئی ماہرِ نفسیات نہیں، وہاں کسی کو بات کرنے والا ڈھونڈنے میں مدد کریں۔',
-  lede: '61٪ پاکستانی شہروں سے باہر رہتے ہیں، جہاں ذہنی صحت کی سہولت تک پہنچنا سب سے مشکل ہے اور مدد مانگتے دیکھے جانے کی قیمت سب سے زیادہ۔ آپ کا تعاون ان کے لیے You مفت کرتا ہے، ان سامعین کو تیار کرتا ہے جن سے وہ بات کریں گے، اور ایپ کو ان کی اپنی زبانوں تک لاتا ہے۔',
+  lede: '61٪ پاکستانی شہروں سے باہر رہتے ہیں، جہاں ذہنی صحت کی سہولت تک پہنچنا سب سے مشکل ہے اور مدد مانگتے دیکھے جانے کی قیمت سب سے زیادہ۔ آپ کا تعاون ان کے لیے YOU مفت کرتا ہے، ان سامعین کو تیار کرتا ہے جن سے وہ بات کریں گے، اور ایپ کو ان کی اپنی زبانوں تک لاتا ہے۔',
   cta: 'ہم سے بات کریں',
   waysTitle: 'تعاون کے تین طریقے',
   ways: [
-    { k: '2,400 روپے', unit: 'فی فرد، سالانہ', t: 'رسائی اسپانسر کریں', d: 'مکمل ⁦YOU+⁩ — لامحدود سامع چیٹس، ڈوڈو اور وائس ڈائری — آپ کے چنے ہوئے اضلاع، یونیورسٹیوں یا کمیونٹیز کے نوجوانوں کے لیے۔ آپ علاقے کا نام لے سکتے ہیں؛ ہم کبھی فرد کا نام نہیں لیتے۔' },
+    { k: '2,400 روپے', unit: 'فی فرد، سالانہ', t: 'رسائی اسپانسر کریں', d: 'مکمل ⁦YOU+⁩، جس میں لامحدود سامع چیٹس، ڈوڈو اور وائس ڈائری شامل ہیں، آپ کے چنے ہوئے اضلاع، یونیورسٹیوں یا کمیونٹیز کے نوجوانوں کے لیے۔ آپ علاقے کا نام لے سکتے ہیں، مگر ہم کبھی فرد کا نام نہیں لیتے۔' },
     { k: 'ایک گروپ', unit: 'سامعین کا', t: 'سامعین کی تربیت', d: 'رضاکار سامعین کے ایک بیچ کا پورا خرچ: تعارفی سیشن، ماہرِ نفسیات کا انٹرویو، گروپ تربیت اور سنتے وقت نگران۔' },
-    { k: 'ایک زبان', unit: 'یا ایک خطہ', t: 'رسائی اور زبان', d: 'پنجابی، سندھی، پشتو، سرائیکی اور دیگر زبانوں میں سامعین سے میچنگ میں مدد کریں، اور You کو ان کمیونٹیز تک لائیں جن کے ساتھ آپ پہلے سے کام کرتے ہیں۔' },
+    { k: 'ایک زبان', unit: 'یا ایک خطہ', t: 'رسائی اور زبان', d: 'پنجابی، سندھی، پشتو، سرائیکی اور دیگر زبانوں میں سامعین سے میچنگ میں مدد کریں، اور YOU کو ان کمیونٹیز تک لائیں جن کے ساتھ آپ پہلے سے کام کرتے ہیں۔' },
   ],
   calcTitle: 'دیکھیں آپ کا تعاون کتنا کام کرتا ہے',
   calcAmount: 'آپ کا تعاون',
@@ -70,14 +71,14 @@ const ur: typeof en = {
   accTitle: 'آپ کو بدلے میں کیا ملے گا',
   acc: [
     'مجموعی اعداد میں سہ ماہی رپورٹ: آپ کے تعاون سے کتنے لوگوں تک پہنچا گیا، انہوں نے کون سی مدد لی، وقت کے ساتھ موڈ کیسے بدلے۔',
-    'کتنے لوگوں کو ہنگامی مدد یا کسی ماہر کی طرف بھیجا گیا — کبھی یہ نہیں کہ کون۔',
+    'کتنے لوگوں کو ہنگامی مدد یا کسی ماہر کی طرف بھیجا گیا، مگر کبھی یہ نہیں کہ کون۔',
     'ہر روپیہ کہاں گیا، اس کا واضح حساب۔',
     'اگر آپ چاہیں تو ہمارے معاونین کے صفحے پر آپ کا نام۔',
   ],
-  honest: 'صاف بات: You ابھی ابتدائی مرحلے میں ہے اور پاکستان میں بطور کمپنی رجسٹر ہو رہی ہے۔ کسی بھی رقم کی منتقلی سے پہلے ہم رجسٹریشن اور بینکنگ کے کاغذات آپ کے ساتھ شیئر کریں گے، اور رپورٹنگ تحریری طور پر طے کریں گے۔',
+  honest: 'نوٹ: YOU ابھی ابتدائی مرحلے میں ہے اور پاکستان میں بطور کمپنی رجسٹر ہو رہی ہے۔ کسی بھی رقم کی منتقلی سے پہلے ہم رجسٹریشن اور بینکنگ کے کاغذات آپ کے ساتھ شیئر کریں گے، اور رپورٹنگ تحریری طور پر طے کریں گے۔',
   formTitle: 'بات شروع کریں',
   form: {
-    subject: 'Funding You',
+    subject: 'Funding YOU',
     submit: 'بھیجیں',
     note: 'اس سے آپ کی میل ایپ میں ای میل کھلے گی۔ یا ہمیں براہِ راست لکھیں:',
     sent: 'آپ کی میل ایپ کھل جانی چاہیے تھی۔ اگر نہیں، تو لکھیں',
@@ -152,7 +153,7 @@ const ur: typeof en = {
     <section class="section" id="talk">
       <div class="wrap split">
         <h2 class="h2" rv>{{ c.formTitle }}</h2>
-        <div rv><you-contact-form [copy]="c.form" /></div>
+        <div rv><you-contact-form [copy]="c.form" [to]="to" /></div>
       </div>
     </section>
   `,
@@ -168,6 +169,7 @@ const ur: typeof en = {
   `],
 })
 export class FundPage {
+  to = PARTNERSHIPS_EMAIL;
   lang = inject(LangService);
   t = pageContent({ en, ur }, '/fund');
 

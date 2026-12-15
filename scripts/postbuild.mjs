@@ -87,7 +87,7 @@ for (const p of en) {
   const isGuide = p.startsWith('/guides/');
   const isLanding = /"@type":"WebPage"[^<]*"datePublished"/.test(html) && p.split('/').length === 2;
   if (!isGuide && !isLanding) continue;
-  const title = html.match(/<meta property="og:title" content="([^"]*)"/)[1].replace(/ \| You$/, '').replace(/&amp;/g, '&');
+  const title = html.match(/<meta property="og:title" content="([^"]*)"/)[1].replace(/ \| YOU$/, '').replace(/&amp;/g, '&');
   const desc = html.match(/<meta name="description" content="([^"]*)"/)[1].replace(/&amp;/g, '&');
   addTo(isGuide ? '## Guides' : '## Main pages', `- [${title}](${SITE}${p}): ${desc}`);
   added.push(p);

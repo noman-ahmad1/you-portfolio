@@ -15,7 +15,7 @@ import { LogoComponent } from './logo.component';
     <a class="skip" href="#main">{{ t().skip }}</a>
     <header class="hdr" [class.scrolled]="scrolled()" [class.open]="open()">
       <div class="wrap bar">
-        <a class="home" [routerLink]="lang.link('/')" aria-label="You — home"><you-logo /></a>
+        <a class="home" [routerLink]="lang.link('/')" aria-label="YOU, home"><you-logo /></a>
 
         <nav class="links" aria-label="Main">
           <a [routerLink]="lang.link('/how-it-works')" routerLinkActive="on">{{ n.how }}</a>

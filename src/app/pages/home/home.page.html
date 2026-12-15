@@ -44,7 +44,22 @@
   </div>
 </section>
 
-<!-- 3. The gap -->
+<!-- 3. Try it -->
+<section class="section demo" id="try">
+  <div class="wrap demo-grid">
+    <div class="demo-copy">
+      <p class="eyebrow" rv>{{ c.demo.eyebrow }}</p>
+      <h2 class="h2" rv>{{ c.demo.title }}</h2>
+      <p class="lede" rv>{{ c.demo.body }}</p>
+      <ul class="points">
+        @for (p of c.demo.points; track p.b) { <li rv><b>{{ p.b }}</b> {{ p.t }}</li> }
+      </ul>
+    </div>
+    <div rv><you-mood-demo /></div>
+  </div>
+</section>
+
+<!-- 4. The gap -->
 <section class="section on-booth gap">
   <div class="wrap">
     <div class="gap-head" rv>
@@ -64,21 +79,6 @@
       <p class="lede" rv>{{ c.gap.body }}</p>
       <p class="lede" rv>{{ c.gap.body2 }}</p>
     </div>
-  </div>
-</section>
-
-<!-- 4. Try it -->
-<section class="section demo" id="try">
-  <div class="wrap demo-grid">
-    <div class="demo-copy">
-      <p class="eyebrow" rv>{{ c.demo.eyebrow }}</p>
-      <h2 class="h2" rv>{{ c.demo.title }}</h2>
-      <p class="lede" rv>{{ c.demo.body }}</p>
-      <ul class="points">
-        @for (p of c.demo.points; track p.b) { <li rv><b>{{ p.b }}</b> {{ p.t }}</li> }
-      </ul>
-    </div>
-    <div rv><you-mood-demo /></div>
   </div>
 </section>
 
